@@ -1,3 +1,118 @@
+Backpack - Zabuza's Blade
+Keepsake upgraded
+Upgrade effects: {0}
+Planetary Devastation
+Planetary Devastation appears, pulling in all nearby players
+Planetary Devastation ended
+Choose a landing spot
+Planetary Devastation is moving
+Escape
+Pull and launch
+Location revealed by Tsukuyomi
+Pulled into Planetary Devastation
+Automatically tracks an enemy and deals continuous damage on impact
+Rasen Shuriken
+Konan Avatar
+Loot Box - Paper Flowers
+Konan Bundle
+Reduced cooldown duration.
+Increased damage.
+Increased duration.
+Increased explosion range.
+Increased pull strength.
+Increased range.
+After being pulled in, you can break free and launch yourself away.
+Get Pulled In
+Unlock Tsukuyomi Airdrop
+Tsukuyomi Airdrop will appear once a certain number of players have been downed during Tsukuyomi.
+NARUTO SHIPPUDEN collaboration event resources.
+Forehead Tap
+Ramen Time
+Unison Sign
+Rogue Ninja Frame
+Hidden Leaf Village Frame
+Planetary Devastation will appear on the map, creating a low-gravity area. Players within the zone can be pulled into the sphere, then break free and launch themselves in a direction of their choice.
+All players inside the zone will have their locations revealed. Once enough players are eliminated inside, a Tsukuyomi Airdrop will appear.
+Keepsakes will randomly appear across the map for players to capture. Unlock them to obtain Akatsuki members' abilities. Keepsakes can also be upgraded through in-match actions to enhance their power.
+Planetary Devastation
+Tsukuyomi Event
+Keepsakes
+When the Red Moon rises, all players will automatically gain a movement speed boost.
+Red Moon Event
+Select this
+Collected: [fec21c]{0}[-]/7
+Itachi Ascension
+MP40 Wheel
+Madara Wheel
+Itachi Skydive
+Ninja War Reignites
+You received Konan's paper flowers. Trial completed.
+Accept Konan's paper flowers to complete the trial!
+This time... please be a flower of hope that never fades.
+Download and join the "Epic Ninja Trials" event to earn a free bundle of your choice and the Akatsuki Title!
+Join Epic Ninja Trials to claim the Orochimaru or Konan Bundle and unlock the exclusive Akatsuki title after completing special tasks!
+Rules:\n1. Daily Tasks: Complete daily tasks to earn event tokens and start your ninja trials!\n2. Main Gameplay: Use event tokens to challenge powerful ninjas and claim rewards as progress increases. You can also win a free outfit bundle of your choice!\n3. Limited-time Outfit Collection: Collect 5 NARUTO SHIPPUDEN outfit bundles to win the Susano'o Super Emote!\n4. Akatsuki Title: Complete special tasks to unlock this unique title for free!
+Konan
+Chapter 2: Epic Ninja Trials Returns
+Konan
+Itachi Token
+Super Ninja Token
+NARUTO SHIPPUDEN Universal Token
+NARUTO SHIPPUDEN  Wheel Universal Voucher
+Itachi Voucher
+Pain Tendo Wheel Voucher
+Madara Wheel Voucher
+Obito Wheel Voucher
+MP40 Wheel Voucher
+Itachi Spin Shard
+2027 Free Fire x NARUTO SHIPPUDEN
+Madara's White Mask
+Konan Headwear
+Konan Bottom
+Konan Shoes
+Konan Top
+Akatsuki Hat (Head)
+Unmasked Obito Facepaint
+Itachi Voice Pack
+Minato Voice Pack
+Madara Voice Pack
+Pain Tendo Voice Pack
+Konan Voice Pack
+Obito (The Ten Tails' Jinchuriki) Voice Pack
+Orochimaru Voice Pack
+Itachi Voice Pack
+Minato Voice Pack
+Madara Voice Pack
+Pain Tendo Voice Pack
+Konan Voice Pack
+Obito (The Ten Tails' Jinchuriki) Voice Pack
+Orochimaru Voice Pack
+Amaterasu!
+My foolish little brother.
+You are weak.
+You are already under the genjutsu.
+Forgive me, Sasuke... This is the last time.
+You've grown strong.
+You're my enemy, but I like you.
+I believe in you.
+I'll be back soon.
+Will you dance too?
+Have you seen me in my prime?
+So, who's next?
+Hahahahaha!
+Until I reach my true dream, I'll enjoy this battle with you.
+Let the world feel pain.
+Feel pain. Think about pain. Accept pain. Know pain.
+We are Pain.
+You are darkness. In a world without light, flowers can only wither.
+I'm a flower that may wither, but I will defeat you here!
+This time... please be a flower of hope that never fades.
+It was the world itself that made me lose all hope.
+Hahahahaha!
+Perish.
+Hehehe.
+I am the one who reveals the truth of this world.
+How fragile human beings are.
 Invalid region, please contact customer service.
 Daily Like limit reached
 Include sensitive content
@@ -35,6 +150,11 @@ Invalid Reward ID
 No rewards available
 Did not finish current event yet
 Did not finish prerequisite event yet
+Reward limit reached
+Reward already claimed
+Level too low
+Event configuration not found
+Invalid event status
 Already pre-ordered, cannot purchase again.
 You already have Elite Pass!
 You have already purchased the Premium. Please do not repeat your purchase.
@@ -590,6 +710,7 @@ Unlock all to enable exchange
 Spend amount does not match the displayed amount
 Universal Token not available
 Insufficient tokens for this purchase
+Server busy. Try equipping the Evo Gun later.
 Invalid configuration, please contact Customer Service.
 Unable to purchase. Please log in again and try later.
 Contains incorrect item type, please check again.
@@ -751,6 +872,9 @@ Pricing information error
 Mystery Shop has ended. Items are unavailable now
 Mystery Shop is unavailable now.
 Switch function not activated. Restart game client and try again.
+This name contains unsupported special characters. Edit it and try again.
+Super Emote obtained
+Not enough collected for Super Emote
 Already exchanged
 No corresponding item
 No corresponding item
@@ -871,6 +995,8 @@ This code is already used
 Already purchased
 Invalid Coupon Code
 Cannot send a friend request to this player due to their settings
+Too many requests. Please try again later.
+Preset validation failed
 This platform account is already in use. Unable to bind.
 Invalid Open ID. Please contact customer service
 Guest accounts cannot bind accounts from other platforms
@@ -1015,6 +1141,8 @@ Step config. error
 Step count request error
 Event config. error
 Insufficient tokens
+This friend's piece is moving. Please try again later.
+This friend's gift queue is full. Please choose another friend.
 Map-designing features has been banned on your account due to violations. Contact customer service for details
 Account not found
 This map is temporarily banned
@@ -1025,6 +1153,11 @@ Unable to edit a map that is on official display
 Unable to subscribe repeatedly
 Map banned
 Map expired
+Enter your feedback
+Max. {0} characters
+Couldn't submit. Try again later.
+Please wait before submitting again
+Feedback unavailable for this map
 Scene preview disabled
 Max. creators followed
 Invalid map code
@@ -1042,6 +1175,7 @@ Invalid slot ID
 Invalid slot type
 Unable to unlock. Contact customer service for details
 Slot is locked
+This map is protected and cannot be deleted or taken offline, please remove the protection first.
 Matchmaking failed: no suitable teams found
 Currently no permission to access membership-related features
 No recommended maps found
@@ -1092,13 +1226,15 @@ Action failed, skill duplicated
 Action failed, skill quantity does not meet the limit
 Action failed, cannot use this skill
 Action failed, not supported in current mode
+Already in another room and cannot join. Please exit and try again.
+Only tournament admins can spectate
 Team QR code has expired
 Room QR code has expired
 Failed to join. The inviter's Social Island/Training Grounds status has changed.
 Failed to join. The inviter's status has changed.
 Failed to join your friend's mode. Please try again later.
 Failed to join. The player is no longer in the Social Island/Training Grounds.
-The room server of this region is busy. Please try again later.
+The room server of this region is busy (data storage). Please try again later.
 Recruitment info error. Unable to join.
 Room status changed. Unable to join.
 Failed to load info, please try again
@@ -4211,7 +4347,7 @@ What kind of power is stored inside?
 Grand Totem
 The top of the ladder.
 Grandmaster Avatar
-Free Fire MAX Pants (Bottom)
+Free Fire India Pants (Bottom)
 Bamboo Badge
 Straw Hat
 Vehicle Badge
@@ -4362,12 +4498,12 @@ Hunting Ground
 Motorcyclist (Top)
 Summer Holidays (Top)
 The beach is where I belong. [FFB300](Hides Vests)[-]
-Free Fire MAX Shoes (Shoes)
+Free Fire India Shoes (Shoes)
 Firestorm
 Season 11 Gold Shirt
 Elite Hunter
 Season 11 Heroic Shirt
-Free Fire MAX Hoodie (Top)
+Free Fire India Hoodie (Top)
 You have negative amount of diamonds, some gaming functions are disabled
 Failed to join because {0} has negative diamonds.
 Airdrop
@@ -8066,7 +8202,7 @@ Community team
 Community
 Add friends
 Public
-Unknown players from latest game
+Recent
 No games played recently
 Group:
 Join guild
@@ -10476,7 +10612,7 @@ Callback friends
 Input ID successful, don't forget to claim your rewards.
 Below are your inactive friends. Invite them back and claim rewards!
 Returning player can input ID of player who called them back to claim a reward.
-Players who have been offline for an extended period can be called back. Every qualifying player who entered your ID will increase your mission completion progress. 
+Players who have been offline for an extended period can be called back. Every qualifying player who entered your ID will increase your mission completion progress.
 Callbacked player can receive returning veteran rewards
 Full
 Acting Guild Leader
@@ -11078,7 +11214,7 @@ Cake Box
 Contains Caroline and many other rewards
 Caroline Box
 Champions Fire Box
-Bind your Champions Legion account to get this Free Fire x Champions Legion exclusive box.
+Bind your Champions Legion account to get this Free Fire India x Champions Legion exclusive box.
 Champions Fire Box
 Champions Fire Box
 Jai Box
@@ -11126,7 +11262,7 @@ Jersey Box
 Contains Laura and many other rewards
 Laura Box
 Legion Fire Box
-Bind your Champions Legion account to get this Free Fire x Champions Legion exclusive box.
+Bind your Champions Legion account to get this Free Fire India x Champions Legion exclusive box.
 Legion Fire Box
 Legion Fire Box
 Box of Life
@@ -11914,7 +12050,7 @@ Fashion G
 Fashion H
 Fashion I
 Free Fire Hotshot
-Free Fire x Nakhom
+Free Fire India x Nakhom
 FFCS Logo
 FFCS Token
 FFIC Bronze Token
@@ -12341,7 +12477,7 @@ Flag Box
 Flag flying proudly in the wind.
 Flag Box
 Free Fire Hotshot Box
-Free Fire x Nakhom
+Free Fire India x Nakhom
 Frosted Box
 Halloween Box
 What lies within?
@@ -14275,21 +14411,21 @@ Cobra Coin
 Congratulations!
 Cobra Go Guide
 Emergency
-Shirou gets out of bed to a welcoming warm and sunny day. He stretches thinking, what does today have in store for him? 
-Pa-pa-pa-pa-pa. Shirou lets his vector go to deal with the gang members that appeared in front of him. He zoomed out of the tunnel only to be stopped by an armored vehicle. 
-All his escape routes were blocked - except for one. Shirou revs his engine and rushes into the enemy circle and tosses a grenade. That will give an opening, but where to next? 
-Shirou has found himself in an arena. He tried to deliver the armor to Kla and get out of this situation. But the armor won't come off and now they want him to fight. And the enemy looks formidable. He winds up for the biggest punch of his life. 
-It was a day like any other. On a delivery, he met another riding a motorcycle. A young woman with long eyelashes, intense eyes and a leather outfit. Her momentary gaze latched onto him like a fishhook. 
-It was another day, driving through the city. Going down a narrow alley and another motorbike was coming up fast, they both swerved and went on their ways. All he saw was a flash of silver hair. 
-A delivery had gone wrong, his deliveree was strangling him for no reason. No worries, he's been in worse situations. *Pop* The man yelled and ran back into his house. It was a helmeted woman, she got on her motorcycle and zoomed off. She looked familiar. 
-Shirou's mood is high walking about town but is interrupted when a delivery drone drops a package in front of his face. Does Shirou accept the delivery job? 
+Shirou gets out of bed to a welcoming warm and sunny day. He stretches thinking, what does today have in store for him?
+Pa-pa-pa-pa-pa. Shirou lets his vector go to deal with the gang members that appeared in front of him. He zoomed out of the tunnel only to be stopped by an armored vehicle.
+All his escape routes were blocked - except for one. Shirou revs his engine and rushes into the enemy circle and tosses a grenade. That will give an opening, but where to next?
+Shirou has found himself in an arena. He tried to deliver the armor to Kla and get out of this situation. But the armor won't come off and now they want him to fight. And the enemy looks formidable. He winds up for the biggest punch of his life.
+It was a day like any other. On a delivery, he met another riding a motorcycle. A young woman with long eyelashes, intense eyes and a leather outfit. Her momentary gaze latched onto him like a fishhook.
+It was another day, driving through the city. Going down a narrow alley and another motorbike was coming up fast, they both swerved and went on their ways. All he saw was a flash of silver hair.
+A delivery had gone wrong, his deliveree was strangling him for no reason. No worries, he's been in worse situations. *Pop* The man yelled and ran back into his house. It was a helmeted woman, she got on her motorcycle and zoomed off. She looked familiar.
+Shirou's mood is high walking about town but is interrupted when a delivery drone drops a package in front of his face. Does Shirou accept the delivery job?
 Shirou opened up the courier package. It was addressed to some guy named Kla, he wondered who he was.
-Shirou walks down the street and comes upon a statue of a famous man from the city. Who was he and how did he get his fame? 
-All of a sudden wind blew and clouds filled the sky, putting everything in shadow. He turned a corner to escape the weather only to find a motorcycle gang waiting for him. 
+Shirou walks down the street and comes upon a statue of a famous man from the city. Who was he and how did he get his fame?
+All of a sudden wind blew and clouds filled the sky, putting everything in shadow. He turned a corner to escape the weather only to find a motorcycle gang waiting for him.
 Shirou moved quickly, rushed down the stairs as the thugs chased after him. They must want his package. What was in there that was so valuable?
-The guys are like a bad flu, he just couldn't shake them. He's found a hiding spot and can't run forever. They'll find him soon. How was he going to get out of this? 
-Shirou opens the package, anything useful would help. But what he saw, was not what he expected - armor. He puts it on, and a surge of energy courses through him. 
-Shirou runs to find his goal. His beloved motorcycle. The wind streams against his face as he races through the city, the gang on his tail. He's not sure he can outrun them. He'd better create some chaos. 
+The guys are like a bad flu, he just couldn't shake them. He's found a hiding spot and can't run forever. They'll find him soon. How was he going to get out of this?
+Shirou opens the package, anything useful would help. But what he saw, was not what he expected - armor. He puts it on, and a surge of energy courses through him.
+Shirou runs to find his goal. His beloved motorcycle. The wind streams against his face as he races through the city, the gang on his tail. He's not sure he can outrun them. He'd better create some chaos.
 Deliver package
 Over the Roof
 Check GPS
@@ -14303,7 +14439,7 @@ Train harder
 Fight back
 Hiding place
 Open package
-Challenge 
+Challenge
 Take the Edge
 Go for a drive
 Bypass the car
@@ -15714,7 +15850,7 @@ Damage increases with distance, up to [FFB300]{0}%[-]. Damage to marked enemies 
 Awakening: Reduces frontal damage by [FFB300]{1}%[-] for every [FFB300]{0}%[-] HP lost.
 Awakening: Sprint for [FFB300]{0}s[-] to activate. When activated, first [FFB300]{2}[-] shot on target inflicts [FFB300]{1}%[-] damage. Lasts for [FFB300]{3}s[-].
 Converts {1} EP into HP within {0} seconds. Cooldown: {2}s.
-Transforms into a bush with [FFB300]{2}%[-] reduction in movement speed, lasting for [FFB300]{1}s[-]. Cooldown: [FFB300]{0}s[-]. Transformation ends when Wukong attacks. CD resets when Wukong takes down an enemy within [FFB300]{3}s[-] after skill release.
+Transforms into a bush with [FFB300]{2}%[-] reduction in movement speed, lasting for [FFB300]{1}s[-]. Cooldown: [FFB300]{0}s[-]. Transformation ends when Wukong attacks. CD resets when Wukong knocks down an enemy within [FFB300]{3}s[-] after skill release.
 Gets {0} HP temporarily (decays over time), {1}% increased damage to Gloo Walls and shields. Lasts for {2}s. Cooldown: {3}s.
 Falcon Fervor
 Xtreme Encounter
@@ -23514,11 +23650,11 @@ Thrill Seeker Bundle Loot Crate
 Flash Box
 Contains Pet Flash and many other rewards
 Pet Flash Box
-Happy Valentine's day! 
+Happy Valentine's day!
 Valentine's Box 2022
-Happy Valentine's day! 
+Happy Valentine's day!
 Valentine's Box 2022
-Happy Valentine's day! 
+Happy Valentine's day!
 Valentine's Box 2022
 Open your gift, my love
 Valentine Gift
@@ -26146,7 +26282,7 @@ Shadowess Astray (Top)
 Haven Guardian (Top)
 Power and responsibility go hand in hand
 Her Majesty (Top)
-CS-Ranked S12 Heroic 
+CS-Ranked S12 Heroic
 Purple Might (Top)
 S28 Heroic
 Shinobi Ignite (Top)
@@ -26350,7 +26486,7 @@ Phoenix Zing (Top)
 2D_Dino_draft
 Raindoll (Top)
 Electrified Kick (Jersey)
-Classic Kick (Jersey) 
+Classic Kick (Jersey)
 Energized Kick (Jersey)
 Checkmate T-shirt
 Prismatic Song T-shirt
@@ -26683,7 +26819,7 @@ Anitta feat. Free Fire hit song
 Gathering my Squad
 By Indonesian DIVA to boost your gameplay experience
 Isyana #BattleInStyle
-Free Fire x Irina Kairatovna collaboration
+Free Fire India x Irina Kairatovna collaboration
 Mike, sneakers
 Theme of Free Fire Untuk Semua Hobi in collaboration with Ismail Izzani
 Light Of The World
@@ -27818,7 +27954,7 @@ Score
 The specific score value being set
 Get team total score
 Acquire a certain kind of total scores of designated teams
-Team
+View Team
 Get the score entity of this team(s)
 Set team current round score
 Configure a certain kind of current round scores of designated teams
@@ -28424,7 +28560,7 @@ I still don't fully trust him. And even if I did, I wouldn't turn the music down
 A: A plane
 B: A drone
 C: A space ship
-Which of the following objects can Moco easily control?  
+Which of the following objects can Moco easily control?
 Correct answer: [FFBA00]B (A drone)[-]
 Can you feel the changes right now? Is there a pulse? A connection?
 Sorry. It's just... not knowing something really gets to me.
@@ -28729,9 +28865,9 @@ I developed music to help people feel any experience they desire.
 Thanks, Thala. Together we will protect the community.
 I stood up to the bullies. They don't deserve my respect.
 Can you see? I doubt that you truly can.
-I may have lost my sight, but my blindness actually helps me see through people, their desires and weaknesses.  
+I may have lost my sight, but my blindness actually helps me see through people, their desires and weaknesses.
 Navigate me and find where my enemies are. That's your only task, Iris.
-Ok, the job is done and world is quiet, just the way I want it. 
+Ok, the job is done and world is quiet, just the way I want it.
 Bomb Squad Choice Crate
 Popular Choice Box
 Rampage United Choice Crate
@@ -30157,7 +30293,7 @@ What is Kelly a fan of?
 Correct answer: [FFBA00]B (Dancing)[-]
 You ever get the urge to go to a river and get a fish for dinner?
 You're thinking about Antonio, aren't you.
-He was... Like an uncle. The tough love uncle. 
+He was... Like an uncle. The tough love uncle.
 More like a father. He taught us how to cook fish and rabbit over an open fire. That's some father-material right there.
 Sometimes you are really weird, Maxim. Almost as weird as that time you somehow found marshmallows on Bermuda and made S'mores.
 How is that weird? Food is essential to survival!
@@ -30791,7 +30927,7 @@ Booyah Day Login Rewards is now over! See you next time!
 Player
 Your Potential
 Enter
-Countdown to Booyah! 
+Countdown to Booyah!
 Get ready to unlock your Booyah potential
 [fff679]{0}[-]/{1} friends
 reached [S0]
@@ -31723,7 +31859,7 @@ The weapon entity obtained
 One-way
 Status
 Operation
-The basic arithmetic operations. Currently, integer operations include addition, subtraction, multiplication, division, and remainder, and the float operations include addition, subtraction, multiplication, and division. 
+The basic arithmetic operations. Currently, integer operations include addition, subtraction, multiplication, division, and remainder, and the float operations include addition, subtraction, multiplication, and division.
 Owner entity
 The entity whose wallet to obtain
 Percentage adjustment
@@ -34022,7 +34158,7 @@ FFWS: Fight As One lobby music
 Prelude to Battle
 FFWS 2022 Bangkok theme music
 Fight As One - FFWS 2022 BANGKOK
-"Free Fire MAX x Yaya"\n\nStand out, Victory, and Friendship. This is Yaya's New World, BOOYAH!
+"Free Fire India x Yaya"\n\nStand out, Victory, and Friendship. This is Yaya's New World, BOOYAH!
 Moonlight Memories Ost. LUNA
 Translated based on the Booyah Day Feel the Fire song
 JKT48 - Feel The Fire
@@ -35167,8 +35303,8 @@ Legendary CS Lucky Gun Package III
 Myth Nightrider Bundle
 Open to receive the Ebony & Ivory weapon set.
 Ebony & Ivory (USP) Bundle
-Extreme BR Gun Package 
-Extreme CS Gun Package 
+Extreme BR Gun Package
+Extreme CS Gun Package
 Crocotamer Bundle
 Neo Evergreen Bundle
 Lacuna Genotype Bundle
@@ -35228,9 +35364,9 @@ Nocturnal Hoot Package
 One in a Million Collection
 Name Change Card Package
 Damage Dealers Package
-BR Gun Package 
-BR Character Package 
-CS Gun Package 
+BR Gun Package
+BR Character Package
+CS Gun Package
 CS Character Package
 Legendary BR Lucky Gun Package I
 Legendary BR Lucky Gun Package II
@@ -36297,7 +36433,7 @@ Fish in the sky
 Koi Skyfin
 MP5 - Achiever
 MP5 - Candy Bunny
-Free Fire MAX x Carla's Dreams\nThe Masked Adventures\nRunning to the Booyah
+Free Fire India x Carla's Dreams\nThe Masked Adventures\nRunning to the Booyah
 Adidasii gri
 "Mission: Makeover" lobby music
 Style It Up
@@ -37974,7 +38110,7 @@ Forest Candy
 Monk Token
 Blissful day comes to us
 Ramadan Token
-Rune Stone Token 
+Rune Stone Token
 Runestone Token
 Sacred Rune Token
 Smiley Token
@@ -39880,7 +40016,7 @@ Please equip a pet first
 Special effects when attacking
 Wear the corresponding outfit to trigger this special effect when jumping over a window.
 Triggered by jumping over a window
-Wear the corresponding outfit to trigger this special effect when switching guns. 
+Wear the corresponding outfit to trigger this special effect when switching guns.
 Triggered by switching guns
 Tap to see privileges
 Wear the specific outfit to trigger special effects when jumping
@@ -40223,7 +40359,7 @@ Method
 Delete script
 Delete script [Script Name] for [Entity]
 Randomize
-Randomize listed elements 
+Randomize listed elements
 Visible on back
 Dual-Wielding Weapon Type
 Extra damage on the downed
@@ -41378,7 +41514,7 @@ Max. Rank: [S0]
 FAIRGAME
 BOOYAH PASS
 Your collections are here
-Contest
+Online Cup
 Tap to view more features
 ESPORTS
 EVENTS
@@ -42142,7 +42278,7 @@ Transform
 Scout
 Survive
 Ready
-Wait for the current skill effect to complete before using this skill
+Other skill in effect. Cannot use this yet.
 Skill disabled by A124
 Location Exposed
 Skill is under cooldown. Temporarily unavailable.
@@ -42231,7 +42367,7 @@ You have reached our daily healthy gaming limit. Please come back online on
 Notification
 Login not supported. Please update the game to the latest version in your region's official app store.
 Free Fire India is set in a virtual world and not based on the real world. Don't worry if you're eliminated, respawn awaits.\n\nGood luck and have fun!
-Free Fire India
+Information
 The first launch of the game may take longer. The game is loading, please wait...
 Resource loading, please wait
 Improper Avatar
@@ -43246,7 +43382,7 @@ Unlocked all phases of the Defense Airdrop [ffba00]{0}[-]/{1} time(s)
 Get eliminated by an airdrop once
 Ace in the 7th round of a CS mode match
 Get knocked down while reviving at a Revival Point but successfully reviving teammates in such state
-Eliminate 1 enemy with the default landing weapon (G18) after being revived in duo/squad BR mode
+Eliminate 1 enemy with the default landing weapon (Bizon) after being revived in duo/squad BR mode
 Ace with fists in CS mode
 Own [ffba00]{0}[-]/{1} rifle skin(s)
 Own [ffba00]{0}[-]/{1} SMG skin(s)
@@ -43332,7 +43468,7 @@ Available Time: {0}
 Coming soon!
 Overall Points
 You can view your achievements on your profile page. Tap the badge to view the achievement details and how to unlock it. Battle achievements do not include data accumulated in rooms. Ranked-related record starts from BR-Ranked S20 and CS-Ranked S6.
-All
+Standard
 Current points: {0}\nAttain achievements to earn achievement points and receive more rewards!
 The rewards that can be received upon completion
 {0} Points
@@ -44057,7 +44193,7 @@ Too many actions. Please try again in {0}s.
 Your team is ready. Come back and start matchmaking!
 Your team is waiting for you. Come back and get ready!
 Offline Friend Invitation
-Accumulating Intimacy Scores:\n1. Play matches with the friend and earn Intimacy Scores according to the gaming duration.\n2. Send likes to the friend.\n3. Send gifts to the friend and earn Intimacy Scores according to the amount of Gold or Diamonds consumed.\n4. There is a daily limit on the amount of Intimacy Scores that can be earned from each method.\n5. When your Intimacy Score with a friend exceeds a certain value, you will receive the Close Friend Online notification when that friend comes online.
+Accumulating Intimacy Scores:\n1. Play matches with the friend and earn Intimacy Scores according to the gaming duration.\n2. Send likes to the friend.\n3. Send gifts to the friend and earn Intimacy Scores according to the amount of Gold or Diamonds consumed.\n4. There is a daily limit on the amount of Intimacy Scores that can be earned from each method.\n5. When your Intimacy Score with a friend exceeds a certain value, you will receive the Close Friend Online notification when that friend comes online.\n6. You can send offline invites to friends once your Intimacy Score with them exceeds a certain value.
 Voice Pack
 Voice pack is not downloaded yet. The {0} pack size is {1}M. Confirm to download?
 Severe Toxic Behavior
@@ -46611,7 +46747,7 @@ A new type of collection. Equip in Vault to have a special posture when jumping 
 Equip this to have a special posture when using Med Kits.
 Default - No Special Using Med Kits Posture
 Using Med Kits Posture (Frostfire)
-Equip this to have a special falling posture in-match.
+Equip this to have a special falling posture in-match
 Default - No Special Falling Posture
 Falling Posture (Frostfire)
 Equip this to have a special jumping posture in-match.
@@ -47649,7 +47785,7 @@ Gezira
 Blue Nile
 Central Darfur
 East Darfur
-Gezira 
+Gezira
 Kassala
 Khartoum
 North Darfur
@@ -48623,7 +48759,7 @@ Nostalgia Box
 Pencil Box
 Ramadan Festive Box
 Shoes Box 1
-Snack Box 
+Snack Box
 Strength Box
 Suit Box 1
 Sweet Love Box
@@ -51894,7 +52030,7 @@ Players on this platform will automatically follow movement and rotation
 Physical Object
 Can apply force to it
 Pi
-The mathematical constant π (Pi) 
+The mathematical constant π (Pi)
 Player List
 Player list
 Character Skill ID
@@ -52057,7 +52193,7 @@ Wiped out multiple teams in a single match
 Daring Win
 Successfully completed the Solo Dare and BOOYAHed
 Guardian Angel
-Cumulatively revive teammates {0} times 
+Cumulatively revive teammates {0} times
 Crucial Help-Up
 Help up a teammate who then knocks down {1} opponent(s) in {0}s
 Guardian Angel
@@ -52356,7 +52492,7 @@ The downed teammate is currently being helped up
 There are no teammates to help up
 An upgraded version of the Heal Pistol with increased healing power and the capability to help up downed teammates from a distance
 Heal Pistol-Y
-[b]Damage:[/b] The power of the weapon\n[b]Rate of Fire:[/b] The number of shots fired per minute\n[b]Range:[/b] The effective shooting distance\n[b]Accuracy:[/b] The stability of the weapon while firing\n[b]Movement Speed:[/b] The movement speed while carrying the weapon\n[b]Magazine:[/b] The number of ammo the weapon can hold at once\n[b]Reload Speed:[/b]The time it takes to reload\n[b]Armor Penetration:[/b] The weapon's ability to penetrate enemy armor\n[b]Healing:[/b] The value of each healing instance\n[b]Explosion Range:[/b] The explosion impact range of the weapon's ammunition
+[b]Damage:[/b] The power of the weapon\n[b]Rate of Fire:[/b] The number of shots fired per minute\n[b]Range:[/b] The effective shooting distance\n[b]Accuracy:[/b] The stability of the weapon while firing\n[b]Movement Speed:[/b] The movement speed while carrying the weapon\n[b]Magazine:[/b] The number of ammo the weapon can hold at once\n[b]Reload Speed:[/b]The time it takes to reload\n[b]Armor Penetration:[/b] The weapon's ability to penetrate enemy armor\n[b]Healing:[/b] The value of each healing instance\n[b]Explosion Range:[/b] The explosion impact range of the weapon's ammunition\n[b]Recoil:[/b] How far the crosshair rises during sustained fire. The higher the value, the more it rises.
 High damage but relatively low rate of fire, ideal for mid-range combat
 Balanced, ideal for mid-range combat
 Ideal for close-to-mid-range combat with a rapid fire rate
@@ -54785,7 +54921,7 @@ Not on leaderboard
 Region
 This Week
 Others
-1. Added location-based leaderboard for ranked matches based on players' rank score or stars.\n2. Ranked Glory Titles will reset [ffba00]every Monday[-] at 1:00 AM. Titles obtained are retained for a week.\n3. Regional Ranked Leaderboard requires at least Grandmaster to be qualified and updates in real time. Regional Ranked Glory Titles will be [ffba00]displayed automatically[-] and cannot be unequipped.\n4. Your starting leaderboard rank in the new season will be influenced by your rank in the previous season.
+1. Added location-based leaderboard for ranked matches based on players' rank score or stars.\n2. Ranked Glory Titles will reset [ffba00]every Monday[-] at 1:00 AM. Titles obtained are retained for a week.\n3. Regional Ranked Leaderboard requires at least Grandmaster to be qualified and updates in real time. Regional Ranked Glory Titles will be [ffba00]displayed automatically[-] and cannot be unequipped.\n4. Your starting leaderboard rank in the new season will be influenced by your rank in the previous season.\nRanked Glory Titles may not be usable on guest accounts.
 Leaderboard Rules
 Weapon ({0})
 This Week's Glory Titles
@@ -54911,25 +55047,25 @@ AI Search Results
 No blocks found
 Regular Search Results
 Search for blocks
-2020 Free Fire MAX x CR7
-2022 Free Fire MAX x BTS
-2023 Free Fire MAX x Lamborghini
-Free Fire MAX x Alok
-2023 Free Fire MAX x Devil May Cry 5
-2023 Free Fire x Demon Slayer: Kimetsu no Yaiba
-2024 Free Fire MAX x BLUE LOCK
-2021 Free Fire MAX x Attack on Titan
-2022 Free Fire MAX x Assassin's Creed
-2020 Free Fire MAX x Money Heist
-2021 Free Fire MAX x One Punch Man
-2021 Free FireMAX x DVLM
-2021 Free Fire MAX x Venom: Let There Be Carnage
-2020 Free Fire MAX x KSHMR
-2020 Free Fire MAX x Ragnarok
-2022 Free Fire MAX x Justin Bieber
-2021 Free Fire MAX x McLaren
-2021 Free Fire MAX x Street Fighter V
-2023 Free Fire MAX x Spider-Man: Across the Spider-Verse
+2020 Free Fire India x CR7
+2022 Free Fire India x BTS
+2023 Free Fire India x Lamborghini
+Free Fire India x Alok
+2023 Free Fire India x Devil May Cry 5
+2023 Free Fire India x Demon Slayer: Kimetsu no Yaiba
+2024 Free Fire India x BLUE LOCK
+2021 Free Fire India x Attack on Titan
+2022 Free Fire India x Assassin's Creed
+2020 Free Fire India x Money Heist
+2021 Free Fire India x One Punch Man
+2021 Free Fire India x DVLM
+2021 Free Fire India x Venom: Let There Be Carnage
+2020 Free Fire India x KSHMR
+2020 Free Fire India x Ragnarok
+2022 Free Fire India x Justin Bieber
+2021 Free Fire India x McLaren
+2021 Free Fire India x Street Fighter V
+2023 Free Fire India x Spider-Man: Across the Spider-Verse
 Equip to transform your look via the Emote wheel
 Look Changer
 Expired Team Invites
@@ -55559,13 +55695,13 @@ Parang - Aurora's Shade
 Parang - Taped Delivery
 Parang - Pushpa 2: The Rule
 The Nine Tails Theme
-The official collaboration music of Free Fire MAX x Matuê
+The official collaboration music of Free Fire India x Matuê
 Bang Bang
 Make your school proud!
 GYC 2024 Theme Song
 The Regalia campaign lobby music
 Regalia: Earned Not Given
-The collaboration music of Free Fire MAX x NARUTO SHIPPUDEN
+The collaboration music of Free Fire India x NARUTO SHIPPUDEN
 Naruto Main Theme
 Winterlands 2024 lobby music
 Aurora - Winterlands 2024
@@ -56092,8 +56228,8 @@ Nine Tails Strikes
 Naruto Battle Card
 Battle Card
 Lone Wolf [fs=18](Daily limit: {0}/{1})[/fs]
-Free Fire MAX x NARUTO SHIPPUDEN Collab Has Started!
-Claim Your Free Fire MAX x NARUTO SHIPPUDEN Collab Login Rewards!
+Free Fire India x NARUTO SHIPPUDEN Collab Has Started!
+Claim Your Free Fire India x NARUTO SHIPPUDEN Collab Login Rewards!
 Daily Tasks
 Daily tasks reset everyday at 4:00AM
 BR Daily Limit: {0}/{1}
@@ -56444,7 +56580,7 @@ Please wait...
 AI Map Generate
 No one has joined you yet
 A player has joined you
-2025 Free Fire MAX x NARUTO SHIPPUDEN
+2025 Free Fire India x NARUTO SHIPPUDEN
 Skip
 Default - No Super Emote
 Summoning Jutsu! Gamabunta answered [FFB300]{0}[-]'s summon.
@@ -57880,7 +58016,7 @@ Evacuation
 Battle Score
 Beta Season
 Bronze - Master: Reach the rank to receive the rewards.\nGrandmaster: Reach and stay in the rank to receive the rewards.\nNote: Beta Season
-Time Survived 
+Time Survived
 SO-Ranked
 Stats will be cleared after the season ends
 Given your excellent Behavior Rating, we have prioritized your report and fully processed it. Your report is successful.
@@ -58992,7 +59128,7 @@ Enter your date of birth to receive a special Prime Birthday Gift on your birthd
 Your date of birth is visible only to you
 Prime Gift!
 Dear {0},
-Thank you for accompanying us on our Free Fire MAX journey.\nOn this special day, we have prepared a gift for you as a token of our appreciation for your support.\nYou mean so much to us, and we wish you a wonderful day!
+Thank you for accompanying us on our journey.\n{0} is here! We have prepared a gift for you as a token of our appreciation for your support.\nYou mean so much to us, and we wish you a wonderful day!
 Game Team
 Prime {0} Symbol
 Extended Blacklist
@@ -59019,7 +59155,7 @@ Prime Level Details
 Prime Level
 Your Points: {0}
 {0} Points
-1. Prime is an exclusive status that you can unlock for the first time by obtaining just {0} diamonds.\n2. There are 8 Prime Levels, each offering unique privileges. Higher levels include all the privileges of the lower levels.\n3. Your Prime level increases as you earn Prime Points, which are accumulated over your account's history.\n4. Prime Score is increased by obtaining diamonds (1 diamond = 1 point).\n5. Once you become a Prime player, you need to increase your Prime Score by any amount each month to maintain your current Prime level.\n6. If your Prime Score is unchanged in the entire month, you will drop down 1 Prime level on the first day of the next month at 4 am. However, you will not drop lower than Level 1.\n7. If your Prime Level drops, you can instantly restore it to the highest level you've previously reached by increasing your Prime Score by any amount.\n8. The Monthly Prime Leaderboard will reset on the first day of each month at 4am, the Yearly Prime Leaderboard on first day of the year at 4 am.\n9. The anonymous feature on Prime Leaderboard will take effect 10 minutes after turning it on.
+1. Prime is an exclusive status that you can unlock for the first time by obtaining just {0} diamonds.\n2. There are 8 Prime Levels, each offering unique privileges. Higher levels include all the privileges of the lower levels.\n3. Your Prime level increases as you earn Prime Points, which are accumulated over your account's history.\n4. Prime Score is increased by obtaining diamonds (1 diamond = 1 point).\n5. Once you become a Prime player, you need to increase your Prime Score by any amount each month to maintain your current Prime level.\n6. If your Prime Score is unchanged in the entire month, you will drop down 1 Prime level on the first day of the next month at 4 am. However, you will not drop lower than Level 1.\n7. If your Prime Level drops, you can instantly restore it to the highest level you've previously reached by increasing your Prime Score by any amount.\n8. The Monthly Prime Leaderboard will reset on the first day of each month at 4am, the Yearly Prime Leaderboard on first day of the year at 4 am.\n9. The anonymous feature on Prime Leaderboard will take effect 10 minutes after turning it on.\n10. Avatar frame rewards from Prime may not be usable on guest accounts.
 Prime Invite
 Gain [S0] to return to Prime {0}
 Setting
@@ -59701,8 +59837,8 @@ Infinity Facepaint
 Sparkling Gems Facepaint
 Super Striker (Facepaint)
 Monson Mark Facepaint
-2025 Free Fire MAX x Nailoong
-2025 Free Fire MAX x Squid Game
+2025 Free Fire India x Nailoong
+2025 Free Fire India x Squid Game
 Collage Stylist (Mask)
 Lead Rose (Mask)
 Infinity Conductor (Mask)
@@ -60233,8 +60369,8 @@ Legend Count
 Highest Score
 Dalgona Energizer
 Poke
-Free Fire MAX x Squid Game Collab now live!
-Free Fire MAX x Squid Game
+Free Fire India x Squid Game Collab now live!
+Free Fire India x Squid Game
 Don't move!
 Motion detected
 Game finished
@@ -60550,9 +60686,9 @@ Enemy team has captured the Divine Tree Airdrop
 Divine Tree Airdrop will appear in this round
 Your team has captured the Divine Tree Airdrop
 Tsukuyomi
-Tsukuyomi Airdrops will appear in the affected areas after Tsukuyomi ends
+Complete elimination task to unlock Tsukuyomi Airdrop
 Affected by Tsukuyomi
-Tsukuyomi has ended. Tsukuyomi Airdrop will appear.
+Tsukuyomi has ended
 Points reached. Red Moon will appear.
 Faster EP Conversion
 EP conversion increases by {0}
@@ -60563,7 +60699,7 @@ Move {1} faster for {0}s
 Gain {0} EP and faster EP Conversion for {1}s
 Jiraiya's Scope
 Booyahed with Jiraiya's Scope. A new inspiration!
-The telescope that Jiraiya uses to seek inspiration for his writing 
+The telescope that Jiraiya uses to seek inspiration for his writing
 This area is dangerous! Evacuate as fast as you can!
 Shadow Soldier
 Attention! You need to grab supplies in the field for this special op.
@@ -60841,7 +60977,7 @@ Orange Delivery Jacket
 Yellow Delivery (Top)
 Solarush! Voice Pack
 8th Anniversary Voice Pack
-Free Fire MAX x Squid Game Collab Voice Pack
+Free Fire India x Squid Game Collab Voice Pack
 Tung Tung Tung Sahur Voice Pack
 LOUD Voice Pack
 Thala Stump Mic Collection
@@ -60854,7 +60990,7 @@ Criminal Mayhem
 Trendy Sound
 Solarush! Voice Pack
 8th Anniversary Voice Pack
-Free Fire MAX x Squid Game Collab Voice Pack
+Free Fire India x Squid Game Collab Voice Pack
 Tung Tung Tung Sahur Voice Pack
 LOUD Voice Pack
 Thala Stump Mic Collection
@@ -61114,7 +61250,7 @@ RAMPAGE: UNITED
 BOOYAH DAY 2022
 WINTERLANDS: SUB ZERO
 6TH ANNIVERSARY
-FREE FIRE MAX X DEMON SLAYER: KIMETSU NO YAIBA
+FREE FIRE INDIA X DEMON SLAYER: KIMETSU NO YAIBA
 WINTERLANDS: FROSTFIRE
 THE CHAOS
 THE PARADOX
@@ -61415,7 +61551,7 @@ Diwali 2025 lobby music
 Original Lobby Music (Bollywood Diwali)
 Sholay theme song
 Original Lobby: 50 Years of Sholay Ver.
-The collaboration music of Free Fire MAX x NARUTO SHIPPUDEN Chapter 2
+The collaboration music of Free Fire India x NARUTO SHIPPUDEN Chapter 2
 Pain Theme Song
 Trouble Night theme song
 TROUBLE NIGHT
@@ -61650,14 +61786,14 @@ Ninja Battle Token
 Ninja Fight Token
 Naruto Universal Token
 Red Ninja Voucher
-Blue Ninja Voucher
+Spin Shard
 Itachi Ascension Voucher
 Madara Wheel Voucher
 MP40 Wheel Voucher
 Obito Wheel Voucher
 Pain Tendo Wheel Voucher
 Rogue Ninja Headband
-2025 Free Fire MAX x Soul Land
+2025 Free Fire India x Soul Land
 Itachi Headwear
 Minato Headwear
 Madara Headwear
@@ -61900,7 +62036,7 @@ CS-Peak is ending soon
 A new CS-Peak season has started!
 Get [x0.4][S0][-][FFBA00]{0}[-] more to unlock [FFBA00]CS-Peak[-]
 Peak mode not open at the moment
-[FFBA00]1. Qualifications[-]\n1.1 Rank: The participant must have reached a certain rank in the season in order to play the Peak mode.\n1.2 Time: The participant can only play Peak matches from 6:00 pm to 12:00 am.\n\n[FFBA00]2. Peak Points[-]\n2.1 After a Peak match ends, players' Peak Points will change based on their in-match performance and the match results.\n2.2 The initial Peak Points start at 1200. The Peak Points from the last season will be partially passed down to the next based on certain rules.\n2.3 Peak Rewards will be available when players obtain the corresponding Peak Points and will be reset once the new season starts.\n\n[FFBA00]3. Matchmaking Rules[-]\n3.1 The Peak mode is by default solo play. All players stay anonymous starting from the loading page until the current Peak match ends, after which their names are revealed.\n3.2 No simulators are allowed in the Peak mode.
+[FFBA00]1. Qualifications[-]\n1.1 Rank: The participant must have reached a certain rank in the season in order to play the Peak mode.\n1.2 Time: The participant can only play Peak matches from 6:00 pm to 12:00 am.\n\n[FFBA00]2. Peak Points[-]\n2.1 After a Peak match ends, players' Peak Points will change based on their in-match performance and the match results.\n2.2 The initial Peak Points start at 1200. The Peak Points from the last season will be partially passed down to the next based on certain rules.\n2.3 Peak Rewards will be available when players obtain the corresponding Peak Points and will be reset once the new season starts. (Avatar frames and titles earned through Peak mode may not be usable on guest accounts.)\n\n[FFBA00]3. Matchmaking Rules[-]\n3.1 The Peak mode is by default solo play. All players stay anonymous starting from the loading page until the current Peak match ends, after which their names are revealed.\n3.2 No simulators are allowed in the Peak mode.
 Weekly Top 10
 Reach [x1.8][S0][-] [x1.6][S1][-][FFBA00]{0}[-] to unlock
 CS-Peak Unlocked
@@ -62290,7 +62426,7 @@ Win rewards after completing a trial!
 Try Again
 Ninjutsu & Ninja Tool
 Bundle Collection
-Collect [fec21c]4[-] out of 6 NARUTO SHIPPUDEN outfit bundles to unlock the grand prize!
+Collect [fec21c]5[-] out of 7 NARUTO SHIPPUDEN outfit bundles to unlock the grand prize!
 You actually endured that?
 Download and participate in the "Epic Ninja Trials" event and get a free Orochimaru Bundle and Akatsuki Title as rewards!
 Itachi Ascension
@@ -62567,7 +62703,7 @@ Universal Ring Voucher (expires on 31 Oct 2025)
 Universal Ring Voucher (expires on 30 Nov 2025)
 Universal Ring Voucher (expires on 31 Dec 2025)
 Warrior Voucher
-2025 Free Fire MAX x Sholay
+2025 Free Fire India x Sholay
 VIP Box
 Lone Wolf Ranked Leaderboard Reward
 Hot tubbing
@@ -63294,7 +63430,7 @@ Use active skill to force enemies out of the cover and knock them down with the 
 Longshot
 Use active skill to mark an enemy and reduce their healing, and take them out with a headshot
 Damage Dealer
-Throws a [FFB300]{0}-HP[-] plushie. The plushie lasts for [FFB300]{3}s[-], ignores obstacles and can fly up to [FFB300]{1}m[-] ([FFB300]{2}m[-] in BR). The plushie will track the nearest enemy in sight within [FFB300]{4}m[-] range and explode to create an [FFB300]{5}m-radius[-] dreamy space. Inside the space, the user and their enemies [FFB300]cannot place Gloo Walls[-]. Their enemies also lose [FFB300]{6} HP[-]/s. The space disappears once the plushie is destroyed. The destroyer will be marked for [FFB300]{7}s[-]. Cooldown: [FFB300]{8}s[-].
+Throws a [FFB300]{0}-HP[-] plushie. The plushie lasts for [FFB300]{3}s[-], ignores obstacles and can fly up to [FFB300]{1}m[-] ([FFB300]{2}m[-] in BR). The plushie will track the nearest enemy in sight within [FFB300]{4}m[-] and create an [FFB300]{5}m-radius[-] dreamy space, revealing enemies affected for a short time. Inside the space, the user and their enemies [FFB300]cannot place Gloo Walls[-]. Their enemies also lose [FFB300]{6} HP[-]/s. The space disappears once the plushie is destroyed. The destroyer will be marked for [FFB300]{7}s[-]. Cooldown: [FFB300]{8}s[-].
 Tracking enemy
 Cryo Mind
 Throws a plushie to create a dreamy space where Gloo Walls cannot be deployed and enemies take damage over time
@@ -64206,7 +64342,7 @@ Marker limit reached
 No route to clear
 No route to withdraw
 Mark several points on the map to plan a route
-Super Leg Pockets gives you Bonfire, Katana, stronger armor, and more! 
+Super Leg Pockets gives you Bonfire, Katana, stronger armor, and more!
 Teammates within {0}m will receive slow healing and combat boosts
 Super Bonfire
 Tap to confirm
@@ -64447,9 +64583,9 @@ Hero Voucher
 Reindeer Voucher
 Universal Ring Voucher
 Winterlands Voucher
-2026 Free Fire MAX x Choppy Cuts
-2025 Free Fire MAX x Digimon Adventure
-2026 Free Fire MAX x HEARTROCKER
+2026 Free Fire India x Choppy Cuts
+2025 Free Fire India x Digimon Adventure
+2026 Free Fire India x HEARTROCKER
 FFWS 2025 GF Team Avatar Choice Crate
 FFWS 2025 Team Jersey Choice Crate
 Special Box
@@ -65198,7 +65334,7 @@ Tournament Reward Return
 Here are the remaining diamonds from the tournament rewards you provided. Check now!
 Congratulations! You've won the following rewards for your excellent performance in the tournament!
 Tournament Rewards
-Showmatch
+Tournaments
 Team Banner
 {0}[FF1E00] was knocked down[-] (by {1}'s skill)
 Not supported for custom rooms
@@ -65655,8 +65791,8 @@ No search result
 They are not your friend yet and cannot be requested to become your guardian
 They are not eligible to be a guardian
 Unverified
-Under 12
-12-17
+Under 13
+13-17
 18 or older
 Secondary Verification
 Please verify your age info\nPlease note that after this verification, you will not be able to verify again for a short period
@@ -65934,7 +66070,7 @@ Squad only
 Matchmaking is based on the highest Peak Points within your team
 {0} Squad Glory
 Squad Glory Season
-[FFBA00]1. Qualifications[-]\n1.1 Rank: The participant must have reached a certain rank in the season in order to play the Peak mode.\n1.2 Time: The participant can only play Peak matches from 6:00 pm to 12:00 am.\n\n[FFBA00]2. Peak Points[-]\n2.1 After a Peak match ends, players' Peak Points will change based on their in-match performance and the match results.\n2.2 The Peak Points from the last season will be partially passed down to the next based on certain rules.\n2.3 Peak Rewards will be available when players obtain the corresponding Peak Points and will be reset once the new season starts.\n\n[FFBA00]3. Matchmaking Rules[-]\n3.1 The Peak mode is squad play only, and the matchmaking is based on the highest Peak Points within the 4-player team.\n3.2 All players stay anonymous starting from the loading page until the current Peak match ends, after which their names are revealed.\n3.3 No simulators are allowed in the Peak mode.
+[FFBA00]1. Qualifications[-]\n1.1 Rank: The participant must have reached a certain rank in the season in order to play the Peak mode.\n1.2 Time: The participant can only play Peak matches from 6:00 pm to 12:00 am.\n\n[FFBA00]2. Peak Points[-]\n2.1 After a Peak match ends, players' Peak Points will change based on their in-match performance and the match results.\n2.2 The Peak Points from the last season will be partially passed down to the next based on certain rules.\n2.3 Peak Rewards will be available when players obtain the corresponding Peak Points and will be reset once the new season starts. (Avatar frames and titles earned through Peak mode may not be usable on guest accounts.)\n\n[FFBA00]3. Matchmaking Rules[-]\n3.1 The Peak mode is squad play only, and the matchmaking is based on the highest Peak Points within the 4-player team.\n3.2 All players stay anonymous starting from the loading page until the current Peak match ends, after which their names are revealed.\n3.3 No simulators are allowed in the Peak mode.
 Stay Tuned
 Party Parkour (Beta)
 New parkour mode with new characters, better controls, and a built-in Leaderboard.\nThis mode is still in testing phase and doesn't support player-related blocks. We will continue to add more features in future!
@@ -66047,9 +66183,9 @@ The player interaction HUD
 Take Photo HUD
 The HUD for the in-match photo system
 Vertical Scroll Amount
-A float value in the range [0.0, 1.0] to indicate the vertical scroll progress (0.0 = at the start position, 1.0 = at the end position)
+A float value in the range [0.0, 1.0] to indicate the vertical scroll progress (0.0 = at the start position, 1.0 = at the end position). Client/server restriction: Reading and writing this property is effective only on the client. On the server, reading always returns a fixed default value, and writing has no effect.
 Horizontal Scroll Amount
-A float value in the range [0.0, 1.0] to indicate the horizontal scroll progress (0.0 = at the start position, 1.0 = at the end position)
+A float value in the range [0.0, 1.0] to indicate the horizontal scroll progress (0.0 = at the start position, 1.0 = at the end position). Client/server restriction: Reading and writing this property is effective only on the client. On the server, reading always returns a fixed default value, and writing has no effect.
 Bone Rotation
 World‑space rotation of the bone node as Euler angles (X, Y, Z = rotation around the corresponding axis in degrees)
 In-Game_Matching_Out-of-Range
@@ -66657,7 +66793,7 @@ Eclipse Voucher
 Universal Lunar New Year voucher
 Party Voucher
 Ramadan Voucher
-2026 Free Fire MAX x Jujutsu Kaisen
+2026 Free Fire India x Jujutsu Kaisen
 Loadout Choice Crate
 Mouse feeding, stealth tech
 Cyber Assassin
@@ -67875,12 +68011,12 @@ Change binding info
 Unbind the current age info and re-verify? Please note: After this action, there will be a significant waiting period before you can use it again.
 Contact Customer Service
 The system has detected that your current region is [ffba00]India[-]. However, you are using a [ffba00]non-India[-] client and therefore cannot register.\nPlease check your network and make sure that you are not using a [ffba00]VPN/proxy[-] to change your region. If your region is correct, please download and install the latest Free Fire India client from the India app store to register.
-The system has detected that your account is in the [ffba00]India[-] region. The client you're currently using cannot log in to accounts from this region.\nPlease download and install the latest Free Fire India client from the India app store before registering. If you encounter any issues, please contact Customer Service.
+The system has detected that your account is in the [ffba00]India[-] region. The client you're currently using cannot log in to accounts from this region.\nPlease download and install the latest Free Fire India client from the India app store before logging in. If you encounter any issues, please contact Customer Service.
 The system has detected that your account is not in the [ffba00]India[-] region. Your current client is Free Fire India and only supports logins from accounts in the [ffba00]India[-] region. Please switch accounts or download the correct client for your region.\nIf you encounter any issues, please contact Customer Service.
 144 FPS
 Visibility
-The trial client version you are currently using will soon be migrated to a new client version. After the migration, all guest accounts will be lost. To protect your account, please bind your account as soon as possible.
-Your current trial client will soon be migrated to a new version. Your HUD settings will be lost during the migration. Please head to settings and upload your HUD settings to the cloud as soon as possible to protect your game experience.
+Guest accounts may be easily lost. Improve your account security now by binding your account.
+Upload your HUD settings to easily use it in another device. Save yourself the trouble of configuring the HUD settings again!
 Important Reminder
 Special Airdrop Exclusive Bundle 1
 Special Airdrop Exclusive Bundle 10
@@ -68849,7 +68985,7 @@ Flip Booth Voucher
 Flip Tower Voucher
 Gintama Blue Voucher
 Gintama Pink Voucher
-2026 Free Fire x GINTAMA
+2026 Free Fire India x GINTAMA
 Sunbathing, chitchatting
 Wandering Hunter
 Tired of endless fighting, Ray chose to leave the gang behind with help from Shirou's father. Since then, he has wandered through the hidden corners of different cities, protecting the weak with his own power.
@@ -69007,7 +69143,7 @@ Pitch
 Pitch
 Football Blast
 Fires football blasts that deal area damage to enemies
-Get off
+Get Off
 Ride
 Fire
 Extra resources for Social Island's additional gameplay
@@ -69715,7 +69851,7 @@ Jump
 Jump Spring
 Speed reduced due to A124's Thrill of Battle
 Movement speed reduced by [FFB300]{0}[-]%, lasts for [FFB300]{1}[-]s
-Unleashes an electromagnetic wave with a diameter of [FFB300]{0}m[-] that disables enemies' skill activation, inflicts [FFB300]{3} DMG[-], and interrupts their interaction countdown. Lasts for [FFB300]{1}s[-]. Cooldown: [FFB300]{2}s[-].
+Unleashes an electromagnetic wave with a range of [FFB300]{0}m[-] that disables enemies' skill activation and inflicts [FFB300]{3} DMG[-]. Enemies affected are revealed for a short time, and their interaction countdown is interrupted.  Lasts for [FFB300]{1}s[-]. Cooldown: [FFB300]{2}s[-].
 Active skill disabled for [FFB300]{0}[-]s
 Movement speed increased by [FFB300]{0}[-]%, lasts for [FFB300]{1}[-]s
 Unleashes an electromagnetic wave that disables enemies' skills
@@ -69801,7 +69937,7 @@ Allows for attacks while sprinting[S0]
 Weapon Switch Speed[S0], Armor Penetration[S0], Accuracy[S0]
 Armor Penetration[S0]
 DMG block → DMG reduction. Shield cannot be broken.[S0]
-{0} is at max level
+{0} is at max. level
 {0} upgraded to {1}
 Increased Armor Break
 Increases damage potential against armored enemies
@@ -69877,7 +70013,7 @@ edged out {1} in {0}!
 clinched a narrow victory in {0}!
 is crushed by you {0} time(s) this week!
 Friend's Wins This Week
-Fun Recap
+K.O. Recap
 Show Win Rate
 Matches: [FFB300]{0}[-]
 Win Rate: [FFB300]{0}[-]
@@ -69983,7 +70119,7 @@ Mark of Honor
 Heart Swing
 The Champion Is Here!
 Keytar Jam
-kitten Accordion
+Kitten Accordion
 Smooth Jam
 Drum Jam
 Celebration Dance
@@ -70002,17 +70138,17 @@ G36 - S52 Exclusive: Baa Baa
 Gloo Wall - Crisp Slices
 Gloo Wall - Scarlet Wolf
 Gloo Wall - Scarlet Door
-Gloo Wall - S38 Exclusive: Crisp
+Gloo Wall - CS-Ranked Exclusive: Crisp
 Gloo Wall - Slothful Desire
 Gloo Wall - Thunderwall MVP
-Gloo Wall - EWC 2026
+Gloo Wall - FFWS Co-Creation
 Gloo Wall - Disco Groove
 Gloo Wall - Captain of Courage
 Gloo Wall - Infinix
 Gloo Wall - Rey's Wings
 Gloo Wall - Fracture Duo
 Gloo Wall - Dimension Explosion
-Gloo Wall - S52 Exclusive: Baa Baa
+Gloo Wall - BR-Ranked Exclusive: Baa Baa
 Gloo Wall - lnwTrue
 Gloo Wall - Baby Eagle
 Grenade - Apple Countdown
@@ -70071,11 +70207,11 @@ M500 - Pristine Spica
 Parang - Electro Morphosis
 Parang - Dimensional Bruiser
 Parang - S53 Exclusive: Spica
-Parang - SEA Fall 2026
+Parang - FFWS GF 2026
 Parang - Baa Baa Woof
 MAG-7 - Scarlet Destiny
 Boat of Luxury
-Fractured Descent
+Skydive - Fractured Descent
 Tenxi collab theme song
 Cari yang Baru
 AAA collab theme song
@@ -70119,7 +70255,7 @@ Horse - Moonshine
 Jeep - Crisp Green
 Jeep - Scarlet Samurai
 Jeep - Dimensional Drift
-Jeep - SEA Fall 2026
+Jeep - FFWS GF 2026
 Monster Truck - Cotton Wraps
 Monster Truck - S52 Exclusive: Baa Baa
 Motorbike - Fractured Feathers
@@ -70667,6 +70803,9 @@ Heist Token
 Fascade Token
 Microphone Token
 Music Token
+Fire Scroll
+Earth Scroll
+Water Scroll
 Orange Shard
 Yellow Shard
 Purple Shard
@@ -71334,7 +71473,7 @@ Baby Eagle (Head)
 Scarlet Cinder (Facepaint)
 Butterfly Facepaint
 Fractured Glow (Facepaint)
-SEA Fall 2026 (Facepaint)
+FFWS GF 2026 (Facepaint)
 Groovy Gaze (Facepaint)
 Crisp Green (Mask)
 Scarlet Warrior (Mask)
@@ -71827,7 +71966,7 @@ Spin canceled! No diamonds spent.
 Only {1} out of {0} spins are used because all prizes are claimed.
 ALL PRIZES
 RULES
-1. Join the rush! Other players are here on the same board with you to spin together.\n2. Prizes left will decrease when other players spin!\n3. Each board starts with the exact same set and quantity of prizes.\n4. Spin with diamonds to win prizes from a random tier on the board.\n5. Higher-tier prizes are limited on each board.\n6. You can change to the next board if the prize you want is gone, but you cannot return to the same board again.\n7. If all prizes (or guaranteed prizes) are gone, you will automatically be changed to a new board with different prize quantities left.\n8. Rush against other players to win your prizes before they are all gone!
+1. Join the rush! Other players are here on the same board with you to spin together.\n2. Prizes left will decrease when other players spin!\n3. Each board starts with the exact same set and quantity of prizes.\n4. Spin with diamonds to win prizes from a random tier on the board.\n5. Higher-tier prizes are limited on each board.\n6. If the prize you want has few left or has been claimed by other players, you can move to the next board, but you cannot return to the same board again.\n7. You can switch to the next board once every {0}s, but you cannot return to a previous board.\n8. If all prizes (or guaranteed prizes) are gone, you will automatically be changed to a new board with different prize quantities left.\n9. Rush against other players to win your prizes before they are all gone!
 NEW PRIVILEGE
 Be the first to spin!
 Customize your message!
@@ -71939,7 +72078,9 @@ A high-damage sniper rifle that fires two rounds in quick succession. Strong muz
 TEC-9
 A high-fire-rate pistol with excellent close-range burst damage, ideal as a flexible secondary weapon
 Recoil
+THROWABLE
 Area collapsing
+Received movement speed buff after swinging
 Select 1 player as the Bounty Target
 Admin Hunt
 Make Admin the Bounty Target for all players
@@ -71950,7 +72091,7 @@ Leg size x{0}
 Body size x{0}
 Skill Cooldown
 HP Recovery
-Full-Body Size
+Full-Body
 Arm Size
 Head Size
 Leg Size
@@ -71992,13 +72133,13 @@ Buffs
 Items
 Lightning
 Transform
-Freecam
+Spectator Mode
 Give {0} to [ffe400]{1}[-]?
 Start voting now? (Effective for {0} mins)
 Change to the invincible, visible status? You cannot return to the spectator mode afterwards, but can still perform other actions as Admin.
 Confirm to delete the saved preset?
 Give {0} to all players alive?
-Grant {0} to all players alive for {1} min(s)?
+Apply {0} to all surviving players? (Lasts {1} mins)
 Call in 1 Lightning Strike to [ffe400]{0}[-]?
 Call in 1 Lightning Strike to all players alive?
 Hunt [ffe400]{0}[-] with a bounty of {1}?
@@ -72026,7 +72167,7 @@ Match Now
 Join an ongoing match
 No match found
 Target player not in match
-Cannot join. The target match does not meet the requirements for Admin Mayhem.
+Cannot join. Requirements not met.
 Recommended
 Save
 Execute
@@ -72065,6 +72206,9 @@ Other players have left Assemble
 [ffe400]{0} help-up(s) in a recent match[-]
 [ffe400]{0} revive(s) in a recent match[-]
 Final Shot
+M590 Headshots
+M590 headshots only, with unlimited Gloo Walls and ammo
+Clash Squad: M590 Headshots
 This box cannot be opened again
 Carry this Firefig for [37e347]{0}[-] to take it out of the match
 Firefig: A rare collectible. Carry it for a while to take it out of the match and add it to your collection.
@@ -72085,23 +72229,28 @@ Backpack - 2026 FFWS Champions
 Backpack - Dino Barbecue
 Backpack - Lamp Monster
 Backpack - Moon Cake
+Backpack - Wind Shuriken
+Backpack - Tsunade's Cloak
 Backpack - Melon Scroll
 Backpack - Owl Steel
 Backpack - Scorpio Sting
 Backpack - Scorpio Strings
 Backpack - Valor Dolly
+Backpack - Ship
+Backpack - Omnitrix
 Cosmic Overlord Banner
 CS-Ranked S39 Master Banner
 CS-Ranked S39 Heroic Banner
 CS-Ranked S40 Master Banner
 CS-Ranked S40 Heroic Banner
-Magma Fusion Banner
+Wrath of Phoenix Banner
 New Kenta Banner
 Fruit Frenzy Banner
 Duty Hoots Banner
 BR-Ranked S54 Master Banner
 BR-Ranked S54 Heroic Banner
 Stellar Scorpions Banner
+Ben 10 Banner
 Bat - S54 Exclusive: Scorpio
 Bat - Masked Fox
 Bat - Solar Valor
@@ -72111,6 +72260,7 @@ Stellar Scorpions
 Fruit Frenzy
 Cosmic Powershot
 Cosmic Vortex
+La Calabaza
 Firefig Showcase
 Flame Attack!
 Crawl Out
@@ -72121,6 +72271,7 @@ Silent Sting
 Tornado Push
 Strange Power
 Turkey Balloon
+Alien X Power
 Skorp - Mamba Gnow
 Skorp - Orion
 Final Shot - Dino Shot
@@ -72129,7 +72280,7 @@ Fist - Cosmic Comet
 G36 - Bride's Revenge
 G36 - Owl Sheriff
 Gloo Wall - Cosmic Gaze
-Gloo Wall - Firework Wall
+Gloo Wall - Waggor Chhaap
 Gloo Wall - 2026 FFWS Champion
 Gloo Wall - Flameborn
 Gloo Wall - Danger Elevator
@@ -72152,20 +72303,48 @@ CS-Ranked S39 Master Avatar
 CS-Ranked S39 Heroic Avatar
 CS-Ranked S40 Master Avatar
 CS-Ranked S40 Heroic Avatar
-Magma Fusion Avatar
+Fiery Evil Avatar
+FFWS 2026 Paradox gaming Avatar
+FFWS 2026 PIRATE ESPORTS Avatar
+FFWS 2026 TEAM INFINITY Avatar
+FFWS 2026 BTR Avatar
+FFWS 2026 ONIC Avatar
+FFWS 2026 RRQ Avatar
+FFWS 2026 RESURRECTION Avatar
+FFWS 2026 TAG Avatar
+FFWS 2026 TSG Avatar
+FFWS 2026 LYON Avatar
+FFWS 2026 XPROJEKT Avatar
+FFWS 2026 HORAA Avatar
+FFWS 2026 Total Winner Avatar
+FFWS 2026 AG Global Avatar
+FFWS 2026 BRU Avatar
+FFWS 2026 Stellar Esports Avatar
+FFWS 2026 GOW Esports Avatar
+FFWS 2026 P Esports Avatar
+FFWS 2026 FLASH Avatar
+FFWS 2026 Blue Cheese Avatar
+FFWS 2026 Gun Dynasty Avatar
+FFWS 2026 Fluxo Avatar
+FFWS 2026 LOS Avatar
+FFWS 2026 LOUD Avatar
 New Kenta Avatar
 New Kenta Bobblehead
+Hinata Avatar
 Fruit Frenzy Avatar
 Duty Hoots Avatar
 BR-Ranked S54 Master Avatar
 BR-Ranked S54 Heroic Avatar
 Stellar Scorpions Avatar
+Heatblast Avatar
+Alien X Avatar
 Katana - Cosmic Tear
 Katana - The Unseen
 Loot Box - Kitten in Box
-Loot Box - Firecracker Roll
+Loot Box - Chatai Bomb
 Loot Box - Twisted Twins
 Loot Box - Rabbit Lion Dance
+Loot Box - Froggy Wallet
 Loot Box - Banana Ninja
 Loot Box - Banana Jutsu
 Loot Box - Owl Tent
@@ -72178,18 +72357,30 @@ Trogon - Kittensitter
 M1873 - Scorpio Sting
 M200 - Mambas Gnaw
 M200 - Morse
-M60 - Magma Fusion
+M60 - Jwalamukhi
 M7 - Mamba Gnaw
 M7 - Rin
 Parang - Kittensitter
 Parang - Spinning Machete
 Parang - Scorpio Sting
 Parang - Turkey Drumstick
+Diamondhead Machete
+MAG-7 - Ben 10
 AC80 - Masked Fox
-Unseen Claws
+Skydive - Unseen Claws
 MP5 - Storm Arena
+FFI special lobby music
+FFI Music
+Diwali 2026 special song
+Tere Naal Yaari
+NARUTO SHIPPUDEN collaboration music
+Blue Bird
+NARUTO SHIPPUDEN collaboration theme song
+Main Theme
 Storm Arena theme song
 Storm Δrena
+2026 FFWS theme song
+REACH YOUR PRIME
 Displays layered fur textures and diffuse lighting effects
 P90 - S40 Exclusive: Ninja
 Pan - S39 Exclusive: Owl
@@ -72203,7 +72394,7 @@ RPK - Steffie
 Hawk - Mamba Gnow
 Hawk - Skyler
 Scythe - Carved Menace
-Scythe - Magma Plume
+Scythe - Jwala
 Scythe - Melon Ninja
 Skyboard - Carved Claws
 Skyboard - Academy Notecase
@@ -72211,10 +72402,14 @@ Skyboard - Chubby Rabbit
 Skyboard - Melon Kunai
 Skyboard - Owl Wings
 Skyboard - Scorpio Star
+Skyboard - Hoverboard
 TEC-9 - Mamba Gnaw
 TEC-9 - Dasha
 Dagger - S40 Exclusive: Ninja
 Dagger - Owl Sheriff
+Heatblast
+Ben 10 Look Changer
+Alien X
 USP-2 - Flame Dino
 Mini Uzi - Kittensitter
 Amphibian - S39 Exclusive: Owl
@@ -72223,6 +72418,7 @@ Horse - Owl Hoofs
 Jeep - King of Mirzapur
 Jeep - Axed Escape
 Jeep - Scorpio Wheels
+Rustbucket RV
 Monster Truck - Masked Getaway
 Monster Truck - Storm Voltage
 Motorbike - Turkey Turbo
@@ -72230,8 +72426,8 @@ Pickup Truck - Melon Engine
 Tuk Tuk - S40 Exclusive: Ninja
 Open to receive a random gun skin (Trogon + Mini Uzi) from the Kittensitter set
 Kittensitter (Trogon + Mini Uzi) Weapon Loot Crate
-Open to receive a random gun skin (M60) from the Magma Fusion set
-Magma Fusion (M60) Weapon Loot Crate
+Open to receive a random gun skin (M60) from the Jwalamukhi set
+Jwalamukhi (M60) Weapon Loot Crate
 Open to receive a random gun skin (AC80 + M1014) from the Masked Fox set
 Masked Fox (AC80 + M1014) Weapon Loot Crate
 Teammate AFK: Win streak preserved
@@ -72261,10 +72457,11 @@ Emulator Player
 This registration option is temporarily unavailable. Please try another method.
 Cosmic Empress Bundle
 Kittenlover Bundle
-Magma Phoenix Bundle
+Blaze Rani Bundle
 Firesaur Bundle
 Academy Cutie Bundle
 Crimson Glitches Bundle
+Hinata Bundle
 Banana Ninja Bundle
 Lioness Instinct Bundle
 Owl Ranger Bundle
@@ -72272,11 +72469,13 @@ Scorpio Venom Bundle
 Masked Rabbit Bundle
 Phantom Bride Bundle
 Lunar Valor Bundle
+Lucky Girl Bundle
+Gwen Tennyson Bundle
 Cloaked Terror Bundle
 Cosmic Overlord Bundle
 Red Bull Bundle
 Kittensitter Bundle
-Magma Fusion Bundle
+Blaze Raja Bundle
 Infernosaur Bundle
 Academy Influencer Bundle
 Hollow Man Bundle
@@ -72289,6 +72488,7 @@ Masked Fox Bundle
 Phantom Desperado Bundle
 MAMA Bundle
 Solar Valor Bundle
+Ben Tennyson Bundle
 {0} has finished downloading. Play now?
 We found maps you might like. Download resources before playing.
 Discover more fun Craftland maps!
@@ -72305,6 +72505,11 @@ Leave a rating or feedback after playing a map for other players to see.
 Craftland brings together maps created by players, and each map offers unique gameplay experience.
 In Craftland, you can discover, play and share maps created by other players.
 In Craftland, you can find popular maps, and also maps with creative gameplay.
+CHILL CAMP
+DIG YOUR GARDEN!
+LET'S FISH
+ONETAP 1V1
+TODO ROJO 2V2
 Admin Called In Lightning Strike
 [ffe400]Everyone[-] Affected by Lightning Strike
 Admin Called In Lightning Strike on You
@@ -72478,24 +72683,24 @@ Missed Annual Prizes in previous months
 Play ranked to obtain Rank Packs
 Unlock Rank Packs to win back Annual Prizes
 Missed the Annual Prizes?
-Chance(s) for Annual Prize: [FFBA00]{0}[-], guaranteed Annual Prize in [FFBA00]{1}[-] Rank Pack(s)
+[c][FFBA00]{0}[-][/c] Annual Prize chances, with 1 prize guaranteed within [c][FFBA00]{1}[-][/c] packs
 Next Annual Prize refreshes in {0}
 Not obtained
-Unlock x{0}
-[FFBA00]Other Prizes[-]
+Unlock
+[FFBA00]All Rewards[-]
 Prize Preview
-Obtained [FFBA00]{0}[-]/{1}
-Gained Rank Pack x{0}
-{0}/{1} mins
+OBTAINED:
+Gained Rank Pack [FFBA00]x{0}[-]
+[FFBA00]{0}[-]/{1} mins
 Play [FFBA00]{0}[-] more min(s) to get the next one
-Reach playtime for [x0.n][S0][-]
-Refresh [x0.n][S0][-] in
+Reach playtime for [x1][S0][-]
+Refresh [x1][S0][-] in
 Get 1 randomly
 Prizes updated
-1. Complete BR-Ranked/CS-Ranked matches to increase valid playtime and gain up to [FFBA00]{0}[-] Rank Packs weekly, up to [FFBA00]{1}[-] in total. Rank Packs can also be obtained by reaching the target ranks.\n2.Unlock the Rank Pack to receive rewards inside, with a chance of winning an unrepeatable Annual Prize (up to 12 per year). One Annual Prize will drop randomly each month and can be stored. Refreshes at 4:00 AM on the first day of each month.\nThis event ends at 2026-12-31 23:59:00.
+1. Accumulate valid playtime in BR-Ranked/CS-Ranked matches to earn up to [FFBA00]{0}[-] Rank Packs weekly.\nRank Packs can also be obtained by reaching the target ranks.\nYou can hold up to [FFBA00]{1}[-] Rank Packs. Once this limit is reached, you will stop earning packs through Ranked playtime. Any packs obtained from rank rewards beyond this limit will open automatically.\n\n2. Open Rank Packs to receive rewards, with a chance to obtain an Annual Prize you don't already own (up to [FFBA00]12[-] per year).\nOne random Annual Prize is available to earn each month, and unused chances carry over to later months. Refreshes at 4:00 AM on the first day of each month.\nAvatar frames earned through Ranked play may not be usable on guest accounts.
 Rank Pack
 Faster Rank Pack progress
-Weekly Count: {0}/{1}
+Weekly Count:
 Higher chance for Annual Prizes!
 Garden Pack
 Garden Pack, open to obtain tools to build your garden.
@@ -72884,21 +73089,21 @@ Backpack Skin ID list, used to return the Backpack Skin IDs owned by the player 
 Resource ID
 Hud Easy List
 High-performance virtualized list component that creates only visible cells and reuses them, suitable for displaying large amounts of data in a list.
-Cell layout direction (Horizontal/Vertical).
-The size of the cell.
+Cell layout direction (Horizontal/Vertical). Client/server restriction: This widget has a valid instance only on the client, and its properties can be read and written effectively only on the client.
+The size of the cell. Client/server restriction: This widget has a valid instance only on the client, and its properties can be read and written effectively only on the client.
 Data List
-List displays the data source, client-side storage only.
-The spacing of the cell.
-Layout constraint type.
-The number of cells in every row/column.
-Vertical offset of the container.
-Horizontal offset of the container.
+Data source displayed by the list. Client/server restriction: This widget has a valid instance only on the client; its data is stored, read, and written effectively only on the client.
+The spacing of the cell. Client/server restriction: This widget has a valid instance only on the client, and its properties can be read and written effectively only on the client.
+Layout constraint type. Client/server restriction: This widget has a valid instance only on the client, and its properties can be read and written effectively only on the client.
+The number of cells in every row/column. Client/server restriction: This widget has a valid instance only on the client, and its properties can be read and written effectively only on the client.
+Vertical offset of the container. Client/server restriction: This widget has a valid instance only on the client, and its properties can be read and written effectively only on the client.
+Horizontal offset of the container. Client/server restriction: This widget has a valid instance only on the client, and its properties can be read and written effectively only on the client.
 Cell Prefab
-Cell prefab asset; at runtime, clone cell instances according to this template.
+Cell prefab asset; at runtime, clone cell instances according to this template. Client/server restriction: This widget has a valid instance only on the client, and its properties can be read and written effectively only on the client.
 Extra Cache Line Count
-The number of extra cached cell rows outside the viewport.
+The number of extra cached cell rows outside the viewport. Client/server restriction: This widget has a valid instance only on the client, and its properties can be read and written effectively only on the client.
 Allow Multiple Selections
-Whether to allow selecting multiple cells at the same time.
+Whether to allow selecting multiple cells at the same time. Client/server restriction: This widget has a valid instance only on the client, and its properties can be read and written effectively only on the client.
 Additional  WardrobeOutfit Sort Type
 Modify Additional Wardrobe Outfit: Front, back, Default
 Prepend
@@ -72933,7 +73138,7 @@ Back model asset. If empty or invalid, fall back to the base weapon back model.
 Pickup Model
 Ground pickup model asset. Falls back to the base weapon ground pickup model when empty or invalid.
 Backpack Icon
-Weapon icon assets for the Backpack and pickup-related interfaces. If empty, fall back to the basic weapon Backpack or pickup icons.
+Weapon icon assets for the backpack interface. If empty, fall back to the basic weapon backpack icon.
 Slot Icon
 HUD weapon slot and weapon-switching interface icon assets. If empty, fall back to the basic weapon slot icon.
 Elimination Icon
@@ -72949,7 +73154,7 @@ Gun switch sound effect asset. If empty, revert to the basic weapon switch sound
 Bullet Trail Material
 Bullet trail asset. Replaces the default bullet trail visual effects when the configuration is valid.
 Firing Effect
-Firing effect assets. When the configuration is enabled, replace the native firing visual effects of standard weapons.
+Firing effect assets. When the configuration is enabled, replace the native firing visual effects of standard weapons. Muzzle flash effects originate from the muzzle position. Add an empty node named Muzzle Flash Socket to your custom weapon model to define this position.
 Hit Effect
 Hit VFX asset. Replaces the hit particle visual effects when the configuration is valid.
 Players or Entity with a Collider component support this event. Note: On the client, only the local player triggers this event, players other than the local player will not trigger.
@@ -73063,6 +73268,7 @@ Unbind Guardian Email
 Before completing age verification, you can only chat with unverified players
 Before completing age verification, you cannot send messages in public channels or view chat history
 You cannot voice chat with some players in your squad due to age restrictions
+The game is set in a virtual world and not based on the real world. Don't worry if you're eliminated, respawn awaits.\n\nGood luck and have fun!
 DIGIMON ADVENTURE
 BLUE LOCK
 JUJUTSU KAISEN
@@ -73179,6 +73385,22 @@ Gain an enhanced Winchester that deals explosive burst damage to enemies hit
 Burst Winchester
 Jammer in effect
 Cannot join: in Stealth mode
+You've unlocked the Gamabunta Summoning Super Emote, but it seems you didn't claim it. Don't worry, we've included it in the mail, enjoy!
+Super Emote Reward
+The first NARUTO SHIPPUDEN collab was a blast! Now, the ninjas have returned!
+Welcome Back, Ninja
+Capture Sharingan: Control and command Nine Tails to blast an area. Enemies inside will receive continuous damage.
+Hinata's Courage
+Choose 1 of the 2 prizes to be your Grand Prize. The other prize will be available for purchase.
+Confirm to claim the following outfit as your grand prize?
+Confirm
+In CS Store, shurikens will replace pistols in the first round.
+Obtained in original event
+Mini Pass
+Unlock milestone prize to purchase
+Congratulations! You've collected this Super Emote!
+Ninja Returns
+NARUTO SHIPPUDEN Sticker Choice Crate
 Red Bull Reward Crate
 Alvaro Firefig
 Guess explosion can't solve everything.
@@ -73265,7 +73487,7 @@ Canceling in cooldown. Request again in {0} hour(s).
 Request to form Pyro Pals with you
 Received Pyro Pals Requests
 Request List
-Pyro Pals available for friends with an Intimacy Score higher than {0}
+Intimacy Score above {0}
 Send Pyro Pals request
 Your friend {0} is calling for you to reignite your Pyro!
 Your Pyro's pal is calling for you!
@@ -73289,9 +73511,9 @@ Start
 Team Play
 Flame Grenades, Super Energizers, and FGL-24 will appear in Clock Tower.
 Fiery Clock Tower
-Discounted Strange Weapons at Vending Machines!
+Vending Machine Sale! Grab Strange Weapons at a low price!
 Strange Weapon Discount
-Discounted Storm Weapons at Vending Machines!
+Vending Machine Sale! Grab Storm Weapons at a low price!
 Storm Weapon Discount
 More coin piles will appear on the ground
 Coin Rain
@@ -73299,7 +73521,7 @@ More coins, gold-tier weapons, and Coin Jars will appear in Sentosa
 Gold Rush
 Most of the vehicles become Horses, giddy-up!
 Wild West
-Discounted new weapons at Vending Machines!
+Vending Machine Sale! Grab new weapons at a low price!
 New Weapon Discount
 More SMGs, shotguns and melee weapons will appear in Peak
 Peak Mania
@@ -73365,20 +73587,80 @@ Binding successful
 Firefig obtained
 Display Firefig
 Binding successful. The Firefig will be brought out after the match.
+Sharingan: Control
+Nine Tails Event
+Ninjutsu Items
+Eat
+Sharingan: Control captured
+Capturing Sharingan: Control
+Cancel
+Confirm
+Drag to choose a spot
+Choose a blast area
+Upon use, open the map and choose an area for Nine Tails to unleash the Tailed Beast Bomb.
+Sharingan: Control
+Cannot select this area
+Sharingan: Control obtained
+Tap anywhere to skip
+Sharingan: Control has appeared
+Control Nine Tails' blast
+Ninjutsu, ninja tools, and the Sharingan: Control that controls Nine Tails' blast will appear
+Nine Tails Event
+Ninja Academy
+Unleashes 8 Trigrams Palm Rotation
+Unleashing 8 Trigrams Palm Rotation
+Knocked back by 8 Trigrams Palm Rotation
+8 Trigrams Palm Rotation Knockback
+Enemy knocked back
+Dashes forward and Creates a chakra shield that blocks physical damage and knocks back enemies
+8 Trigrams Palm Rotation
+Dashes forward and create a chakra shield to protect yourself and knock back enemies
+Hidden Leaf Village
+Nine Tails will strike the airplane!
+Attacked Airplane
+Nine Tails' strike has left debris on the ground.
+Nine Tails' Strike
+Nine Tails has blasted open the arsenals!
+Blasted Arsenals
+Damage dealt
+Danger Zone
+Tailed Beast Bomb is falling
+Take cover in the houses!
+Nine Tails is blasting this area!
+Ichiraku Ramen Shop
+Buff received
+Swing
+Swing
 Let the light rise. (User can put secret presents such as loadout, Gold, or Vouchers in the cabin. Presents available for 10 players.)
 Radiant Flame
 TV Scare
 The Twins
+Shadow Clone Jutsu
+Charging Rasengan
+Fist Bump!
 Storm King
 Storm Squad
 Screen or scream? (User can put secret presents such as loadout, Gold, or Vouchers in the cabin. Presents available for 10 players.)
 Screen Terror
 The Unseen Frame
+NARUTO SHIPPUDEN Frame
 Storm Arena Frame
 Crimson Glitches Sticker
 Hollow Man Sticker
 Red Slicker Sticker
 Cloaked Terror Sticker
+Naruto Sticker
+Sakura Sticker
+Kakashi Sticker
+Sasuke Sticker
+Jiraiya Sticker
+Rock Lee Sticker
+Hinata Sticker
+Orochimaru Sticker
+Deidara Sticker
+Minato Sticker
+Itachi Sticker
+Tsunade Sticker
 Cosmic Overlord Sticker
 FFWS Champion Sticker
 Automatically turn the camera for optimized view when using the Vertical Ascender
@@ -73397,7 +73679,7 @@ Complete missions in the web event to claim
 Ace Manager
 If you previously joined Nine Tails Strikes or Epic Ninja Trials, join the returning Nine Tails Strikes event to claim the exclusive title for returning ninjas!
 Collect entries and reach collection goals in The Unseen Album to claim
-Seen the Unseen
+It Knows You
 Download
 Downloading
 Equip
@@ -73441,6 +73723,10 @@ Horror Box
 Duality Box
 Open to receive a Charge Buster Frenzy Bunny
 Charge Buster Frenzy Bunny Loot Crate
+FFWS Crate (Avatar)
+FFWS Crate (T-shirt)
+Free Fire India x Shopee Crate
+Free Fire India x Shopee Premium Crate
 Gun Choice Box 1
 Gun Choice Box 2
 Gun Choice Box 3
@@ -73457,7 +73743,7 @@ Gun Royale Box 1
 Gun Royale Box 2
 Gun Royale Box 3
 Halloween Box
-Players can obtain either 3, 4, 5, 10, 100, or 1000 Cosmic Pulse AWM Evo tokens.
+Players can obtain either 3, 4, 5, 10, 100, or 1000 Cosmic Pulse AWM Evo tokens
 Lion Cereal Box 03
 Lion Cereal Box 04
 Mid-autumn Gift Box
@@ -73519,7 +73805,10 @@ Black God White Voucher
 Universal Ring Voucher
 Universal Ring Voucher
 Universal Ring Voucher
-2026 Free Fire x BLUE LOCK
+2026 Free Fire India x BLUE LOCK
+2026 Free Fire x NARUTO SHIPPUDEN
+2026 Free Fire x Ben 10
+Ben 10 Special Token
 Black Mask
 Blue Mask
 Crimson Mask
@@ -73530,20 +73819,25 @@ Orange Lightning
 Cosmic Comet Token
 Reach [S0] [fs=22][b][803A41]{0}[/b][-][/fs] more time(s) to obtain
 to obtain {0}
-Reach [S0] [fs=22][b][803A41]{0}[/b][-][/fs] time(s)
+Reach [S0] [fs=22][b][803A41]{0}[/b][-][/fs] time(s) to get
 Release in {1}/{0}
 Release in\n{1}/{0}
 Equip to display in CS mode and replace the default title
 Display when achieving the MVP in each CS round
 View and equip via Player Info
-MVP Title
-MVP Title - Rank 2027
+MVP Sign
+MVP Sign - Rank 2027
 Usage period stackable
 Usage period
 CS MVP Board
 CS MVP Board - Rank 2027
 An MVP Board that can be equipped from Vault. Equip to display when achieving the MVP title in each round of the CS mode.
+Hinata
 Go to Rank Goals
+Ben Tennyson
+Lucky Girl
+Gwen Tennyson
+BEN 10
 Meteor Drop incoming
 Meteor Drop has landed
 Cheating player name
@@ -73592,19 +73886,26 @@ Dino Fossil (Mask)
 Cloaked Terror (Mask)
 Owl Mask
 Scorpion Mask
+Grey Matter Mask
+Vilgax Mask
 Cloaked Terror (Bottom)
+Ben 10 Voucher
 Firesaur (Mask)
 Academy Cutie (Mask)
 Crimson Glitches (Mask)
+Kakashi's ANBU Black Ops Mask
+Hinata Headwear
 Scorpio Venom (Mask)
 Masked Rabbit (Mask)
 Lunar Valor (Mask)
+Lucky Girl Mask
 Cosmic Empress (Bottom)
 Kittenlover (Bottom)
-Magma Phoenix (Bottom)
+Blaze Rani (Bottom)
 Firesaur (Bottom)
 Academy Cutie (Bottom)
 Crimson Glitches (Bottom)
+Hinata Bottom
 Banana Ninja (Bottom)
 Lioness Instinct (Bottom)
 Owl Ranger (Bottom)
@@ -73612,9 +73913,11 @@ Scorpio Venom (Bottom)
 Masked Rabbit (Bottom)
 Phantom Bride (Bottom)
 Lunar Valor (Bottom)
+Lucky Girl Bottom
+Gwen Tennyson Bottom
 Cosmic Empress (Head)
 Kittenlover (Head)
-Magma Phoenix (Head)
+Blaze Rani (Head)
 Firesaur (Head)
 Academy Cutie (Head)
 Banana Ninja (Head)
@@ -73625,14 +73928,16 @@ Masked Rabbit (Head)
 Phantom Bride (Head)
 Lunar Valor (Head)
 Cosmic Empress (Facepaint)
+Gaara's Tattoo
 Lioness Instinct (Facepaint)
 Phantom Bride (Facepaint)
 Cosmic Empress (Shoes)
 Kittenlover (Shoes)
-Magma Phoenix (Shoes)
+Blaze Rani (Shoes)
 Firesaur (Shoes)
 Academy Cutie (Shoes)
 Crimson Glitches (Shoes)
+Hinata Shoes
 Banana Ninja (Shoes)
 Lioness Instinct (Shoes)
 Owl Ranger (Shoes)
@@ -73640,12 +73945,15 @@ Scorpio Venom (Shoes)
 Masked Rabbit (Shoes)
 Phantom Bride (Shoes)
 Lunar Valor (Shoes)
+Lucky Girl Shoes
+Gwen Tennyson Shoes
 Cosmic Empress (Top)
 Kittenlover (Top)
-Magma Phoenix (Top)
+Blaze Rani (Top)
 Firesaur (Top)
 Academy Cutie (Top)
 Crimson Glitches (Top)
+Hinata Top
 Banana Ninja (Top)
 Lioness Instinct (Top)
 Owl Ranger (Top)
@@ -73653,16 +73961,18 @@ Scorpio Venom (Top)
 Masked Rabbit (Top)
 Phantom Bride (Top)
 Lunar Valor (Top)
+Lucky Girl Top
+Gwen Tennyson Top
 Cloaked Terror (Head)
 Storm Arena (Head)
 Academy Stars (Facepaint)
 Smile! (Facepaint)
 Masked Flames (Facepaint)
-2026 Free Fire x MAMA
+2026 Free Fire India x MAMA
 Cosmic Overlord (Mask)
 Red Bull (Mask)
 Kittensitter (Mask)
-Magma Fusion (Mask)
+Blaze Raja (Mask)
 Infernosaur (Mask)
 Academy Influencer (Mask)
 Hollow Man (Mask)
@@ -73677,7 +73987,7 @@ Solar Valor (Mask)
 Cosmic Overlord (Bottom)
 Red Bull (Bottom)
 Kittensitter (Bottom)
-Magma Fusion (Bottom)
+Blaze Raja (Bottom)
 Infernosaur (Bottom)
 Academy Influencer (Bottom)
 Hollow Man (Bottom)
@@ -73690,6 +74000,7 @@ Masked Fox (Bottom)
 Phantom Desperado (Bottom)
 MAMA (Bottom)
 Solar Valor (Bottom)
+Ben Tennyson Bottom
 Cosmic Overlord (Head)
 Red Bull (Head)
 Kittensitter (Head)
@@ -73707,7 +74018,7 @@ Solar Valor (Facepaint)
 Cosmic Overlord (Shoes)
 Red Bull (Shoes)
 Kittensitter (Shoes)
-Magma Fusion (Shoes)
+Blaze Raja (Shoes)
 Infernosaur (Shoes)
 Academy Influencer (Shoes)
 Hollow Man (Shoes)
@@ -73720,12 +74031,13 @@ Masked Fox (Shoes)
 Phantom Desperado (Shoes)
 MAMA (Shoes)
 Solar Valor (Shoes)
+Ben Tennyson Shoes
 Cosmic Overlord (Top)
 Red Bull (Top)
 Kittensitter (Top)
 CS-Ranked S39 Heroic
 CS-Ranked S40 Heroic
-Magma Fusion (Top)
+Blaze Raja (Top)
 Infernosaur (Top)
 Academy Influencer (Top)
 Hollow Man (Top)
@@ -73739,22 +74051,64 @@ Masked Fox (Top)
 Phantom Desperado (Top)
 MAMA (Top)
 Solar Valor (Top)
+Ben Tennyson Top
 The Unseen voice pack
+Naruto Voice Pack
+Sasuke Voice Pack
+Sakura Voice Pack
+Kakashi Voice Pack
+Jiraiya Voice Pack
+Hinata Voice Pack
 Storm Arena voice pack
 Pro Taunts voice pack
 Mirzapur Voice Pack 1
 Mirzapur Voice Pack 2
+Welcome FFI Voice Pack
+What?! Voice Pack 1
+What?! Voice Pack 2
 Day of the Dead 2026 voice pack
 The Unseen Voice Pack
+Naruto Voice Pack
+Sasuke Voice Pack
+Sakura Voice Pack
+Kakashi Voice Pack
+Jiraiya Voice Pack
+Hinata Voice Pack
 Storm Arena Voice Pack
 Pro Taunts Voice Pack
 Mirzapur Voice Pack 1
 Mirzapur Voice Pack 2
+Welcome FFI Voice Pack
+What?! Voice Pack 1
+What?! Voice Pack 2
 Day of the Dead 2026 Voice Pack
 Shh... listen!
 Put your mask on!
 I want to play... a game
 Who's there?
+How can you become the Hokage if you can't even save your friend?
+We go down together, Sasuke.
+My dream is to become the Hokage!
+Because we are friends!
+Rasengan!
+Shadow Clone Jutsu!
+I lost.
+Loser ninja.
+Disappear with the thunder!
+Amaterasu!
+Hahahahaha!
+Cha!
+I think I've finally caught up to those two!
+This time, I want all of you to watch me from behind!
+Yo! Morning, everyone! I got a little lost on the road of life today...
+Anyone who doesn't value their friends is no better than trash!
+I won't let anyone take down my friends!
+Bet I won't make it.
+I'll never give up! That's the true choice I have to make!
+The frog in the well won't survive the great sea.
+Because... I really like Naruto!
+I'm standing here by my own will.
+I never break my word... that's my ninja way!
 Dark void falls upon the arena!
 Through the storm, to Booyah!
 I AM the storm!
@@ -73764,18 +74118,30 @@ Miracle? Nope, just skill!
 Get outta here, bot!
 Yep, back to the lobby you go!
 Better luck next time!
-You're quite a smooth talker
-You will feel proud
-Hey, focus on your studies. Become an IAS officer or something.
-We started because we had no choice, but now we're enjoying it
-We run this place
-That works too
-It's risky
-You're learning slowly, slowly
-Red flower, blue flower, Munna Bhaiya is beautiful
-That was awesome, boss
-This thing is wild! It shakes up the whole system.
-Yeah, I mean, we haven't thought about it immediately, but we'll think about it.
+Gajab topibaaz aadmi ho
+Proud feel honge aap
+Abey padhai likhai me dhyan lagao, IAS-YAS bano
+Shuru majboori mein kiye the, ab maja aa raha hai
+Jalwa hai humara
+Yeh bhi theek hai
+Risk hai
+Dheere dheere seekh rahe ho
+Laal phool, neela phool, munna bhaiya beautiful
+Yeh badhiya tha guru
+Bawaal cheez hai bey, saara system hil jaata hai
+Haan matlab, aisa bilkul immediately nahi socha hai, but sochenge.
+Jai Hind!
+Vande Mataram!
+East or West, India is the best!
+Satyameva Jayate!
+Seriously? You hit my car, didn't even stop to apologize or check the damage, and then just took off? Unbelievable!
+What's with all the "what, what"?
+Not even an apology!
+I can't believe it! What even... people these days!
+Relaaax
+What?!
+Ah-do-su-sa-sai?
+You're talking to me?
 You little monster!
 Suffer like I did!
 Where's my squad?
@@ -73786,7 +74152,34 @@ Purry Slippers
 Cloaked Terror (Shoes)
 Melon Shoes
 2026 FFWS Champion (Top)
+FFWS 2026 Paradox Gaming Jersey
+FFWS 2026 PIRATE ESPORTS Jersey
+FFWS 2026 TEAM INFINITY Jersey
+FFWS 2026 BTR Jersey
+FFWS 2026 ONIC Jersey
+FFWS 2026 RRQ Jersey
+FFWS 2026 RESURRECTION Jersey
+FFWS 2026 TAG Jersey
+FFWS 2026 TSG Jersey
+FFWS 2026 LYON Jersey
+FFWS 2026 XPROJEKT Jersey
+FFWS 2026 HORAA Jersey
+FFWS 2026 Total Winner Jersey
+FFWS 2026 AG Global Jersey
+FFWS 2026 BRU Jersey
+FFWS 2026 Stellar Esports Jersey
+FFWS 2026 GOW Esports Jersey
+FFWS 2026 P Esports Jersey
+FFWS 2026 FLASH Jersey
+FFWS 2026 Blue Cheese Jersey
+FFWS 2026 Gun Dynasty Jersey
+FFWS 2026 Fluxo Jersey
+FFWS 2026 LOS Jersey
+FFWS 2026 LOUD Jersey
 Cloaked Terror (Top)
+Ben 10 Token
+Hidden Leaf Token
+Hidden Leaf Special Token
 Duel of Honor
 So close
 Try harder
@@ -73815,6 +74208,8 @@ Comic Book Filter
 Cyberpunk Filter
 Sketch Filter
 Golden Era Filter
+Custom emoji group
+Custom Quick Messages
 Emoji group not unlocked yet. Please obtain it outside the match first.
 Pixel Filter
 RGB Split Filter
@@ -73972,6 +74367,2338 @@ Sonar Grenade
 Position revealed by Sonar Grenade
 Safe Zone Proximity Alert
 Play Ranked to reduce the time needed to reignite
+Visit Collection
+Total Upgrade Progress
+Diamond Purchase Update
+Dear Survivor,\nPlease note that your recent Diamond purchase did not meet the eligibility requirements for the 100% Newbie Bonus. Therefore, the 100% bonus was not applied, and the standard number of Diamonds for the corresponding purchase tier has been credited to your account.\nThe 100% Newbie Bonus is only available to accounts created less than 14 days ago, and the purchase must be made on the same server as your game account.\nIf you have any questions regarding this purchase, please contact our Customer Service Team for assistance.\nThank you for your understanding.
+End-of-Year Festivities
+The event has ended. The milestone rewards you earned but didn't claim are attached to this mail. Please collect them.
+Unclaimed Event Rewards
+Halloween
+Holi
+Khmer New Year
+Order Processing
+Due to the high volume of orders, your order may take longer than usual to process. Thank you for your patience.
+Your Buddy 💑%s wants to team up! Booyah awaits!
+Buddy 👩‍❤️‍💋‍👩 Team Invite
+Reunification Day
+Dawn Aegis
+Spring 2027
+Summer Holiday
+Grand Prize won! All milestone rewards granted!
+Grand Prize obtained! All remaining locked milestone rewards have been granted!
+Winning the Grand Prize automatically grants all milestone rewards
+Winterlands 2027
+Periodically fires enhanced ice rounds that deal extra damage. Knocking down an enemy with this weapon turns them into an ice statue. When the frozen enemy is eliminated, the statue explodes, damaging nearby enemies.
+Classic
+Frosty
+MAC10
+Annual Creator Winner
+Annual Creator Star
+Exclusive Creator Honor
+Global Creator Legend
+CIS
+LATAM
+MY
+NA
+SSA
+2026
+2028
+Location access is disabled. Tap "Settings" to enable it for the game in system settings.
+Location access is disabled. Go to Settings > Privacy & Security > Location Services to enable it for the game.
+Settings
+Version mismatch. Cannot join the room.
+Dear Creator,\nCongratulations on winning this year's Creator Award! Thank you for your outstanding contributions to Free Fire. Your award has been granted and can be used as follows:\nAward Display: View or change it in your profile settings.\nProfile: Equip it in a slot on the profile editing screen.\nValidity: Permanent.\nThank you for your creativity and support. We look forward to more great content!
+Dear Creator,\nCongratulations on winning this year's Creator Award! Thank you for your outstanding contributions to Free Fire. Your award has been granted and can be used as follows:\nAward Display: View or change it in your profile settings.\nProfile: Equip it in a slot on the profile editing screen.\nValidity: 365 days from the date of issue.\nThank you for your creativity and support. We look forward to more great content!
+Creator Award Notification
+Revival Card obtained
+Revival Recall
+Frost Fortress
+Capture successful
+The Admin called in a [ffe400]Lightning Strike[-] on {0}
+Mission failed. Target eliminated by other players.
+Survive the Bounty Hunt
+The Admin applied [ffe400]{1}[-] to {0} (lasts {2} mins)
+The Admin applied the [ffe400]{1}[-] buff to {0} (lasts for the entire match)
+The Admin dropped [ffe400]{1}[-] for {0}
+The Admin rewarded {0} with [ffe400]{1}[-]
+The Admin gave each player [ffe400]{0}[-]
+The Admin applied the [ffe400]{1}[-] Transformation to {0} (lasts {2} mins)
+The Admin removed Transformation effects from all players
+{0}:
+No Rank Points Punishment
+I'm {0}. Feel free to chat with me! The longer you survive, the better your rewards.
+I'm {0}. Let's have some fun this match!
+No Rank Points punishment. Let's go!
+How do you want to play this one? Let me know!
+The hunt is on! Find the target and claim the bounty!
+I'm hunted! Catch me if you can!
+Next surprise on the way!
+Game Admin
+Unlocks after the match starts
+[ffe400]Effect Active: {0}[-]
+[ffe400]In Progress: {0}[-]
+Call in 1 Lightning Strike on all surviving players?
+Give [ffe400]random players[-] {0}?
+Remove Transformation effects from all players?
+Delete the preset?
+I'm an Official Admin. I'll be changing up the gameplay this match!
+Admin Entry
+Land in {0}
+Land at a random location
+Admin Mayhem Reward Refund
+Some rewards you sent in your match ({0}) could not be delivered. We've returned {1} to you.\n(This may happen if the recipient's team is not full, a player leaves the match early, or a player is eliminated by environmental damage.)
+Admin Mayhem Compensation
+You received {1} from an Admin in your match ({0}). Since you already own this cosmetic, you'll receive {2} as compensation.
+Cannot join a match you've already left
+An Admin is already in this match
+Tap to view the status of active events
+Event Progress
+Cancel Transformation
+Reward Selection
+Diamonds & Skins:
+Rewards: {0}/2
+I was hunted for {0}, but I survived and earned my reward!
+Transformed! Am I a giant or tiny now?
+Admin started a Hunt with a reward of {0}. I almost got it!
+I was hunted for a bounty of {0} and almost earned the reward!
+Skydive - Bladefall (7 Days)
+Backpack - Wicked Snowball  (7 Days)
+Skyboard - Wicked Snowball (7 Days)
+Admin in match
+Admin Mayhem Bonus
+Bagged a high-value bounty with rare loot!
+Freecam
+Regular
+Hunt mission in progress. Cannot start another.
+UID not found
+Match not found
+Share Admin Mayhem
+Your saved reward selection is no longer valid. Please select a reward again.
+Joining is not supported in the player's current mode
+You don't have Admin permissions
+The player is matchmaking
+Cannot join. Blocked by the anti-cheat system.
+An Admin has already joined
+The player is in a special match
+Voting already in progress. Cannot start another.
+The player's rank is too low
+Cannot join due to an error
+Cannot join the match at this stage
+Downloading {0}...
+Not enough rewards
+Failed to select the reward. Please try again later.
+Temporarily disabled for maintenance
+Shows up to 3 of the player's current statuses, such as knocked down, buffed, or being hunted
+Saved preset limit reached
+Failed to save. Please try again later.
+Cannot spectate once in visible status
+Action completed successfully
+Cannot use this preset at the moment
+Successfully saved
+Preset already exists
+Cannot select this player
+You're the bounty target! Survive to earn {0}.
+You [ffe400]survived[-]! You can receive {0}.
+You can receive {0}
+You were eliminated. Bounty Hunt failed.
+[ffe400]{0}[-] was eliminated by environmental damage. Bounty Hunt failed.
+No events in progress
+Environmental Elimination
+All surviving players will split {0} equally
+The Admin has disabled live chat
+Matchmaking
+Admin Rewards
+Now in Match
+Cannot select a knocked-down target
+Another bounty is already active
+The player is offline
+The Admin applied the [ffe400]{1}[-] Transformation to {0} (lasts for the entire match)
+Transformation effects removed from all players
+No match in progress
+Resources for Admin Mayhem
+Tap to view more
+Supplies for [ffe400]{0}[-]
+From: {0}
+The Admin applied Transformation to all players (lasts {0} mins)!
+Admin has joined! Let the Mayhem begin!
+A high-value bounty hunt is activated!
+Time to hunt down the Admin!
+Admin is entering the battlefield!
+A gift from Admin for everyone!
+I'm sharing a custom room preset
+Need [fs=36][b][ffe400]{0}[/b][-][/fs] more player(s) to start
+This preset already exists
+Max. custom presets reached. Please delete some first.
+Preset created from the shared preset
+Scan to use preset
+Scan to join room
+Create a new preset from this shared content?
+This preset hasn't been saved. Save now?
+Shared content is no longer available
+[ffe400]{0}[-] has changed to [ffe400]{1}[-]
+{0} has been changed
+Save Preset
+Tag too long
+Custom Presets [FFBA00]{0}[-]/{1}
+Save & Apply
+This preset is in use by the current room and cannot be deleted
+Gun Restrictions
+Character Skills
+Room Host
+Enter a name
+Name Preset
+Enter Preset Name
+Select Tags
+Choose or enter up to 3 tags
+Tap to enter custom tag (up to {0} characters)
+Recommended Tags
+Delete this preset?
+Name already used by an existing tag
+Delete Preset
+Save as new preset
+Name already used by an existing preset
+You can quickly recreate this room from your room presets next time
+Max. custom presets reached
+Rename
+Delete
+Recently used by {0} friend(s)
+Delete this preset?
+Used by friends
+All Mics On
+Shotguns
+2v2
+4v4
+6v6
+{0} Round(s)
+Ban/Pick
+Special Shop
+Team Battle
+{0} character(s) allowed
+Only selected characters can be used
+Banned
+Selected characters cannot be used
+Characters
+Cannot select this character due to the room's character restrictions
+The character you selected is not allowed
+The following characters and skills are allowed in this room
+The following characters and skills are banned in this room
+All characters are allowed
+All characters are banned
+{0} character(s) banned
+Restrictions
+[fs=36][b][ffe400]{0}[/b][-][/fs] Banned
+Character Restrictions
+Allow
+Ban
+Custom
+Ban All
+Enter a character or skill name
+Disable Gun Skin Attributes
+Banned
+No Restrictions
+Go to Ban Settings
+Go to settings
+{0} is already selected. Selecting {1} will clear the previous selections. Continue?
+Select Characters
+Choose which skills to allow or ban in this match
+Allowed
+Tap to view
+Host enabled [ffe400]{0}[-]
+Host disabled [ffe400]{0}[-]
+Host changed [ffe400]{0}[-]
+Block Team/Room Requests
+General Settings
+Supplies
+Combat
+Environment
+No rooms available. Create one!
+Confirm to delete the alias?
+Alias from reference pack {0}
+Alias from script
+Alias Manager
+Custom Alias
+Custom Tuple
+Intersection Type
+Tuple
+Confirm to delete this tuple?
+Edit Tuple
+Tuple Element
+Must contain at least one element.
+Tuple from data storage
+Tuple from reference pack {0}
+Tuple from script
+Tuple Manager
+Union Type
+A new type of collection. Equip in Vault to have a special help-up animation.
+Equip this to have a special posture when healing
+Use Med Kit (Before Dawn)
+Equip this to have a special falling posture in-match
+Falling Posture (Before Dawn)
+Equip this to have a special posture when helping up teammates.
+Default - No Special Help-Up Posture
+Equip this to have a special posture when helping up teammates.
+Help Up (Before Dawn)
+Kingfisher - Dawn Piercer
+Backpack - Starwater Jelly
+Backpack - Punch Gloves
+Backpack - Ashen Rhythm
+Backpack - Color Canisters
+Backpack - Wicked Snowball
+Backpack - Starfall Fest
+Backpack - Urban Vector
+Backpack - New Era
+Backpack - Google Play Frosty Zasil
+Backpack - Dawn Crown
+Backpack - Pledge of Devotion
+CS-Ranked Basic Heroic Banner
+CS-Ranked Intermediate Heroic Banner
+CS-Ranked Premium Heroic Banner
+CS-Ranked Basic Master Banner
+CS-Ranked Intermediate Master Banner
+CS-Ranked Premium Master Banner
+BR-Ranked Basic Heroic Banner
+BR-Ranked Intermediate Heroic Banner
+BR-Ranked Premium Heroic Banner
+BR-Ranked Basic Master Banner
+BR-Ranked Intermediate Master Banner
+BR-Ranked Premium Master Banner
+Stellar Hydro Banner
+Catpow! Banner
+Born Wild Banner
+Create in Style Banner
+Color Burst Banner
+Graffiti Kelly Banner
+Graffiti Alvaro Banner
+Run Kelly Run Banner
+Before Dawn Banner
+Frey Banner
+Mega Chamoy Banner
+Bat - Starwater Helix
+Bat - Snowball Smash
+Bat - Cricket Roar
+Bat - King of Sixes
+Bat - Rose Blossom
+Bubble Time
+Bone Beats
+Boom Boom
+Dance Band
+Star Aurora
+Star Lamp
+Show Badge
+Shield Of Honor
+Fist of Confidence
+Blade Skating
+Skate Party
+Decennium Shot
+Heart Dance
+Red Pockets
+Relaxing
+In A Rush
+PARAFAL - Punch Cat
+Final Shot - Crown Crush
+Final Shot - Dawn Judgement
+Star Strike
+Fist - Dawn Defiance
+Gloo Wall - Punch Cat
+Gloo Wall - Snickers
+Gloo Wall - Cricket Wicket
+Gloo Wall - Lala's Arrival
+Gloo Wall - Rogue Chains
+Gloo Wall - Starfall Gala
+Gloo Wall - New Era
+Gloo Wall - Google Play Frosty Fence
+Gloo Wall - Dawn Dominance
+Gloo Wall - Dawn Creator
+Gloo Wall - Devotion's Embrace
+Gloo Wall - Spring Petals
+Grenade - Starwater Prism
+Grenade - Punch Pop
+Grenade - Ashen Core
+Grenade - Color Splash
+Starry Fireworks
+Dawn Reckoning
+CS-Ranked Basic Heroic Avatar
+CS-Ranked Intermediate Heroic Avatar
+CS-Ranked Premium Heroic Avatar
+CS-Ranked Basic Master Avatar
+CS-Ranked Intermediate Master Avatar
+CS-Ranked Premium Master Avatar
+BR-Ranked Basic Heroic Avatar
+BR-Ranked Intermediate Heroic Avatar
+BR-Ranked Premium Heroic Avatar
+BR-Ranked Basic Master Avatar
+BR-Ranked Intermediate Master Avatar
+BR-Ranked Premium Master Avatar
+Stellar Hydro Avatar
+Catpow! Avatar
+Born Wild Avatar
+Create in Style Avatar
+Color Burst Avatar
+Graffiti Kelly Avatar
+Graffiti Alvaro Avatar
+Run Kelly Run Avatar
+Before Dawn Avatar
+Frey Avatar
+Frey Bobblehead
+Mega Chamoy Avatar
+Horse - Rogue Charger
+Horse - Starfall Ride
+Horse - Snow Dawn
+Katana - Starfall Forged
+Katana - Dawn Edge
+Help Up
+Equip in Vault to have a special help-up animation.
+Battle Card - Dawn Blade
+Loot Box - Starwater Lab Kit
+Loot Box - Ashen Fire
+Loot Box - Ashen Crusher
+Loot Box - Mosquito Coil
+Loot Box - Cricket Roar
+Loot Box - Jackal's Watch
+Loot Box - Starfall Dandelion
+Loot Box - New Era
+Loot Box - Google Play Frosty Gift
+Loot Box - Blade of Dawn
+Loot Box - White Cut Chicken
+M1014 - New Era
+M1887 - Starfall Radiance
+Woodpecker - Dawn Creator
+M24 - Flaming Devotion
+M249 - Rogue Deputy
+Parang - Ashen Grip
+Parang - Flaming Devotion
+MAG-7 - Starfall Night
+Skydive - Bladefall
+The collaboration music of Free Fire x NARUTO SHIPPUDEN Chapter 2
+Pain Theme Song
+Starfall Fest theme song
+Starfall Fest
+Ela e Ele
+The theme song for Free Fire: Run Kelly Run
+Which Side
+2026 Winterlands theme song
+Before Dawn
+Vale Vale lobby music
+Vale Vale Lobby Music
+Pan - Bug Zapper
+Parachute - Starfall Fest
+Parachute - Urban Vector
+Parachute - New Era
+Parachute - Google Play Glide
+Parachute - Before Dawn
+Pet Skin: Frosty Dreki
+Decennium Glory
+Bizon - Decennium Glory
+Material used to evolve the Bizon skin. Obtain from events or buy directly from Store.
+Decennium Glory Token
+Shield Gun - Rogue Deputy
+Scythe - Punch Claw
+Scythe - Rogue Reaper
+Scythe - New Era
+Scythe - Dawn Crescent
+Skyboard - Starwater Virtuoso
+Skyboard - Starwater DNA
+Skyboard - Punch Cat
+Skyboard - Punch Glide
+Skyboard - Ashen Fireboom
+Skyboard - Wicked Snowball
+Skyboard - Shooting Star
+Skyboard - New Era
+SPAS12 - Starwater Virtuoso
+Thompson - Color Blast
+Dawn Look Changer
+USP-2 - Ashen Crusher
+Vector - Urban Drift
+Jeep - Ashen Crusher
+Motorbike - Punch Cat
+Motorbike - Golden Jackal
+Motorbike - Starfall Glow
+Sports Car - Era of Glory
+Sports Car - Spring Breeze
+Pickup Truck - Before Dawn
+Tuk Tuk - Starwater Virtuoso
+VSS - Flaming Devotion
+Melee sound effects
+Open to receive a random gun skin (Thompson) from the Color Blast set
+Color Blast (Thompson) Weapon Loot Crate
+Open to receive a random gun skin (Shield Gun + M249) from the Rogue Deputy set
+Rogue Deputy (Shield Gun + M249) Weapon Loot Crate
+Open to receive a random gun skin (MAG-7) from the Starfall Night set
+Starfall Night (MAG-7) Weapon Loot Crate
+Open to receive a random gun skin (M24 + VSS) from the Flaming Devotion set
+Flaming Devotion (M24 + VSS) Weapon Loot Crate
+Open to receive a random gun skin (XM8) from the Spring Blossom set
+Spring Blossom (XM8) Weapon Loot Crate
+XM8 - Spring Blossom
+Star Platforms appear on the map. Activate them to get valuable loot!
+Starlight Gifts
+Use a Star Platform to get random items. Platforms in Clock Tower give better rewards. Rewards get better as more starlight gathers over time.
+Star Platform
+Battle Thrill
+Gain a movement speed boost after a knockdown or help-up
+Gain an HP recovery boost after a knockdown or help-up
+Gain a Gloo Wall after a knockdown or help-up
+Half Health
+All players' max. HP is reduced from 200 to 100 for this match
+Weapon Boost
+All SMGs have increased armor penetration
+All Assault Rifles have increased armor penetration
+All Shotguns have increased magazine size
+All Assault Rifles have reduced spread
+Movement speed while holding a Shotgun is greatly increased
+All SMGs have increased fire rate
+All Assault Rifles have increased fire rate
+Skill Snatch
+Gain a random active skill from the enemy team as your second skill
+Enemy skill acquired: {0}
+Gain an enhanced AK47 that fires grenades while shooting
+Grenader AK47
+Buffs gained will be effective after entering the battlefield
+Gain {0} bonus max. HP. Head size increases with max. HP.
+The Titan
+Weapon and skill damage increase with max. HP
+Heavyweight
+Gain {0} bonus max. HP
+Extended Life
+Gain an enhanced Skill Card of Oscar
+Super Oscar
+Gain stacks from eliminations and assists. Each stack grants {0}% bonus max. HP.
+Head size grows with HP. Eliminations and assists grant stacks, each giving {0}% bonus max. HP.
+Tank Engine
+Hardy Build
+Damage
+DMG Bonus
+Increase move speed by {0}% while crouching
+Crouch Rush
+Gain unlimited EP and faster EP conversion
+Gain a Gloo Wall periodically
+Gloo Drop
+Gain a short burst of move speed after taking damage
+Pain Rush
+Gloo Walls never run out
+Infinite Walls
+When knocked down, moves at {1}% of the normal downed move speed for {0}s and creates an explosion after {2}s or upon elimination, dealing damage equal to {3}% of each target's max HP.
+Last Blast
+After placing a Gloo Wall, restore Gloo Wall durability and the user's HP for a short time
+Nairi's Power
+Gain {0} temporary Shield Points after taking damage
+Panic Shield
+Significantly increase Gloo Wall durability
+Iron Gloo
+General Build
+Once locked onto an enemy, your aim will not lose the target
+Deadlock Aim
+Gain a special Gatling that launches fireballs at the target area
+Fiery Gatling
+Ammo never runs out
+Unlimited Ammo
+Gain an enhanced Skill Card of Kenta
+Super Kenta
+Crouch to enter a super fire mode with increased fire rate and lower bullet spread
+Crouch Fire
+Gain a Hook Gun
+Hook Gun
+Gain an enhanced Skill Card of Steffie
+Super Steffie
+Now in super fire mode
+Anchor Build
+Crouch to transform into a bush. Firing briefly returns you to human form. After you stop firing, you transform back into a bush.
+Stealthy Wukong
+HP
+HP Bonus
+Unlocks at Lv. {0}
+Increase melee weapon damage and gain a melee weapon
+Kla's Pact
+Create a Dance Grenade field nearby. Enemies inside are forced to dance.
+Dance Pool
+Increase melee weapon range each time you score an elimination or knockdown with it
+Growing Edge
+Recover {0} HP after eliminating an enemy
+Jota's Power
+Significantly increase the range of melee weapons
+Long Reach
+Aim Assist applies to melee attacks as well, just like for guns
+Magnetic Blow
+Melee weapons deal {0}x damage. While holding a blade, gain {1} bonus move speed and {2} DMG reduction.
+Blademaster
+Gain an enhanced Skill Card of Chrono
+Super Chrono
+Gain an enhanced Skill Card of Morse
+Super Morse
+Sprint is allowed while attacking with melee weapons
+Fleet Strike
+Gain an enhanced Skill Card of Tatsuya
+Super Tatsuya
+Brawler Build
+Gain {0} permanent Shield Points after scoring an elimination
+Victor's Shield
+CS: Evolution
+Resources for CS: Evolution mode
+Gain an enhanced Skill Card of Orion with increased move speed while transformed
+Super Orion
+Tap to select a deck
+Skill Devices
+Speed Bonus
+Increase throwable damage and throw distance
+Power Throw
+Gain {0} enhanced Flash Freezes that deal extremely high damage
+Super Flash Freeze
+Gain {0} enhanced Grenades that deal extremely high damage
+Super Grenade
+Bomber Build
+Evolution Bonus
+Gain an enhanced VSK94 with the crosshair expanded into a small zone, allowing shots to hit all enemies inside
+Ranged VSK94
+Max. HP lowered by {0}% and DMG up by {1}%
+Glass Cannon
+Gain a short burst of move speed after eliminating an enemy
+Predator's Rush
+Gain an enhanced Skill Card of Rin
+Super Rin
+Sniper Build
+Gain an enhanced Winchester that deals explosive burst damage to enemies hit
+Burst Winchester
+Obtains [FFB300]{1}%[-] armor penetration for [FFB300]{0}[-]s.
+Restores HP over time, up to [FFB300]{0}[-] HP in total.
+Scoring a knockdown while the skill is on cooldown instantly resets its cooldown
+Chained Rush
+Resets cooldown by knocking down enemies
+Gains [FFB300]{1}%[-] armor penetration for [FFB300]{0}[-]s and restores [FFB300]{3}[-] HP/s in [FFB300]{2}[-]s for a total of [FFB300]{4}[-] HP
+Rush Overdrive
+Gains armor penetration and HP recovery immediately after using the skill
+Deploys a massive, temporary Frost Fortress for an entire squad to use for tactical maneuvers
+Frost Fortress
+Land
+Flight Energy MAX
+Head to an updraft to take flight with a Snowy Owl
+Watch out for enemies flying nearby!
+Starwater Nova Bundle
+Punch Mouse Bundle
+Ashen Dasher Bundle
+Color Burst Bundle
+Fluffy Snowball Bundle
+Shadow Jackal Bundle
+Rogue Enforcer Bundle
+Starfall Midnight Bundle
+Urban Drift Bundle
+Burning Devotion Bundle
+Spring Petals Bundle
+Starwater Virtuoso Bundle
+Punch Cat Bundle
+Ashen Crusher Bundle
+Color Blast Bundle
+Frosty Snowball Bundle
+Cricket Claw Bundle
+Golden Jackal Bundle
+Rogue Deputy Bundle
+Starfall Destiny Bundle
+Urban Vector Bundle
+Flaming Devotion Bundle
+Spring Blossom Bundle
+Starfall Night Bundle
+New Era Bundle
+Dawn Creator Bundle
+Dawn Destroyer Bundle
+Director
+Whether to play the performance automatically.
+References a performance (pfm) resource and controls its playback.
+The performance (pfm) resource to play.
+Safe Zone shrinks in
+Head to the Safe Zone!
+Track Safe Zone shrink progress here in real time
+Zone {0}
+Safe Zone
+Achievement completion progress:
+Achievement complete
+I earned an achievement in [FFBA00]{0}[-]: [FFBA00]{1}[-]. Give it a try!
+I've earned [FFBA00]{1}[-] achievement(s) in [FFBA00]{0}[-]! Progress: [FFBA00]{2}[-]
+I tried to earn an achievement in [FFBA00]{0}[-]: [FFBA00]{1}[-]. Try it too!
+Completed
+Incomplete
+Map Achievements
+Edit Achievement List
+Map Achievement Module
+Achievement Settings
+Failed to read CSV file
+Please select a CSV file
+Gameplay Suggestions
+Issue Report
+Other Feedback
+Improvement Suggestions
+Feedback Details
+Unsupported content. Edit and try again.
+Map Name
+Be as detailed as possible. The creator appreciates your feedback.
+Complete all fields to submit
+Submitted! The creator appreciates your feedback.
+Map Feedback
+Feedback Type
+Tell the creators what you think!
+Map updated
+The map has been updated. Please update the resources and try again.
+All achievements completed
+No completed achievements
+Receive notifications about Craftland map updates.
+Craftland Map Notifications
+Achievement List
+{0} won the vote!
+Anyone want to trade Firefigs?
+Daily limit reached
+Cancel Trade
+Cancel this trade request?
+Cancel Request
+Choose the Firefig you want
+Trade this Firefig? Owned: {0}.
+Trade Confirmation
+Trade request expired
+Unavailable
+You don't have enough Firefigs to trade
+Not Enough Firefigs
+Me
+Offering
+Trade Confirmation
+Check
+Looking For
+Level too low to gift Firefigs
+Firefig Gift
+Guest accounts cannot gift or trade Firefigs
+Already liked today
+Like History
+Successfully liked
+Total Likes Received
+No friends available to visit
+No Firefigs available to display
+This Firefig cannot be displayed
+Trade cancelled
+This channel is closed. The trade is no longer available.
+Please confirm the trade
+Level too low to trade Firefigs
+Someone else has accepted the trade
+Another team captured the Zone Core Airdrop. Watch for Safe Zone changes.
+Capture the Zone Core Airdrop to reveal the next Safe Zone. Future zones shrink around it.
+Zone Core Airdrop closes in {0}s
+Zone Core Airdrop
+Next Safe Zone
+Capture successful! Next Safe Zone revealed, Lv. 5 Armor obtained, and teammates revived.
+Successfully captured. Future Safe Zones will shrink around the Zone Core Airdrop.
+No upgradable weapons and no revivals
+Upgradable weapon features are disabled by the current random event
+This revival feature is disabled by the current random event
+This feature is disabled by the current random event
+Random Event Restrictions
+Classic Rules
+Start-of-match revival has expired. No more revivals this match.
+No Revival
+No Upgradable Weapons
+Start-of-match revival is available
+Recover faster after landing from a high fall
+Soft Landing
+More vehicles on the map. All players receive vehicle buffs.
+Drive [FFB300]{0}%[-] faster. While in a vehicle, take [FFB300]{1}%[-] less damage and become harder for enemies to target. With Afterburner equipped, drive [FFB300]{2}%[-] faster and take [FFB300]{3}%[-] less damage in a vehicle.
+Misha's Here!
+Eliminate enemies to gain permanent SP that stacks up to a limit. Stacks reset upon elimination.
+Each elimination grants [FFB300]{0} permanent Shield Points[-], up to [FFB300]{1} SP[-]. With Hat Trick skill equipped, gain [FFB300]{2} permanent SP[-] for each elimination, up to [FFB300]{3} SP[-]. Reset upon elimination.
+Luqueta's Here!
+Purchase failed. Please try again.
+Not enough coins
+Lv.
+Max
+Upgrades in
+1. During the event, token rewards from completed tasks that aren't claimed in time will be saved automatically.\n2. All saved tokens can be claimed at once upon entering the event.\n3. Up to {0} tokens can be saved. Any tokens beyond this limit cannot be recovered.
+Saved Token Limit: {0}
+[S0]x{0} saved, claim them now!
+Unclaimed Tokens
+Participate in the Starfall Fest events and get tons of prizes!
+Starfall Fest
+[f1debe]Tokens remaining:[-] [ffc048]{0}[-]
+Auto-launching shooting stars...
+Exit Early
+Exit now and tally the score from launched shooting stars? Unused launches will be refunded as tokens.
+Exit now? Unused launches will be refunded as tokens.
+x{0}
+Points Multiplier
++{0}
+Round Score
+Hold and drag to aim
+Release to launch the shooting star
+1. Complete daily tasks during the event to earn tokens. Spend tokens to participate in the minigame.\n2. Hold and drag to aim the shooting star, then release to launch it.\n3. Hitting different stars grants different points and effects. The shooting star keeps earning points as it bounces, and its final score is tallied when it falls to the bottom of the screen.
+Rule
+Free Rewards!
+Starfall Fest
+AUTO
+Automatically launches shooting stars and speeds up animations
+Daily Check-In
+Daily Tasks
+Starfall Bundle
+Starfall M1887
+Starlight Journey
+Win Free Rewards!
+First Launch Free
+Launch x{0}
+Starfall Fest
+Event Score
+[f1debe]Tokens remaining today:[-] [fs=26][ffc048]{0}[-][/fs]
+[f1debe]Sign-ins:[-] [fs=30][ffc048]{0}[-][/fs][f1debe]/{1} days[-]
+New Starfall Fest random events are here in Battle Royale. Jump in and try them out!
+Random Events
+Lighthouse Catch
+Details
+{0} Hits
+Superstar!
+New Record!
+S
+SS
+SSS
+Score: {0}
+[f1debe]Outscored[-] [fs=42][ffc048]{0}%[-][/fs] [f1debe]of players in the region![-]
+Total Launches
+Shooting Star Results
+Overview
+Exit Game
+Free Launch
+Stars fill the night sky, and the lighthouse awaits its glow. Set out on a journey to collect the stars!
+[B1B1B1]Most Gold Medals earned while teamed up with you: [-][ffba00]{0}[-]
+[ffba00]Highest Rating:[-] You achieved a season-best rating of [ffba00]{0}[-]
+[ffba00]Longest Gold Medal Streak:[-] You earned [ffba00]{0}[-] Gold Medal(s) in a row
+Gold Champion
+[FFBA00]Rewards unlocked[-]
+Rank 2027
+Rank Year Score
+Unlock at {0}
+Grandmaster
+Grandmaster Emblem
+Heroic
+Heroic Emblem
+Reach Heroic rank to obtain a Heroic Emblem
+Reach Master rank to obtain a Master Emblem
+Reach Grandmaster rank to obtain a Grandmaster Emblem
+Earn emblems starting from S{0}
+Master
+Master Emblem
+Emblems
+Emblems Updated
+Emblems earned at each of the three ranks are counted separately to better showcase your rank history
+Annual Rank Pack
+Rank Pack storage limit reached. {0} excess packs opened automatically.
+Weekly limit: {0}/{1}
+Storage limit reached. Open packs to resume earning them.
+Opened: [x1][S0][-][FFBA00]{0}[-]
+Opened: [x1][S0][-][FFBA00]{0}[-], [x1][S1][-][FFBA00]{1}[-]
+Opened: [x1][S0][-][FFBA00]{0}[-], [x1][S1][-][FFBA00]{1}[-], [x1][S2][-][FFBA00]{2}[-]
+The Rank Year tracks your BR-Ranked and CS-Ranked ranks throughout the year.\nReaching Heroic increases your Rank Year Score by 1, while reaching Master increases it by 2. Reach a score of {0} or {1} to earn the corresponding title.
+Storage limit reached. {0} excess packs opened automatically.
+Storage limit reached. Open packs to resume earning them through Ranked matches.
+Rank Pack storage limit reached. Open packs to resume earning them through Ranked matches.
+Weekly limit reached: {0}/{1}
+Rare Rank Pack
+Play Ranked to earn Rank Packs and open them for a chance to win an Annual Prize
+Rank Year History is now here
+Unlock [x1][S0][-]{0}
+Unlock {0}
+Opening [FFBA00]{0}[-] packs
+An Annual Prize is guaranteed within [FFBA00]{0}[-] more Rank Packs
+[FFBA00]{0}[-]/{1}
+Rank Packs [x1][S0][-] have a chance to upgrade to [x1][S1][-] or [x1][S2][-]
+View All Rewards
+Selecting an Annual Prize
+Open Rank Packs for random rewards and a chance to earn an Annual Prize
+RANK KNIGHT 2027
+RANK KING 2027
+Reach a Rank Year Score of 10 in 2027 to earn this title
+Reach a Rank Year Score of 18 in 2027 to earn this title
+This property name does not meet the auto-save naming requirements. Please rename it.
+Cannot change property name or script name after autosave is enabled.
+When auto-save is enabled, property names may contain only letters, numbers, and underscores, and must not start with a number. Reserved keywords are not allowed.
+Property names cannot be reserved keywords.
+Clear All
+These properties will be deleted permanently. Continue anyway?
+A decorative item. Use it in Free Garden!
+Google Play Garden Cart
+A decorative item. Use it in Free Garden!
+Google Play Water Wheel
+The server room limit has been reached (data storage). Please try again later.
+Deleted Properties
+Delete Time
+Channel Code
+Channel Code Table
+A decorative item. Use it in Free Garden!
+Craftland - Google Play Frosty Fence
+A decorative item. Use it in Free Garden!
+Craftland - Google Play Gift Box
+A decorative item. Use it in Free Garden!
+Craftland - Google Play Parachute
+A decorative item. Use it in Free Garden!
+Craftland - Google Play Zasil Statue
+A white wooden fence adorned with glowing crystals and multicolored light strips.
+Cottage Fence
+Upgrades your cottage by one level. Use it in Free Garden!
+Cottage Upgrade Card
+Instantly grows all crops. Use it in Free Garden!
+Instant Growth Card
+Protects your decoration if crafting fails. Use it in Free Garden!
+Garden Protection Card
+An upgradable cottage. Build it in Free Garden!
+Cottage
+This map is protected. Please contact the Craftland team.
+No deleted properties yet
+Property restored
+A decorative item. Use it in Free Garden!
+Google Play Gazebo
+Redeem Code
+Redeem Code Table
+Restore
+Restore deleted properties
+Duplicated property name, failed to restore
+Type does not exist, failed to restore
+This property's script name already exists. Please rename it.
+Set debug data
+A decorative item. Use it in Free Garden!
+Snowman
+A decorative item. Use it in Free Garden!
+Wind Chime
+A decorative item. Use it in Free Garden!
+Street Light
+A decorative item. Use it in Free Garden!
+Lamp
+A decorative item. Use it in Free Garden!
+Stone Piles
+A decorative item. Use it in Free Garden!
+Water Well
+A decorative item. Use it in Free Garden!
+Wooden Bench
+Too many requests. Please try again later.
+Available Redemptions
+Channel Codes are used to issue codes to third-party channels. An unused code is obtained from the database via API and provided to the player. Redemption is handled by the third-party platform.
+Redeem codes are used to claim in-game rewards and are validated via API. They are suitable for community events, channel promotions, and similar scenarios.
+Creator Center
+Channel Code Table Settings
+Edit List
+Please enable the module first
+Go to Data Storage Module
+No settings available
+No table yet. Please go to the Data Storage module to create a table.
+Redeem Code Table Settings
+Please select a gift code table file
+A decorative item. Use it in Free Garden!
+Google Play Swing Chair
+Set Bot Idle
+Take over the default bot and set its idle posture.
+Target.
+Posture
+Posture.
+Status.
+Move Bot To Position
+Move the controlled default Bot to the target position while maintaining its current pose, then keep it idle in that pose upon arrival.
+Target.
+Position.
+Status.
+Release Bot Skill
+Release the equipped Nero or Ryden skill toward the specified world-space coordinates, or re-release the Ryden skill without interrupting the current movement.
+Target.
+Skill
+Skill
+Skill Action
+Skill action.
+Position.
+Status.
+Reset Bot Tree
+Reset to the default behavior tree of the current phase without restoring HP or changing appearance.
+Target.
+Status.
+A
+Alpha channel value, ranging from 0 to 255. A value of 0 indicates full transparency, and 255 indicates full opacity.
+Include Non Collider UI
+Whether to include UI elements without colliders. If true, checks all visible UI elements; if false, checks only UI elements with colliders (interactable UI elements).
+Get Camera Pixel Color
+Retrieves the color rendered by the player's currently controlled camera at the specified screen coordinates. This is an asynchronous operation; the result is returned on the next frame after the call.
+Screen Position
+The position of the screen.
+The color rendered by the currently controlled camera at the specified screen coordinates, returned asynchronously on the next frame after the call. Returns transparent black (0) if the read fails.
+Validate Auto Storage Value
+Checks only whether the current property value can be automatically saved, without performing the save operation.
+The current property value to validate.
+Issue Gift Code Async
+Asynchronously issue one gift code from the specified gift code list to the specified account.
+The account ID of the player receiving the gift code, represented as a decimal uint64 string.
+Gift Code List Name
+The name of the gift code list.
+Gift Code
+The gift code returned by the backend. The literal value returned when no codes are in stock is defined by the backend contract.
+The status of the issue of the gift code.
+Redeem Gift Code Async
+Asynchronously redeems a gift code for the specified account and returns the name of the gift code table it belongs to and the redemption status.
+The unique identifier of the player account redeeming the gift code.
+Gift Code
+The gift code to be used.
+Gift Code List Name
+The gift code list name returned by the backend.
+The status of this gift code action.
+Emit Particles
+Emits the specified number of particles using the target particle emitter's current configuration, up to its remaining capacity. Unaffected by the automatic emission rate multiplier and does not change the playback state. If the resource is not ready, the request is not queued for later emission.
+Particle Emitter
+The target custom object with a Particles component.
+The absolute number to emit for this request. No emission occurs if the value is less than or equal to 0.
+Get Achievement Progress
+Queries the current player's progress for the specified achievement. Supports queries across map codes belonging to the same author and returns the query results.
+The account ID of the target player.
+The map code that the target achievement belongs to.
+Achievement Label Key
+Achievement label key. Each key under a map has to be unique.
+Current Progress
+The progress of the current achievement.
+Status code.
+Set Achievement Progress
+Sets the current player's progress for the specified achievement. Supports queries across battlefield codes belonging to the same author and returns the query results.
+The account ID of the target player.
+The map code that the target achievement belongs to.
+Achievement Label Key
+Achievement label key. Each key under a map has to be unique.
+Target Progress
+The progress of the target achievement.
+Status code.
+Get Map Achievements
+Retrieves the current player's progress for all available achievements on the specified map. Supports queries across battlefield codes belonging to the same author and returns the query results.
+The account ID of the target player.
+The map code that the target achievement belongs to.
+Achievement Label Key List
+Achievement label key. Each key under the map has to be unique.
+Current Progress List
+The current achievement progress list.
+Status code.
+Dispatch Event To Player
+A point-to-point custom event. When dispatched by the game server (GS), it is sent only to the specified player. On the client, it executes locally without being forwarded to the server.
+Custom event ID.
+Target
+Target entity.
+Event parameters. Supports BigFloat.
+The player who receives the event.
+Sample On Along Path
+Samples the specified custom curve path at the normalized path distance ratio, outputting the sampled point's world-space position and world-space rotation.
+Along Path
+The custom curve path to sample.
+Ratio
+The distance traveled along the path divided by the total path length, ranging from 0 to 1, where 0 is the start and 1 is the end. This is not the curve parameter.
+The name of the variable that receives the sampled point's world-space position.
+The name of the variable that receives the sampled point's world-space rotation.
+Create Synced Along Path Motion
+Creates along-path motion synchronized between the server and client. The game server synchronizes the entity and playback time reference, while the client samples the path at each tick.
+Target Entity
+Target entity.
+Movement path.
+Playback style: once, loop, Back and Forth.
+Speed curve: The horizontal axis represents normalized time (0–1), and the vertical axis represents normalized path progress (0–1).
+Duration
+Single playback duration, unit: ms, must be greater than 0.
+Tangent Facing
+Always facing the tangent.
+Play immediately after being created.
+The created synchronized along-path motion entity.
+Open Map Interaction UI
+Opens the interaction UI for the current map and records whether the entry button should be hidden when the UI closes. If the platform module is disabled or the current environment does not support the UI, log an error and return without opening it.
+Hide Open Button When Closed
+Whether closing the interaction UI also hides its entry button. If true, the UI transitions to state 0; if false, it transitions to state 1.
+Close Map Interaction UI
+Update the close behavior and close the current map's in-match interaction UI. If the UI has not been created, record the close behavior without creating it.
+Hide Open Button When Closed
+Whether closing the interaction UI also hides its entry button. If true, transition to state 0; if false, transition to state 1.
+Get Map Interaction UI Like State
+Get the local player's like
+Get Map Interaction UI Subscribe State
+Get the local player's subscription status for this map.
+Get Map Interaction UI Comment State
+Obtain the local player's comment status for the current map.
+Create Gloo Wall
+Create a Gloo Wall at the specified world-space position and orientation for a player or Bot. Treat it as deployed by the target without consuming a Gloo Wall item.
+The world position that the Gloo Wall is created on.
+World-space direction, a finite, non-zero vector.
+The player or bot that deploys the Gloo Wall. This parameter is required.
+Batch Get Friend Outfit
+Each player may call this API only once per match, with a limit of six friends per call. Successfully retrieved results are cached and may be queried again. Non-friends are excluded from the results, and an error code is returned.
+Friend UUID List
+UUID string list, up to 6 elements.
+Success, not a friend, invalid UUID, query size limit exceeded, per-session query limit exceeded, and traffic monitoring triggered.
+Friend Outfit Dictionary
+Friend UUID as key, outfit list as value.
+Friend Character Dictionary
+Friend UUID as key, the current avatar ID as value.
+Get Friend Info
+Asynchronously retrieve the intimacy level and last-online time of a friend of the local account. If complete friend data is available locally, the operation may complete immediately, but its API remains asynchronous.
+Friend UUID
+A game-friend or platform-friend account of the local account, normalized to ulong account_id.
+Returns No Error on success; Not Friend if the target is confirmed not to be a friend of the current player; and Common Error for network failures, timeouts, missing responses, or runtime unavailability. Returns existing parameter error for invalid UUIDs.
+Intimacy Score
+friend_intimacy_value / FriendAccountInfo.friendIntimacyValue. Returns 0 if failed.
+Last Online
+Use the seconds-precision timestamp from last_login_at / Last Login At to construct a Date Time with the default Time stamp Loc String format. Do not convert it to a plain relative-time string. On failure, return a valid default time value of the expected type.
+Json Decode
+Decode a JSON string into script Map/List structures and primitive values. Supports nested structures.
+Json
+The json text to be decoded.
+Data
+The decoded script data. Empty if failed.
+The successful or failed status code.
+Json Encode
+Encode script Map/List structures and primitive values into JSON string. Supports nested structures.
+Data
+The script data that can be encoded as JSON
+Json
+Encoding result. Returns an empty string if failed.
+The successful or failed status code.
+Read Json Asset
+Read a registered JSON asset and decode it directly into script data, such as Map or List, that can be accessed and modified.
+Json Asset ID
+The registered JSON file asset that needs to be read.
+Data
+The decoded script data. Empty if reading or parsing fails.
+Type.
+Type.
+Check Player Product Status
+Check the status of the specified product in that region based on the target player's lock_region.
+The target player of the lock-region query.
+Product Code
+The code of the product that needs a status check.
+Product Status
+The product status calculated for the region to which the target player belongs.
+Get a widget from the current player's custom HUD using the widget ID.
+Send System Message
+Send a regular or pinned chat system message to the specified players. The recipient list must not be empty; duplicate players receive the message only once. If any recipient is invalid or offline during pre-send validation, the entire operation fails. The message body must be non-blank plain text of no more than 100 Unicode characters.
+Targets
+A non-empty list of valid, online players. Duplicate players are deduplicated.
+Non-blank plain text of no more than 100 Unicode characters. Rich text and localization keys are not parsed.
+Message Type
+Regular messages are added to the chat list. Pinned messages are added to a separate display queue.
+Display Duration
+Required only for pinned messages. Must be a finite number greater than 0. The timer starts when the message is actually displayed. This parameter is ignored for regular messages.
+Create Chat Hud_V2
+Open the Craftland in-match chat window and return the current client's chat logic entity. Repeated calls during the same match reuse the entity. Closing the window preserves its properties; the entity is destroyed when the match ends. Return null if chat is globally disabled or entity creation fails.
+The client-side chat entity reused throughout the current match. Empty on failure.
+Body Indexes
+Index list of body parts to pause animation for.
+Body Indexes
+Index list of body parts to restore animation for.
+Body Indexes
+Index list of body parts to reset animation for.
+Body Indexes
+A list of body part indices that need to stop animation.
+Play Player Data Animation By Controller
+Plays the currently active Player Data weapon animation for the player. Takes effect only when the Player Data weapon animation controller is overriding the player's animation controller.
+Players who need to play the PlayerData weapon animation.
+State
+The state name of the animation to be played.
+The play speed of the animation.
+Loop
+The loop type of the animation.
+Stop Player Data Animation By Controller
+Stops the player's currently active Player Data weapon animation. Takes effect only when the Player Data weapon animation controller is overriding the player's animation controller.
+The player who needs to stop the Player Data weapon animation.
+Body Indexes
+A list of body part indices for which animation playback should be stopped.
+Pause Player data Animation By Controller
+Pauses the player's currently active Player Data weapon animation. Takes effect only when the Player Data weapon animation controller is overriding the player's animation controller.
+The player who need to pause the Player Data weapon animation.
+Body Indexes
+Index list of body parts to pause animation for.
+Resume Player Data Animation By Controller
+Resumes the player's currently active Player Data weapon animation. Takes effect only when the Player Data weapon animation controller is overriding the player's animation controller.
+The player whose Player Data weapon animation should be resumed.
+Body Indexes
+A list of body part indices for which animation playback should be resumed.
+Reset Player Data Animation Controller
+Resets the player's currently active Player Data weapon animation controller. Takes effect only when the Player Data weapon animation controller is overriding the player's animation controller.
+The player whose Player Data weapon animation controller should be reset.
+Body Indexes
+A list of body part indices for which the Player Data weapon animation should be reset.
+Add Weapon From Weapon Asset
+Add weapons from weapon assets. One at a time, using the existing automatic slot assignment or scene placement rules.
+The target player.
+Weapon Asset ID
+Weapon Asset ID
+Successfully added weapon. Returns empty is failed.
+Create Weapon From Weapon Asset
+Create a pickup from a weapon asset, one weapon per call. Apply the existing rules for automatically placing it in a slot or spawning it in the scene.
+The position in which the pickup item is created.
+Weapon Asset ID
+The asset ID of the custom weapon.
+The weapon pickup entity created by the operation, or null on failure.
+On Mouse Wheel Scroll
+Event triggered by the mouse wheel.
+Scroll
+The amount of mouse-wheel scroll offset.
+On Drop Emote To Slot
+Drag to equip emote.
+The ID of the emote item.
+Slot ID
+The slot ID of the emote wheel.
+Type.
+Type.
+Type.
+On Auto Storage Error
+Triggered when automatic storage validation, reading, or writing fails.
+Failed Value
+The data snapshot that caused the automatic storage to fail.
+Error
+Automatically store error enum.
+The player entity whose automatic storage failed.
+On Client Load Finish
+Triggers when the current client finishes loading.
+Map Interaction UI Like State Changed
+Triggered when the local player's action changes the map's like status in the current match. Not triggered when a GS reconnection recovery notification is received.
+Liked
+Whether the local player has liked the map in the current match.
+Map Interaction UI Subscribe State Changed
+Triggered when the current map is favorited and successfully changes the local player's favorite status. Changes to the author's follow status do not trigger this event.
+Subscribed
+Whether the local player has subscribed to this map.
+On Scene All Awake
+Triggers when the scene is loaded and all objects in the scene are awakened.
+On Map Interaction UI Comment
+Triggers when local player successfully submits a comment for a map.
+On Scope In
+Triggers when the player aims down sights.
+Scope In
+Scope UI. Displayed by default only when a weapon that can use a scope is equipped.
+Enable Skybox Fog Blend
+Whether skybox supports fog effects.
+Render Target Texture
+The widget of the texture container.
+Position.
+Achievement Not Found
+The achievement does not exist.
+Achievement Map Code Not Found
+The map code does not exist.
+Achievement Player Not Found
+The player is not found.
+Achievement Progress Not Found
+The achievement does not have any progress.
+Achievement Map Has No Achievements
+This map code does not have any achievement.
+Achievement Access Denied
+Insufficient permission to access achievements.
+Achievement Module Disabled
+The achievement module is not enabled yet.
+Achievement Disabled
+The achievement is diabled.
+Achievement Request Timeout
+Achievement request has timed out.
+Achievement Rate Limited
+Achievement calls are too frequent.
+Not Friend
+Indicates that the target account is neither a game friend nor a platform friend of the local account. This status is not used when friend data is not yet available or the request has failed.
+Emission Count Scale
+A non-negative multiplier applied to the particle configuration's maximum number of particles that can exist at once and affects only the current emitter instance. The default value is set to 1.
+Emission Rate Scale
+A non-negative multiplier applied to the particle configuration's automatic emissions per second. Default is to 1. Setting it to 0 stops automatic emission without affecting existing or manually emitted particles.
+Particle Speed Scale
+A non-negative multiplier applied to the particle configuration's initial velocity. Default is 1. Affects only particles created after the value is set, including manually emitted particles.
+Auto Storage Result
+Auto-save value validation and failure reason.
+None
+Passed the verification or no errors.
+VALUE SIZE EXCEEDED
+Serialized auto-save data exceeds its separate size limit.
+UNSUPPORTED DATA TYPE
+Value or type does not support autosaving.
+Gift Code Issue Status
+The status of the issued gift code
+Success
+Gift code issued successfully.
+Table Unavailable
+The corresponding Gift Code list is not available.
+Too Frequent
+Gift Code issued too frequently.
+Timeout
+Gift code redemption timed out.
+No Available Gift Code
+No available gift code to issue in gift code list.
+Not Yet Effective
+The gift code is not effective yet.
+Expired
+Gift code has expired.
+Undefined Error
+Undefined error returned by the backend.
+Gift Code Redeem Status
+Result status of the gift code operation.
+Success
+Gift code successfully used.
+Code Not Found
+The target gift code is not found.
+Undefined Error
+Undefined error returned by the backend.
+No Remaining Uses
+This gift code does not have any uses left.
+Already Used By User
+This user has used this gift code.
+Invalid Code
+The gift code is invalid.
+Too Frequent
+Gift code actions are too frequent.
+List Unavailable
+The corresponding gift code is not available.
+Not Yet Effective
+The gift code is not effective yet.
+Expired
+The gift code has expired.
+Timeout
+Gift code redemption has timed out.
+Weapon Asset ID
+Use to describe the custom weapon asset ID.
+UI Widget Render Target
+A Hud 3D Render Target Texture entity representing a HUD edited by the player in the HUD editor.
+Position.
+Realtime Render
+Whether to render based on real time.
+Resolution
+Resolution.
+Synced Along Path Motion
+A synchronized along-path motion entity created via Create Synced Along Path Motion. The curve path is sampled based on synchronized ticks and a Bézier speed curve.
+Target Entity
+The target entity.
+Curve path.
+The style of the tween.
+Speed curve, specified only when the object is created.
+Duration
+One-way playback duration (ms), specified only when the object is created.
+Tangent Facing
+Whether to keep the entity oriented along the path tangent at all times.
+Elapsed percentage.
+Start Tick Count
+Synchronized playback start tick.
+Bot Idle Posture
+The idle pose of a default Craftland bot.
+Standing
+Standing.
+Crouching
+Crouching.
+Prone.
+Bot Skill Action
+The skill action of a default Craftland bot.
+Release
+Release
+Re-release
+Re-release
+Bot Control Status
+The control status of the Craftland default bot
+Success
+Success.
+Invalid Target
+The target is invalid.
+Path Unavailable
+Path is unavailable.
+No target to Re-release
+No target to re-release the skill.
+Tree Unavailable
+Behavior tree is unavailable.
+Unsupported Target
+The target is not supported.
+Target Unavailable
+The target is unavailable.
+Invalid Argument
+The argument is invalid.
+Unsupported Skill Action
+Skill action not supported
+Skill Not Equipped
+Skill is not equipped.
+Skill Not Ready
+Skill is not ready.
+State Blocked
+The state is blocked.
+Busy
+Busy.
+Json Asset ID
+The registered json file asset in Craftland Studio project.
+Collection Type
+The enum of the collection type.
+Outfit
+Outfit.
+Emote
+Emote.
+Weapon Skin
+Weapon skin.
+System Message Type
+The display type of the Craftland in-match system messages.
+Chat Normal
+Show system message in chat message list.
+Chat Pinned
+Show items in order in the chat window's pinned area without adding them to the message list.
+Chat Hud
+A client-local in-session chat logic entity. Reused throughout the current session and retained after the chat window is closed.
+Custom Sticker Tab List
+Initialize as a deep copy of the social module's default Chat Sticker Tab List. Each tab is a dictionary containing ID, Tab Name, Tab Icon, Tab Name Is Localization Key, and Chat Sticker Item List. Each sticker item contains Sticker ID and Resource Name. Supports JSON Encode and JSON Decode. On reassignment, validate the new value and immediately switch to the custom content if valid. An empty list clears the content; invalid data leaves the previous value unchanged.
+Custom Quick Message List
+Initialize as a deep copy of the social module's default Chat Quick Msg Item List. Use dictionary as elements: ID, Content, and Is Localization Key. Support JSON Encode and JSON Decode. On reassignment, it validates the new value and immediately switch to the custom content if valid. An empty list clears the content; invalid data leaves the previous value unchanged.
+Emote ID
+Emote asset ID. The asset selector dynamically loads available emotes from a table.
+Emote ID List
+A list of Emote IDs representing the emotes owned by the player's account.
+Allow the vehicle to use speed boost.
+The cooldown time for vehicle boost.
+The duration of the boost.
+The maximum speed during the boost.
+The deceleration time when the boost ends.
+The maximum speed during the deceleration of the boost.
+Pickup Icon
+When custom appearance override is enabled, replaces the weapon icon shown for the draggable backpack item and in the pickup list. If the custom icon is empty or invalid, the original icon is used.
+Is Fire Sound Loop
+When custom appearance override is enabled and the firing sound asset is valid, determines whether to loop the custom firing sound. Disabled by default; the sound plays once per shot.
+Time Played (ms)
+Lunar Pursuit
+Briefly reveals unlinked enemies within the fan-shaped range and grants extra HP recovery once eliminating them
+Solar Echo
+Scoring a knockdown while linked to an enemy automatically triggers Bond of Eclipse once
+Head to the [ffba00]Training Grounds[-] to hone your skills
+Visit [ffba00]Survivor Academy[-] for tutorials and skill practice
+Want to get better? Try this:
+Unleashes a fast-moving, swirling tempest that passes through Gloo Walls and lasts [FFB300]{0}s[-], dealing [FFB300]{1}[-] DMG to enemies hit. While the tempest is active, tap the skill again to teleport to its current location. Upon unleashing the tempest, obtains a shield for [FFB300]{2}s[-] with [FFB300]{3}%[-] of DMG reduction. The tempest disappears after the user teleports. Cooldown: [FFB300]{4}s[-].
+Training Grounds resources not downloaded
+Cannot enter while in a team
+Complete your first match
+[ff0000]Play[-] [00ff00]{0}[-]\n [0000ff]to earn rewards![-]
+Callback Reward Earned
+Here's a quick survey to help us learn more about you!\nYou can also complete it later in the Veteran player section.
+Veteran, we've prepared [ffba00]a new survey for returning players[-] to learn about any issues you've faced over the past few days. Your feedback helps us improve!\nYou can also complete it later in the Veteran player section.
+When your HP isn't full, [ffba00]EP[-] is automatically consumed to restore it. The yellow bar above your HP bar shows your current EP.\nGain EP by using mushrooms or inhalers, or staying near a bonfire.
+Need to reach a distant area quickly? Launcher is your pal. Turn it to the direction you want and enjoy the ride!
+Weapon damage decreases with distance.\nDamage falloff varies by weapon type: Sniper Rifles retain high damage at long range, while SMG damage drops significantly at mid-range. Understanding these differences helps you use each weapon type more effectively.
+Open War Chests scattered across the map to get weapons.\nThe chests upgrade over time to offer better loot.
+UAVs sometimes appear on the map. All players within their yellow scanning area will have their exact locations revealed on the map.
+Weapons equipped with a scope can be fired while scoped in.\nAiming down sights gives you a clearer view of distant enemies, helping you shoot more accurately.
+Launch Pads are available in Battle Royale. Unlike fixed launchers, they offer more flexibility in where and when to launch.\nYour teammates can also use your Launch Pad to travel.
+Vehicles around the map help you travel faster, and some can carry teammates too.\nDrive into enemies to knock them into the air and deal damage.
+Drag the pin button or tap a location on the map to mark it.\nThe pin will be visible to you and your teammates until you remove it.
+Ziplines are scattered throughout the map. Use one at either end to quickly travel to the other side.\nWhile riding a zipline, you can change direction or drop off early. Be careful, though—dropping from too high up may cause fall damage!
+Jump on a tire to bounce into the air. Different tires may launch you in different directions. Try them out!
+Damage Falloff
+Aim Down Sights
+Pin
+Your client has been migrated to Free Fire VN. Please bind another login method here and use it to log in there. If you switch without binding or log in with Apple, you can't use your current account.
+Your client has been migrated to Free Fire VN. Please bind your guest account here before switching. Otherwise, you won't be able to use it in Free Fire VN.
+Keep Your Account Safe
+Download Now
+Your client has been migrated to Free Fire VN. Please download the new client to continue playing.
+Download Free Fire VN
+Tempest travel speed [37be7b]increased[-]\nShield duration: 5s→[37be7b]8s[-]\nShield trigger: by teleporting →[37be7b]by unleashing the tempest[-]
+HP of plushie: 1→[37be7b]80[-]
+Move speed reduction while activated: 5%→[ed3d0a]15%[-]
+Link duration: 10s→[37be7b]15s[-]\nInstant knockdown threshold: 30 HP→[37be7b]35 HP[-]
+Teleportation limit: 2 times→[37be7b]3 times[-]
+Move speed reduction while transformed: 10%→[37be7b]5%[-]
+While obtaining temporary Shield Points, receives a [FFB300]{1}%[-] move speed boost for [FFB300]{0}s[-].
+Xtreme Speed
+While obtaining temporary Shield Points, also receives a speed boost for a short time.
+While in effect, creates an indicator that points towards enemies within [FFB300]{0}m[-].
+Xtreme Sense
+Creates an indicator that points towards nearby enemies
+:v
+?
+BYE
+Continuous healing activated
+Eliminations now grant extra coins
+Combat and movement agility boosted
+Enemy locations revealed
+Spotlight buff lost
+Mutt Groove
+Woof with the groove!
+Drop my Slipper!
+Hey! That's not a bone!
+Snowy Clock Tower
+Winterlands 2026 Exclusive. The Clock Tower glows warmly beneath the falling snow.
+Silver Blade
+Winterlands 2026 Exclusive. A silver blade that cuts through the frost.
+My Rank Today
+Initial
+Score
+View All
+All Time
+Today
+Congratulations on earning your Season Certification! Please exit to finalize your results.
+Season Best
+Best Record
+Certification Status by Rank
+Average performance over the last {0} matches
+Current
+Recent Performance
+Gold Wing Certification earned
+Silver Wing Certification earned
+Your average rating over the last 10 matches exceeded {0}
+Gold Wing Certification
+Complete [ffba00]{0}[-] Ranked matches to unlock your Season Certification rating
+New Season Certification medal added. Check it out!
+Reach a rating of [ffba00]{0}[-] to unlock a Season Certification medal!
+Season Certification for the {0} rank must be earned again
+Show Season Certification
+Complete [ffba00]{0}[-]/{1} match(es)
+Lowest {0} match score(s) excluded
+{0} Gold Wing Certification saved
+{0} Silver Wing Certification saved
+Reach Heroic to unlock Season Certification. Earn it with a high average rating over {0} consecutive matches.
+Silver Wing Certification
+Your journey to earn certification begins!
+Reach [ffba00]{0}[-] points to earn Gold Wing Certification for the rest of the season.
+Reach [ffba00]{0}[-] points to earn Silver Wing Certification for the rest of the season.
+Season Rating ({0} and above)
+Highest average rating over {0} consecutive matches
+Season Certification
+A teammate was AFK. This match won't count.
+Suspected cheating detected. This match won't count.
+You're one step away from earning your Silver Wing Certification!
+You're one step away from earning your Gold Wing Certification!
+Affected by fog effect
+I'm downed!
+I knocked down an enemy!
+Capture to get Lv. 5 armor and revive teammates
+Ultra Airdrop
+Capture in stages and unlock higher-quality loot
+Defense Airdrop
+Contains high-quality loot
+Airdrop
+Unlock with an Arsenal Key or coins once available. Upgrades improve loot.
+Arsenal
+Ride Along
+Knockdown Race
+The first team to score {0} knockdowns in this match earns a Perk Point
+The first team to reach the knockdown goal earns a Perk Point
+Knock down {0} enemies first
+The enemy team reached the knockdown goal first and earned a Perk Point
+Your team reached the knockdown goal first and earned a Perk Point
+Healing Beam
+Providing healing
+Area Scan
+Scanning
+Shield Barrier
+Creating shield barriers
+Smoke Cover
+Releasing smoke
+Stargazing
+Star Lantern
+Blade Ready
+Dream Team
+Sword Masters
+Starfall Fest Frame
+Before Dawn Frame
+Shooting Star Sticker
+Starlight Sticker
+Silver Blade Sticker
+It shows up before dawn. (User can put secret presents such as loadout, Gold, or Vouchers in the cabin. Presents available for 10 players.)
+Frost Owl
+Frost Castle has appeared
+Frost Castle
+Try Snowy Owl Flight and event-exclusive weapons and items. Capture the Yeti Sculpture in front of the Frost Castle to trigger a zone collapse.
+Ride an updraft into the air and fly with a Snowy Owl
+Ride an updraft into the air and fly with a Snowy Owl
+Capture the Yeti Sculpture to earn rich rewards and trigger a zone collapse
+Capture the Yeti Sculpture to earn rich rewards and trigger a zone collapse
+Open a special Arsenal to trigger a collapse in the surrounding area
+Explore a brand-new event area
+Try brand-new event weapons
+Try a brand-new event device
+Snowy Owl Flight
+Collapse Zone
+Collapsing Arsenal
+Frost Castle
+Frost Weapons
+Frost Fortress
+Dance
+Ready for capture
+Capture successful
+Appeared
+Entered
+Yeti Sculpture
+Zone collapsing soon
+Collapse Zone
+Collapsed
+Winterlands Arsenal unlocks in {0}s
+Winterlands Arsenal is now open
+Unlocked successfully
+Collapse Zone appeared
+Zone collapses in
+Collapse
+Zone collapsing
+Leave the Collapse Zone or you'll be eliminated!
+A brand-new Frost Castle area
+In front of the Frost Castle. Capture it to earn rich rewards and trigger a zone collapse.
+Yeti Sculpture
+New ways to play in a world of ice and snow!
+Winterlands: Before Dawn
+Frost Castle
+Go to BR-Ranked
+Place Vending Machines and earn {0} coins from them in a single match
+Reach Heroic [ffba00]{0}[-]/{1} times during the 2027 Rank Year
+Play 10 different modes
+Select and use 20 cards in BR: Evolution
+Revive a teammate with an enemy within 10m
+Ride Solara's longest slide from end to end
+Eliminate [ffba00]{0}[-]/{1} enemies in Ranked or CS-Peak matches during the 2027 Rank Year
+Revive [ffba00]{0}[-]/{1} teammates in Ranked or CS-Peak matches during the 2027 Rank Year
+Get [ffba00]{0}[-]/{1} assists in Ranked or CS-Peak matches during the 2027 Rank Year
+Reach Master in BR-Ranked [ffba00]{0}[-]/{1} times during the 2027 Rank Year
+Reach Master in CS-Ranked [ffba00]{0}[-]/{1} times during the 2027 Rank Year
+Eliminate [ffba00]{0}[-]/{1} enemies with headshots in Ranked or CS-Peak matches during the 2027 Rank Year
+Play [ffba00]{0}[-]/{1} BR-Ranked matches during the 2027 Rank Year
+Play [ffba00]{0}[-]/{1} CS-Ranked or CS-Peak matches during the 2027 Rank Year
+Not available yet. Stay tuned!
+Shady Business
+Heroic Encore
+Ten Ways to Play
+Evolution Expert
+Right Under Their Noses
+Are We There Yet?
+Elimination Expert
+Squad Lifeline
+Helping Hand
+BR Mastermind
+CS Mastermind
+Right on Target
+BR All Day
+CS All Day
+Not Yet Available
+Rank Year
+Region Rank by Unlock Time:
+No. {0}
+Anniversary Secrets
+Limited-Time
+So many modes, so little time!
+Maybe the next build will be better?
+Shh... they didn't see a thing.
+That's one long slide!
+Not available yet. Stay tuned!
+Event ended
+Event in progress
+Go to Event
+Event not started yet
+Best Gift for You! A free Evo Bizon for every player. Thank you for being with us on this incredible journey—together, we're kicking off a year-long 2027 celebration filled with even more unforgettable surprises.
+Set your sights higher, make every step count, and watch your skills shine. With bigger rewards, upgraded milestones, and a brand-new rank-and-rating system, the 10th Anniversary Rank Year makes every climb feel truly worth it!
+This 10th Anniversary, YOU make the rules. From gameplay, rewards, to outfit design, unleash your creativity and grab some prizes on the way!
+Weapons Awake. Armor Reforged. The Combat Style Transformed.
+Free Fire's first original series: a story of friendship, growth, and battles. Find the squad that will fight by your side. SQUAD INVITE RECEIVED: [YES] OR [YES].
+All legends began somewhere. Rise from community tournaments to FFWS Global Finals, the stage is yours!
+Event not available yet. Stay tuned!
+Free Evo Bizon
+New Ranked System
+Create Together
+Evolved Combat
+DAYBREAK
+Road to Pro
+Oasis Land
+Master The Skills
+Worlds Collide
+New Adventure
+Stay Tuned
+10th Anniv.
+The Big 10
+New
+Tap an empty area to go back
+Ended
+Not Started
+Free for All. Easy to Upgrade.
+Fairer Ranks. Bigger Rewards.
+Create in Style
+Feel the Power-Up
+First Animated Series
+From Community to Finals
+New Map: Come for the familiar. Stay for the unexpected.
+Your skill setup, your rules! Power up your play style with the brand-new skill system and revamped skills for every character!
+[UNKNOWN TARGET DETECTED]\n[THREAT LEVEL: EXTREME]\n[CALLING FOR BACKUP...]
+The 10th-anniversary finale is just the beginning of our next adventure.
+Event not available yet
+Free Evo Bizon
+New Ranked System
+Create Together
+Evolved Combat
+DAYBREAK
+Road to Pro
+Stay Tuned
+Now Live!
+Received by casting votes in the Create in Style event (10th anniversary creator event)
+Decade Co-Creator
+Received by upgrading Evo Bizon to Lv. 7
+Ultimate Bizon
+Received by upgrading Evo AK47 to Lv. 7
+Ultimate AK47
+Received by upgrading Evo Woodpecker to Lv. 7
+Ultimate Woodpecker
+Received by attaining the third stage of the "Elimination Expert" achievement
+Elimination Ace
+Received by attaining the third stage of the "BR Mastermind" achievement
+BR Mastermind
+Received by attaining the third stage of the "CS Mastermind" achievement
+CS Mastermind
+Received by attaining the third stage of the "Right on Target" achievement
+Headshot Ace
+Unlock all hidden 10th Anniversary achievements to earn this title.
+Perfect 10
+Drag an emote to the target slot to equip it
+Failed to load the preview. Please try again.
+1. Added map feedback. Players can submit feedback from the map details page and the post-match results screen. In the Creator Center, creators can view feedback by map, filter results, browse feedback across pages, and export a selected range to CSV, making it easier to organize reported issues and suggestions for improvement.\n2. Map achievements are now available to select creators as part of a pilot program. Players can view completed achievements on the results screen, map details page, and Free Fire Achievements page. They can also share individual achievements or their overall completion progress to showcase their accomplishments.\n3. Improved Craftland map sharing links, making it easier for players to share maps and related content.
+1. Expanded the content available in Craftland with new skill cards, including Nero's and Morse's skills. Horses can now display their corresponding skins, and vehicles now feature speed boosts with configurable cooldowns, durations, maximum speeds, and deceleration behavior.\n\nMore features are in development. Stay tuned!
+Platform
+Editor
+BP S49 Token Crate
+Decennium Glory (Bizon) Token Crate
+BP S50 Token Crate
+BP S51 Token Crate
+Booyah Blue Box 1
+Booyah Blue Box 2
+Booyah Green Box 1
+Booyah Green Box 2
+Booyah Orange Box 1
+Booyah Orange Box 2
+Booyah Purple Box 1
+Booyah Purple Box 2
+Booyah Red Box 1
+Booyah Red Box 2
+Booyah Yellow Box 1
+Booyah Yellow Box 2
+Box 291
+Box 292
+Box 293
+Box 294
+Box 295
+Box 296
+Box 297
+Box 298
+Box 299
+Box 300
+Open to receive a Charge Buster Lava Lustre
+Charge Buster Lava Lustre Loot Crate
+BR Choice Box 1
+BR Choice Box 2
+BR Choice Box 3
+BR Choice Box 4
+Players can obtain either 3, 4, 5, 10, 100, or 1000 Decennium Glory Bizon Evo tokens
+Eid Royale Box
+Eid Choice Box
+Exclusive Crate
+Exclusive Choice Crate
+BR Extraordinary Box 6
+BR Extraordinary Box 7
+BR Extraordinary Box 8
+FF Gold Coin Box
+Epic Gun Skin Trial Box
+Rare Gun Skin Trial Box
+Random Mini Gem Box 1
+Random Mini Gem Box 2
+Open to receive a Kingfisher Song of Hana
+Kingfisher Song of Hana Loot Crate
+Festive Lights Crate
+Lantern Glow Choice Box
+Lovely Box 1
+Lovely Box 2
+Lovely Box 3
+Magical Crate
+BR Magical Box 6
+BR Magical Box 7
+BR Magical Box 8
+Magical Choice Crate
+Malt Box 1
+Malt Box 2
+Open to receive a PARAFAL Crimson Heir
+PARAFAL Crimson Heir Loot Crate
+BR Random Box 1
+BR Random Box 2
+BR Random Box 3
+BR Random Box 4
+Festive Cheer Crate
+Festive Fortune Choice Box
+Shopee Box 1
+Shopee Box 2
+Shopee Box 3
+Shopee Box 4
+Dawn Crate
+Frosty Crate
+Starfall Crate
+Star Crate
+Stellar Hydro
+Catpow!
+Born Wild
+Frey
+Booyah Blue Token
+Booyah Green Token
+Booyah Orange Token
+Booyah Purple Token
+Booyah Red Token
+Booyah Yellow Token
+Festive Lantern Token
+Fist Token
+Lantern Glow Token
+Celebration Token
+Legendary Token
+Magic Cube Special Token
+Malt Token
+Passport Token
+Joyful Festival Token
+Pulsa 2027 Token
+Squid Game Token
+Shopee Token
+Festive Fortune Token
+Box Shard Voucher
+Festive Lantern Voucher
+Flip Booth Voucher
+Flip Tower Voucher
+Lantern Glow Voucher
+Lucky Voucher
+Joyful Festival Voucher
+Create in Style Token
+Universal Ring Voucher
+Shopee Partner voucher
+Squid Game Voucher
+Festive Fortune Voucher
+2026 Free Fire x Google Play
+2027 Free Fire x Shahid Afridi
+Sudoku, Drawing
+Experimental Subject
+A mystic book with sealed powers in its pages.
+Before Dawn
+Born with a heart defect, Frey volunteered for Kassie's experiments in search of a cure. He gained immense power, but its influence leaves him gentle one moment and ruthless the next.
+Frey's Silverheart outfit
+Dawn Aegis Token
+Dawn Defiance Token
+Decennium Glory Token
+Star Crystal
+Purple Star Crystal
+Blue Star Crystal
+Frosty Cube
+Golden Frosty Cube
+Violet Frosty Cube
+My Heroic: [fs=22][b][FFBA00]{0}[/b][-][/fs]
+My Master: [fs=22][b][FFBA00]{0}[/b][-][/fs]
+x{0}
+[S0]Heroic x{0} [b][FFBA00]+1[/b][-]
+[S0]Master x{0} [b][FFBA00]+1[/b][-]
+CS MVP SIGN
+Equip to display highlight stats for each round's MVP teammate and MVP opponent in CS
+Obtained from 2027 Ranked Season Goals. Equip to display highlight stats for each round's MVP teammate and MVP opponent in CS.
+ROUND
+MVP Info Board
+Follow the squad!
+Match limit reached
+Personal purchase limit reached: {0}/{1}
+Enjoy special events, light lanterns, and rally teammates!
+Starfall Fest
+Resources for Starfall Fest
+Starlight Rally Point is on cooldown
+Starlight Rally Points appear near Arsenals, Defensive Airdrops, and Ultra Airdrops. Call teammates over!
+Starlight Rally
+Your team's rally is on cooldown
+Starlight Rally Point is in use. Please try again later.
+Find Sky Lanterns around the map and release them together to earn extra rewards
+Throw to release the lantern. It drops loot and grants a healing buff.
+Sky Lanterns
+Cannot place a Sky Lantern here
+Join the starry-night celebration at Bermuda's Clock Tower!
+Starry Night Clock Tower
+Launch Pads are everywhere! Aim in any direction and steer through the air.
+Star Launch Pads
+Giant Cyber Mushrooms fill the map, cycling through colors and effects!
+Star Mushrooms
+Star Tracks appear across the map, granting a dash and a speed boost when crossed
+Star Tracks
+Dash and Speed Boost
+Tap to place the healing zone at the current location. Hold to select a teammate and launch it near them, or hold to aim and launch towards a designated location.
+Heartbeat Relay
+Launch the healing zone to a distant location or near a teammate
+Tap to create the healing zone surrounded by a {1}m circular barrier with {0} durability. The barrier can be destroyed by enemies and disappears along with the zone.
+Heartbeat Field
+Creates an additional protective barrier
+While transformed, increases movement speed by [FFB300]{0}%[-] and allows jumping
+Crimson Leap
+Increases movement speed and allows jumping while transformed
+While transformed, applies [FFB300]1 stack[-] of Crimson Mark to an enemy for every [FFB300]{0}s[-] of HP absorbed from them. After the transformation ends, attacks against marked enemies deal [FFB300]{1}[-] extra DMG per stack while the marks remain active.
+Crimson Mark
+Marks enemies whose HP is absorbed and deals extra DMG to them after the transformation ends
+Supply Detector here
+I placed a Supply Detector
+Select only one item
+Search and obtain nearby loot
+Picked
+Already picked up by another player
+Supply Detector
+No pickups left
+No loot nearby
+Someone is using a Supply Detector nearby
+Activating Rift Path
+Rift Path here
+I placed a Rift Path
+Let's split up!
+Creates a [FFB300]{0}m[-] zone that blocks damage from throwables. Teammates inside recover [FFB300]{1}%[-] armor durability per second and take [FFB300]{2}%[-] less damage from enemies' bullets. The effect lasts another {3}s once outside of the zone. Stores up to {4} skill uses, with a [FFB300]{5}s[-] cooldown after each use. Effects from multiple zones do not stack.
+Creates a [FFB300]{0}m[-] zone that blocks damage from throwables and instantly grants self [FFB300]{2}[-] temporary Shield Points for [FFB300]{1}[-]s. Using the skill again extends the temporary SP duration. Teammates inside the zone recover [FFB300]{3}%[-] armor durability per second. If their temporary SP is below [FFB300]{4}[-], they also recover [FFB300]{6}[-] temporary SP every [FFB300]{5}s[-], up to [FFB300]{7}[-] in total. Once outside the zone, temporary SP will not be restored anymore and will disappear after [FFB300]{8}s[-]. Stores up to {9} skill uses, with a [FFB300]{10}s[-] cooldown after each use. Effects from multiple zones do not stack.
+Creates a throwable-blocking zone that instantly grants self temporary SP. When inside, recovers armor durability and restores temporary SP when it is low. The skill uses can be stored.
+Creates a zone that blocks throwables and enhances the defenses of teammates inside. Effects last briefly after leaving the zone. Skill uses can be stored up to {0} times.
+An enemy bought an item from your Vending Machine
+Mini Vending Machine here
+I placed a mini Vending Machine
+Deploy a Vending Machine for everyone and earn a cut from enemy purchases
+Mini Vending Machine
+{0}'s Vending Machine
+Only loadout items can be used in vehicles
+Calls in Shooting Star Airdrops of different tiers
+Star Airdrop Aid
+Pick up airdrop aids to call in airdrops of different tiers!
+Star Airdrops
+The plane follows a new route at a higher speed
+Star Flight
+Gain extra revival chances and drop faster after every revival!
+Star Revival
+Star Revival
+Super Star Revival
+An airdrop of a random tier called in with Star Airdrop Aid
+Star Airdrop
+Place an entrance, then an exit to create a temporary teleportation passage
+Rift Path
+Place End Marker
+Create a temporary two-way teleportation passage between two markers
+Use to place a start marker, then tap again to place the end marker and create a two-way teleportation passage
+Rift Path
+Rift Path
+Hides the UIDs and nicknames of your teammates and some friends on your screen
+Hide Teammate Info
+Privacy
+Hides your UID, nickname, room code, and team code on your screen
+Hide Account Info
+Can't send request now
+Anti-Harassment
+You won't receive blocked messages, invites, or requests from players outside your whitelist
+Block Private Messages
+Block Team Invites
+Block Friend Requests
+Block Room Invites
+Stream Settings
+Streamer Protection
+Whitelist
+Add to Whitelist
+Remove [ffba00]{0}[-] from your whitelist?
+Anti-Harassment won't block whitelisted players
+Whitelist empty
+Can't add player. Whitelist full.
+Whitelist {0}/{1}
+Enter UID to search
+Player not found
+Search for a player
+Can't create a room now. Try joining another room.
+Cancel
+Confirm
+Crosshair Color
+Aiming at Enemies
+Healing Crosshair
+Normal Crosshair
+Custom
+Headshot Damage
+Normal Damage
+Damage Numbers
+Shield Damage
+Damage Number Style
+Healing Numbers
+Hit Direction Indicator
+Damage Indicator Color
+Deuteranopia
+Off
+Protanopia
+Tritanopia
+Colorblind Mode
+Full-Screen Filter
+Headshot
+Healing
+Normal
+Shield
+Default Style
+New Style
+Preview
+Restore Defaults
+Default
+New
+After switching modes, increases EP-to-HP conversion rate by an extra [FFB300]{1}%[-] for [FFB300]{0}s[-]
+Master of Conversion
+Significantly increases EP conversion rate in a short time after switching modes
+Switching modes grants teammates within [FFB300]{0}m[-] the corresponding mode's buff for [FFB300]{1}s[-]. (The EP conversion bonus for allies under the Jiu-jitsu Mode will no longer take effect.)
+Master of Unity
+Switching modes grants nearby teammates a mode-specific EP recovery or conversion buff
+Hold the pin button, drag to select a target, then release to mark it
+Punch Wild Cat (Mask)
+Ashen Mask
+Burning Beard
+Starfall Mask
+New Era (Mask)
+Dawn Destroyer (Mask)
+Starfall Night (Bottom)
+New Era (Bottom)
+Dawn Creator (Bottom)
+Dawn Destroyer (Bottom)
+Ashen Dasher (Mask)
+Urban Drift (Mask)
+Spring Petals (Mask)
+Starwater Nova (Bottom)
+Punch Mouse (Bottom)
+Ashen Dasher (Bottom)
+Color Burst (Bottom)
+Fluffy Snowball (Bottom)
+Shadow Jackal (Bottom)
+Rogue Enforcer (Bottom)
+Starfall Midnight (Bottom)
+Urban Drift (Bottom)
+Burning Devotion (Bottom)
+Spring Petals (Bottom)
+Starwater Nova (Head)
+Punch Mouse (Head)
+Ashen Dasher (Head)
+Color Burst (Head)
+Fluffy Snowball (Head)
+Shadow Jackal (Head)
+Rogue Enforcer (Head)
+Starfall Midnight (Head)
+Urban Drift (Head)
+Burning Devotion (Head)
+Spring Petals (Head)
+Punch Mouse (Facepaint)
+Color Burst (Facepaint)
+Shadow Jackal (Facepaint)
+Starwater Nova (Shoes)
+Punch Mouse (Shoes)
+Ashen Dasher (Shoes)
+Color Burst (Shoes)
+Fluffy Snowball (Shoes)
+Shadow Jackal (Shoes)
+Rogue Enforcer (Shoes)
+Starfall Midnight (Shoes)
+Urban Drift (Shoes)
+Burning Devotion (Shoes)
+Spring Petals (Shoes)
+Starwater Nova (Top)
+Punch Mouse (Top)
+Ashen Dasher (Top)
+Color Burst (Top)
+Fluffy Snowball (Top)
+Shadow Jackal (Top)
+Rogue Enforcer (Top)
+Starfall Midnight (Top)
+Urban Drift (Top)
+Silky Glamour (Top)
+Burning Devotion (Top)
+Spring Petals (Top)
+Starwater Hat (Head)
+Starfall Night (Head)
+New Era (Head)
+Dawn Creator (Head)
+Dawn Destroyer (Head)
+Crystal Devotion (Head)
+Jackal Facepaint
+Dawn Creator (Facepaint)
+Dawn Destroyer (Facepaint)
+Starwater Virtuoso (Mask)
+Punch Cat (Mask)
+Ashen Crusher (Mask)
+Frosty Snowball (Mask)
+Rogue Deputy (Mask)
+Spring Blossom (Mask)
+Starwater Virtuoso (Bottom)
+Punch Cat (Bottom)
+Ashen Crusher (Bottom)
+Color Blast (Bottom)
+Frosty Snowball (Bottom)
+Cricket Claw (Bottom)
+Golden Jackal (Bottom)
+Rogue Deputy (Bottom)
+Starfall Destiny (Bottom)
+Urban Vector (Bottom)
+Silverheart (Bottom)
+Flaming Devotion (Bottom)
+Spring Blossom (Bottom)
+Starwater Virtuoso (Head)
+Ashen Crusher (Head)
+Color Blast (Head)
+Cricket Claw (Head)
+Golden Jackal (Head)
+Rogue Deputy (Head)
+Starfall Destiny (Head)
+Urban Vector (Head)
+Flaming Devotion (Head)
+Spring Blossom (Head)
+Color Blast (Facepaint)
+Golden Jackal (Facepaint)
+Starfall Destiny (Facepaint)
+Starwater Virtuoso (Shoes)
+Punch Cat (Shoes)
+Ashen Crusher (Shoes)
+Color Blast (Shoes)
+Frosty Snowball (Shoes)
+Cricket Claw (Shoes)
+Golden Jackal (Shoes)
+Rogue Deputy (Shoes)
+Starfall Destiny (Shoes)
+Urban Vector (Shoes)
+Silverheart (Shoes)
+Flaming Devotion (Shoes)
+Spring Blossom (Shoes)
+Starwater Virtuoso (Top)
+Punch Cat (Top)
+Ashen Crusher (Top)
+Color Blast (Top)
+Frosty Snowball (Top)
+Cricket Claw (Top)
+Golden Jackal (Top)
+Rogue Deputy (Top)
+Starfall Destiny (Top)
+Urban Vector (Top)
+Silverheart (Top)
+Flaming Devotion (Top)
+Spring Blossom (Top)
+The Starfall Fest voice pack
+The New Year 2027 voice pack
+The Winterlands: Before Dawn voice pack
+The Valentines 2027 voice pack
+Google Play Backpack Bundle
+Google Play Loot Box Bundle
+Google Play Gloo Wall Bundle
+Google Play Parachute Bundle
+Winterlands Decoration Frosty Pack
+Winterlands Decoration Starter Pack
+Winterlands Decoration Wonderland Pack
+Starfall Fest Voice Pack
+New Year 2027 Voice Pack
+Winterlands: Before Dawn Voice Pack
+Valentines 2027 Voice Pack
+The stars brought us back together.
+Seeing stars? Nah, it's just my bullets.
+Look, a shooting star!
+This night belongs to us.
+Happy New Year!
+The ground is about to crack. Let's move!
+Stay frosty!
+Coming through!
+Relax, pookie. I got this.
+Hey, hey! We’re here!
+Save me, snookums!
+We’re lost, lost.
+Punch Shoes
+Starfall Night (Shoes)
+New Era (Shoes)
+Dawn Creator (Shoes)
+Dawn Destroyer (Shoes)
+Lala's Jersey (Top)
+Sparkle Sweater (Top)
+Starfall Night (Top)
+New Era (Top)
+Dawn Creator (Top)
+Dawn Destroyer (Top)
+Point skyward
+Snowfall
+Meteor Shower
+Night Star
+Photo
+In-game recording is temporarily unavailable due to device performance limits. Please use your device's screen recorder.
+Last Match
+Carry us this match!
+You're amazing!
+How are you so good?
+Game {0}
+Phase {0}
+Back to Tournament
+Debuff Indicators
+Hide Enemy Debuff Icons
+Show Debuff Icons for Enemies in View
+While stealthed, scans every [FFB300]{0}s[-], creating detection pulses at the current locations of enemies within [FFB300]{1}m[-] who are neither crouching nor prone (visible only to the user)
+Slowed
+Risk of Exposure
+Stealth Radar
+Next shot deals extra DMG and slows enemies
+While stealthed, creates detection pulses at the locations of nearby enemies who are neither crouching nor prone
+After exiting stealth, the next shot that hits within [FFB300]{0}s[-] deals {1} extra DMG and slows the target for [FFB300]{2}s[-]
+Stealth Strike
+The next shot that hits shortly after exiting stealth deals extra DMG
+Whether to enable anti-cheat.
+Enable anti-cheat feature when checked.
+Player data validation check
+Maximum speed during speed boost
+Speed boost duration.
+Speed boost cooldown time
+Maximum speed during deceleration
+Deceleration duration
+Vehicle Speed Boost
+Participate in the Winterlands: Before Dawn events and get tons of prizes!
+Winterlands: Before Dawn
+Gift Dice
+Gameplay
+Daily Tasks
+Daily Check-In
+Bladefall
+Dawn Kingfisher
+Dawnbreak
+The Big 10
+Yeti's Year-End Ride
+Free Rewards Await
+Land here to immediately move forward 2-5 tiles
+Land here to roll Super Dice with results ranging from 1 to 20
+Land here for an extra roll with its result multiplied by a random factor of 2-5
+Land here to trigger 1-4 consecutive rolls at random
+Land here to ride the aurora for 1-3 laps
+Land here to get Golden Dice to gift to friends
+Updraft Leap
+Super Dice
+Roll Multiplier
+Roll Combo
+Aurora Dash
+Friendship Mark
+Friends
+Tap to gift to a friend
+Sent
+Received
+A friend sent Golden Dice! Land here to auto-roll once.
+Golden Dice sent to a friend appear on their board. Landing on them grants a free roll.
+Gift sent
+Gift Dice
+Battle Royale
+Battle Royale
+Capture the Yeti ice sculpture in front of the castle to trigger a zone collapse. Once a zone has fully collapsed, it can no longer be entered.
+Ride an updraft into the air and glide with a Snowy Owl. Perform cool stunts while gliding! Running out of flight energy causes an automatic descent. Dive to the ground to trigger an impact effect.
+Try new event-exclusive weapons and the Frost Fortress, a limited-time device that's bigger and sturdier than a regular Gloo Wall!
+Explore the new Frost Castle area. All of Bermuda is covered in ice and snow, with every water surface frozen over.
+Zone Collapse
+Snowy Owl Flight
+Frost Devices & Weapons
+Frost Castle
+The ground is collapsing! Watch your step!
+Step into an updraft and take flight with a Snowy Owl!
+A whole new combat experience!
+A new battlefield awaits!
+Clash Squad
+Clash Squad
+Ride an updraft into the air and glide with a Snowy Owl. Perform cool stunts while gliding! Running out of flight energy causes an automatic descent. Dive to the ground to trigger an impact effect.
+Event-exclusive weapons are available in the CS Store for a limited time
+The new Frost Castle area joins Bermuda's CS map pool
+Snowy Owl Flight
+Frost Weapons
+Frost Castle
+Take flight in CS!
+Try Frost Weapons from the CS Store!
+A new Winterlands-exclusive map!
+Gameplay
+Tutorial
+Roll the dice and get moving!
+1. Complete daily tasks to earn tokens. Use them to roll the dice and travel around the snowy board.\n2. Each roll moves the piece along the board by the number rolled, triggering the effect of the tile it lands on.\n3. Collect rewards and trigger special events along the way.\n4. Land on a reward tile to claim its reward. The tile will collapse and disappear on subsequent trips around the board.\n5. Event tiles can grant extra moves, roll multipliers, consecutive rolls, or extra laps.\n6. Land on a friend tile to receive Golden Dice that can be gifted to a friend.\n7. Each time the piece passes the starting point, 1 lap is added to the total.\n8. Complete the required number of laps to claim milestone rewards and ultimately unlock the Grand Prize.
+Rule
+Laps
+Laps +{0}, gained [S0]+{1}
+Free Rewards!
+Combo x2!
+Combo x3!
+Combo x4!
+Combo x5!
++{0} Laps
+Winterlands: Before Dawn
+GO
+x{0}
++{0}
+{0} Lap(s)
+Remaining: {0}
+Round {0}
+ALL IN
+Roll
+Free Roll
+{0}/{1}
+Rolling
+Tokens remaining today: [fs=24][FFEA77]{0}[-][/fs]
+Tokens remaining: {0}
+Claim
+Claimed
+{0}d
+Accumulate sign-ins to earn the following rewards
+Login Days
+Collect sign-ins to win grand prizes
+Daily Check-In
+Login Reward
+Complete Lap {0} to get the following rewards
+Every {0} laps, receive random rewards from the following
+Every {0} laps, choose 1 of the following rewards
+{0}'s Snowy Board
+Explore a snowy wonderland and roll the dice to collect surprises!
+Winterlands: Before Dawn
+Guest accounts cannot make free purchases. Please bind your account to continue.
+Guest accounts cannot use free spins. Please bind your account to continue.
+Privileges by Level
+Basic Attributes
+Ultimate Attributes
+Advanced Attributes
+Top Up
+Buy [S0] with Diamonds
+{0} day(s)
+Enhanced
+Free Token
+Claim for Free
+Obtained {0}
+How to Obtain
+This privilege cannot be previewed. Use it in the Evo Gun system.
+Max level reached
+Available soon
+Basic Look
+Premium Look
+Refined Look
+Ultimate Look
+Upgrade to unlock more privileges
+SHOW OWNED FIRST
+PRIVILEGES
+Coming Soon
+Stay Tuned
+Lv. {0}
+Max
+Current Level: {0}
+Upgrade with [S0]
+HISTORY
+Up to {0} records will be kept
+BOARD HISTORY
+PERSONAL HISTORY
+WINNER!
+LEAVE
+RESPIN
+Respin to get a better discount!
+Too many actions. Please try again later.
+Respin to get a better discount! Are you sure you want to leave?
+Respin Reminder
+Friends who own this item: [ffba00]{0}[-]
+More than [ffba00]{0}[-] friends own this item
+[ffba00]{0}[-] friend(s) want it
+More than [ffba00]{0}[-] friends want it
+Failed to claim. Please try again.
+Times Completed: {0}
+10th Free Evo Gun
+10th Free Evo Gun
+Evo Gun Token
+Bizon - Decennium Glory
+Bizon - Decennium Glory (Lv. {0})
+Upgrade for better attributes and elimination announcements
+Upgrade to unlock a new look
+Upgrade for better attributes and hit effects
+Upgrade to unlock firing and elimination effects
+Upgrade for a new look, an exclusive skill, and a weapon-switch animation
+Upgrade for a new look, an exclusive emote, and a title
+Complete tasks to earn up to [ffba00]{0}[-] [S0] for free
+Free Tokens
+Complete missions to claim the free Bizon Evo Gun skin, then unlock missions for upgrade tokens
+Free Evo Gun Token
+Cumulative Missions
+Unlock More Privileges
+Complete tasks to claim tokens to upgrade the Bizon Evo Gun
+Log in during [FFBA00]{0}-{1}[-] to claim the Lv. 1 gun
+Log in during the event period to claim the Lv. 1 gun
+{0} - {1}
+Owned: Lv. {0}
+The Yearlong 10th Anniversary Celebration Begins!
+Free Evo Gun
+Completed
+Already earned
+Upgrade the free Evo Gun now [S0] {0}/{1}
+Upgrade the Free Evo Gun [S0] {0}/{1}
+Earn tokens from missions to upgrade the Bizon Evo Gun skin and unlock level perks. Token earnings have an event-wide cap but no daily limit.
+Avg. rating over the last 10 matches
+S{0}: BR Casual
+Season Certification
+Highest average rating over {0} consecutive matches
+S{0}: CS Casual
+Duo
+Solo
+Squad
+Each hit on an enemy grants [FFB300]{0}[-]% damage reduction, stacking up to [FFB300]{1}[-] times. Shotgun ammo hits count separately. All stacks reset after [FFB300]{2}[-]s without hitting an enemy.
+Silver Temper
+Gains stackable DMG reduction when hitting enemies
+Gained [FFB300]{0}[-]% DMG reduction per stack, up to [FFB300]{1}[-] stacks in total.
 Price based on your remaining diamond amount.
 The [57CAFD]less[-] you have, the [FFA83A]greater the discount[-]!
 Diamond Pack Price
@@ -73989,6 +76716,19 @@ Multi-time MVP
 Team up with them?
 Patch Notes
 Read-only Property
+Create in Style: Submissions Closing Soon
+Create in Style: Submissions Closing Soon
+Create in Style: Submissions Closing Soon
+Create in Style: Submissions Now Open
+Create in Style: Voting Closing Soon
+Create in Style: Voting Now Open
+Thanks for voting in Create in Style! Claim your rewards!
+Thanks for voting in Create in Style! Claim your global voting milestone rewards!
+Thanks for taking part in Create in Style! We've sent you your unclaimed rewards. Check them out below!
+Create in Style: Unclaimed Rewards
+Congratulations! Your entry has been shortlisted for Create in Style. Claim your rewards!
+Thanks for taking part in Create in Style! Claim your rewards!
+Create in Style Rewards
 Too many actions. Try again in {0}s.
 NEXT
 Resets on: {0}
@@ -74166,7 +76906,7 @@ Leopard prints never go out of fashion
 Jeans (Blue Graffiti)
 Hip-hop graffiti from 2 millenniums ago
 Classic Leopard
-Listen to the roar of your feral spirit 
+Listen to the roar of your feral spirit
 Crouching Tiger
 Is that a tiger…?
 Soldier Pants
@@ -75069,7 +77809,7 @@ The more pleats the more dangerous?
 School Shoes (Female)
 The right shoes make the right girl
 School Shoes (Begonia)
-Classic student leather shoes 
+Classic student leather shoes
 School Shoes (Red)
 Remember when you met your first love?
 School Shoes (Yellow)
@@ -75255,20 +77995,20 @@ Backpack - Unleash Inhibition
 Comes with more side pockets than you can count
 Backpack - Navy
 Backpack - Rabbit
-Face the darkness without fear 
-The origin of man and life 
+Face the darkness without fear
+The origin of man and life
 What sorrow lies in the Violet's past?
-Do easter eggs come from rabbits? 
-Only with an iron will can you succeed 
-Trust your heart to follow the light 
-Why do I feel safe and protected? 
-Defend your faith, aid those in need 
-Werewolves and vampires are next 
-Every bullet is coated with gold 
-The colour of a stone cold predator 
-The shine of the diamonds may blind you 
-Be prepared to fight to the last breath 
-Bomb fragments fall like sakura petals 
+Do easter eggs come from rabbits?
+Only with an iron will can you succeed
+Trust your heart to follow the light
+Why do I feel safe and protected?
+Defend your faith, aid those in need
+Werewolves and vampires are next
+Every bullet is coated with gold
+The colour of a stone cold predator
+The shine of the diamonds may blind you
+Be prepared to fight to the last breath
+Bomb fragments fall like sakura petals
 Calm on the surface, turmoil beneath
 Ranger
 New World
@@ -77976,7 +80716,7 @@ Eliminations by Vehicles
 Eliminations by Vehicles
 Tactics
 Survival
-Top 10 Rate
+Top 10% Rate
 Top 10%
 Top {0} Rate
 Top {0}
@@ -78301,177 +81041,6 @@ VAULT
 FACE SELECTION
 SKIN COLOR
 Customer Service
-Super Emote obtained
-Not enough collected for Super Emote
-Fire Scroll
-Earth Scroll
-Water Scroll
-Received movement speed buff after swinging
-Backpack - Wind Shuriken
-Backpack - Tsunade's Cloak
-Backpack - Ship
-Backpack - Omnitrix
-Ben 10 Banner
-Alien X Power
-Hinata Avatar
-Heatblast Avatar
-Alien X Avatar
-Loot Box - Froggy Wallet
-Diamondhead Machete
-MAG-7 - Ben 10
-NARUTO SHIPPUDEN collaboration music
-Blue Bird
-NARUTO SHIPPUDEN collaboration theme song
-Main Theme
-Skyboard - Hoverboard
-Heatblast
-Ben 10 Look Changer
-Alien X
-Rustbucket RV
-Hinata Bundle
-Lucky Girl Bundle
-Gwen Tennyson Bundle
-Ben Tennyson Bundle
-You've unlocked the Gamabunta Summoning Super Emote, but it seems you didn't claim it. Don't worry, we've included it in the mail, enjoy!
-Super Emote Reward
-The first NARUTO SHIPPUDEN collab was a blast! Now, the ninjas have returned!
-Welcome Back, Ninja
-Capture Sharingan: Control and command Nine Tails to blast an area. Enemies inside will receive continuous damage.
-Hinata's Courage
-Choose 1 of the 2 prizes to be your Grand Prize. The other prize will be available for purchase.
-Confirm to claim the following outfit as your grand prize?
-Confirm
-In CS Store, shurikens will replace pistols in the first round.
-Obtained in original event
-Mini Pass
-Unlock milestone prize to purchase
-Congratulations! You've collected this Super Emote!
-Ninja Returns
-NARUTO SHIPPUDEN Sticker Choice Crate
-Sharingan: Control
-Nine Tails Event
-Ninjutsu Items
-Eat
-Sharingan: Control captured
-Capturing Sharingan: Control
-Cancel
-Confirm
-Drag to choose a spot
-Choose a blast area
-Upon use, open the map and choose an area for Nine Tails to unleash the Tailed Beast Bomb.
-Sharingan: Control
-Cannot select this area
-Sharingan: Control obtained
-Tap anywhere to skip
-Sharingan: Control has appeared
-Control Nine Tails' blast
-Ninjutsu, ninja tools, and the Sharingan: Control that controls Nine Tails' blast will appear
-Nine Tails Event
-Ninja Academy
-Unleashes 8 Trigrams Palm Rotation
-Unleashing 8 Trigrams Palm Rotation
-Knocked back by 8 Trigrams Palm Rotation
-8 Trigrams Palm Rotation Knockback
-Enemy knocked back
-Dashes forward and Creates a chakra shield that blocks physical damage and knocks back enemies
-8 Trigrams Palm Rotation
-Dashes forward and create a chakra shield to protect yourself and knock back enemies
-Hidden Leaf Village
-Nine Tails will strike the airplane!
-Attacked Airplane
-Nine Tails' strike has left debris on the ground.
-Nine Tails' Strike
-Nine Tails has blasted open the arsenals!
-Blasted Arsenals
-Damage dealt
-Danger Zone
-Tailed Beast Bomb is falling
-Take cover in the houses!
-Nine Tails is blasting this area!
-Ichiraku Ramen Shop
-Buff received
-Swing
-Swing
-Shadow Clone Jutsu
-Charging Rasengan
-Fist Bump!
-NARUTO SHIPPUDEN Frame
-Naruto Sticker
-Sakura Sticker
-Kakashi Sticker
-Sasuke Sticker
-Jiraiya Sticker
-Rock Lee Sticker
-Hinata Sticker
-Orochimaru Sticker
-Deidara Sticker
-Minato Sticker
-Itachi Sticker
-Tsunade Sticker
-2026 Free Fire x NARUTO SHIPPUDEN
-2026 Free Fire x Ben 10
-Hinata
-Ben Tennyson
-Lucky Girl
-Gwen Tennyson
-BEN 10
-Grey Matter Mask
-Vilgax Mask
-Ben 10 Voucher
-Kakashi's ANBU Black Ops Mask
-Hinata Headwear
-Lucky Girl Mask
-Hinata Bottom
-Lucky Girl Bottom
-Gwen Tennyson Bottom
-Gaara's Tattoo
-Hinata Shoes
-Lucky Girl Shoes
-Gwen Tennyson Shoes
-Hinata Top
-Lucky Girl Top
-Gwen Tennyson Top
-Ben Tennyson Bottom
-Ben Tennyson Shoes
-Ben Tennyson Top
-Naruto Voice Pack
-Sasuke Voice Pack
-Sakura Voice Pack
-Kakashi Voice Pack
-Jiraiya Voice Pack
-Hinata Voice Pack
-Naruto Voice Pack
-Sasuke Voice Pack
-Sakura Voice Pack
-Kakashi Voice Pack
-Jiraiya Voice Pack
-Hinata Voice Pack
-How can you become the Hokage if you can't even save your friend?
-We go down together, Sasuke.
-My dream is to become the Hokage!
-Because we are friends!
-Rasengan!
-Shadow Clone Jutsu!
-I lost.
-Loser ninja.
-Disappear with the thunder!
-Amaterasu!
-Hahahahaha!
-Cha!
-I think I've finally caught up to those two!
-This time, I want all of you to watch me from behind!
-Yo! Morning, everyone! I got a little lost on the road of life today...
-Anyone who doesn't value their friends is no better than trash!
-I won't let anyone take down my friends!
-Bet I won't make it.
-I'll never give up! That's the true choice I have to make!
-The frog in the well won't survive the great sea.
-Because... I really like Naruto!
-I'm standing here by my own will.
-I never break my word... that's my ninja way!
-Ben 10 Token
-Hidden Leaf Token
-Hidden Leaf Special Token
 Monster Type
 VFX Type
 Target of attack
@@ -82432,7 +85001,7 @@ Create an airdrop. There are three stages of airdrop: 1. Preparation, 2. Droppin
 Created airdrop box entity
 Implement a loop that continues to execute based on whether a condition is true, until the condition is false and the loop ends
 If the condition is true, the loop continues; if the condition is false, the loop ends
-Wait until the next logical frame starts\nOn the server, if you turn on the low frame rate mode, you will wait longer\nOn the client, the waiting time is affected by the device performance and the complexity of the current frame logic\nThe function using 
+Wait until the next logical frame starts\nOn the server, if you turn on the low frame rate mode, you will wait longer\nOn the client, the waiting time is affected by the device performance and the complexity of the current frame logic\nThe function using
 To wait for a certain period of time, the function using this API needs to be declared as async.
 Waiting time, in milliseconds
 Unload the specified scene
@@ -82821,7 +85390,7 @@ Random Number Generator
 Minimum range
 Maximum range
 Random Number
-Get the client language used by the player 
+Get the client language used by the player
 Print logs to the console
 Content to be printed
 Output a string with parameters
@@ -83548,7 +86117,7 @@ Buff List
 Get the consumables in the target player's backpack consumable column
 Target Player
 Consumable List
-Add an accessory to the weapon in the specified slot. Accessory that does not match the slot will fail to be added; matching but duplicate accessory will replace the original accessory, and the original accessory will be sent to the player's backpack. If 
+Add an accessory to the weapon in the specified slot. Accessory that does not match the slot will fail to be added; matching but duplicate accessory will replace the original accessory, and the original accessory will be sent to the player's backpack. If
 Target Player
 Equipment slot
 Accessory
@@ -84100,7 +86669,7 @@ The player entity to which the UI belongs. The UI is only visible to that player
 Custom UI Index
 Removed custom game UI
 The custom UI entity to remove
-Get UI widget from custom UI
+Get UI widget from custom UI. Deprecated; use Get Custom UI Widget instead.
 The player entity to which the UI belongs
 Custom UI Entities
 Widget unique index
@@ -84173,21 +86742,21 @@ Making the target join a new team,this will cause the target to leave the origin
 Target to join the team
 New team‘s name
 Success or not
-Set the value of a local variable by index; before setting, the variable must be defined in the current call process 
+Set the value of a local variable by index; before setting, the variable must be defined in the current call process
 Index
-Get a variable by index 
+Get a variable by index
 Variable Value
-Target variable value 
+Target variable value
 Arithmetic Type
-Operation method; all types support assignment, and numeric types also support increment, decrement, multiplication, division, and modulus operations 
+Operation method; all types support assignment, and numeric types also support increment, decrement, multiplication, division, and modulus operations
 Variable Name
-Target variable name. Used only for error output 
+Target variable name. Used only for error output
 Get Local Variable by Index
-Get the value of a local variable; before getting, the variable must be defined in the current call process 
+Get the value of a local variable; before getting, the variable must be defined in the current call process
 Index
-Variable index 
+Variable index
 Variable Name
-Target variable name. Used only for error output 
+Target variable name. Used only for error output
 Notify the target player's client to play VFX
 Target Player
 SFX resource path
@@ -84901,7 +87470,7 @@ Order of all children in the same parent node
 ParentID
 UniqueID
 Priority
-Actual Position
+Actual Position. Client/server restriction: Reading and writing this property is effective only on the client. On the server, reading always returns a fixed default value, and writing has no effect.
 Width
 Z-axis rotation angle
 Internal ID of the widget in the prefab
@@ -85533,9 +88102,9 @@ Angular velocity of rigid body motion
 Coefficient of natural decay of linear velocity, the larger the coefficient, the faster the decay of velocity.
 Angular velocity natural decay coefficient, the larger the coefficient, the faster the velocity decays.
 The constraints imposed on the rigid body, a collection of RigidbodyConstrainType.
-2017-10-10 13:38:10 
-13:45 
-10/10/2017 1:45 PM 
+2017-10-10 13:38:10
+13:45
+10/10/2017 1:45 PM
 10/10/2017
 Background
 Text
@@ -85792,7 +88361,7 @@ Skill 9
 Skill 10
 Resource ID
 Rotation
-Created Entity
+Created Entity. Client/server restriction: This value is generated only during the client-side creation process. Only the client can read a valid value; on the server, the value is empty or its default value.
 Self-Destruct
 Dash Attack
 Shock Wave
@@ -85984,7 +88553,7 @@ Head
 Body
 Limb
 Scale
-Account ID
+Account ID. Client/server restriction: Setting this property takes effect only when the UI is created by the server and the Data Storage module is enabled.
 Player Profile Information
 Style
 Show Rank
@@ -87096,7 +89665,7 @@ Type List
 Type or Type List
 Component is the base class of all entity components or specific component classes.
 Collision box component
-Emote
+Emote is deprecated. Please use Emote ID instead.
 Special effect entity represents a displayed special effect (deleted, reusable).
 Level Object List
 Indicates whether visibility can be set
@@ -87461,53 +90030,53 @@ Wallet
 Position rotation and scaling, supports parent-child structure
 List all available types
 Football
- Angry 
- Being cocky 
- Belly dance 
- Boxing 
- Hot dance 
- Catwalk 
- Cheering 
- Climbing down 
- Cocky head turn 
- Crawl forward 
+Angry
+Being cocky
+Belly dance
+Boxing
+Hot dance
+Catwalk
+Cheering
+Climbing down
+Cocky head turn
+Crawl forward
 Crouch takedown
- Crouch idle 
- Crouch run backwards 
- Crouch walk 
- Crouched run 
- Dancing 
- Dive roll 
- Dodging right 
- Evading a threat 
- Gathering objects 
- Breakdance 
- Helping out 
- Hip hop dancing 
- House dancing 
- Jazz dancing 
- Jogging 
- Kicking out 
- Knocked down 
- Lying down 
- Leg sweep 
- Jumping 
- Turn right 
- Look around 
- Patting 
- Pointing forward 
- Praying 
- Quarterback pass 
- Punch to the face 
- Sigh 
- Samba dancing 
- Scared 
- Smash 
- Strafing 
- Swagger walk 
- Victory 
- Walk backwards stop 
- Wave hip hop dance 
- Waving 
- Weight shift 
- Hot dance 
+Crouch idle
+Crouch run backwards
+Crouch walk
+Crouched run
+Dancing
+Dive roll
+Dodging right
+Evading a threat
+Gathering objects
+Breakdance
+Helping out
+Hip hop dancing
+House dancing
+Jazz dancing
+Jogging
+Kicking out
+Knocked down
+Lying down
+Leg sweep
+Jumping
+Turn right
+Look around
+Patting
+Pointing forward
+Praying
+Quarterback pass
+Punch to the face
+Sigh
+Samba dancing
+Scared
+Smash
+Strafing
+Swagger walk
+Victory
+Walk backwards stop
+Wave hip hop dance
+Waving
+Weight shift
+Hot dance

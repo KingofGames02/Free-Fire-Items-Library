@@ -1,3 +1,118 @@
+Çanta - Zabuza'nın Kılıcı
+{0} yükseltildi
+Yükseltme etkileri: {0}
+Gezegen Yıkımı
+Gezegen Yıkımı ortaya çıkar ve yakındaki tüm oyuncuları kendine çeker
+Gezegen Yıkımı sona erdi
+İniş noktası seç
+Gezegen Yıkımı hareket ediyor
+Kaç
+Çek ve fırlat
+Konumun Tsukuyomi tarafından açığa çıkarıldı
+Gezegen Yıkımı'na kapıldın
+Bir düşmanı otomatik olarak takip eder ve isabet ettiğinde sürekli hasar verir
+Rasen Ninja Yıldızı
+Konan Avatarı
+Yağma Kutusu - Kağıt Çiçekler
+Konan Paketi
+Bekleme süresi azaltıldı.
+Hasar artırıldı
+Süresi artırıldı.
+Patlama menzili artırıldı.
+Çekim gücü artırıldı
+Menzil artırıldı.
+İçeri çekildikten sonra, kendini etkiden kurtararak ileri doğru fırla.
+İçeri çekil
+Tsukuyomi Hava Desteği'nin Kilidini Aç
+Tsukuyomi sırasında belirli sayıda oyuncu yere serildiğinde Tsukuyomi Hava Desteği ortaya çıkar
+NARUTO SHIPPUDEN iş birliği etkinlik kaynakları.
+Alna Dokunuş
+Ramen Zamanı
+Uzlaşma İşareti
+Asi Ninja Çerçevesi
+Gizli Yaprak Köyü Çerçevesi
+Gezegen Yıkımı haritada belirir ve düşük yer çekimli bir alan yaratır. Bölgenin içerisindeki oyuncular küreye doğru çekilir, ardından etkiden kurtularak kendilerini seçtikleri yöne doğru ileri fırtatırlar.
+Bölgenin içerisindeki tüm oyuncuların konumları açığa çıkar. İçeride yeterince oyuncu haklandığı takdirde, bir Tsukuyomi hava desteği belirir.
+Yadigarlar, oyuncuların alabilmesi için haritada rastgele belirirler. Akatsuki üyelerinin özelliklerini alabilmek için onları aç. Yadigarlar oyun içerisindeki eylemlere bağlı olarak güçlerini arttırmak için geliştirilebilirler.
+Gezegen Yıkımı
+Tsukuyomi Etkinliği
+Yadigarlar
+Kızıl Ay yükseldiğinde, tüm oyuncular otomatik olarak hareket hızı güçlendirmesi kazanır.
+Kızıl Ay Etkinliği
+Bunu seç
+Toplandı: [fec21c]{0}[-]/7
+Itachi Yükselişi
+MP40 Çarkı
+Madara Çarkı
+Itachi Gök Dalışı
+Ninja Savaşı Yeniden Alevleniyor
+Konan’ın kağıt çiçeklerini aldın. Sınav tamamlandı.
+Son sınavı tamamlamak için Konan'ın kağıt çiçeklerini kabul et!
+Bu kez... lütfen hiç solmayan bir umut çiçeği ol.
+"Efsane Ninja Sınavları" etkinliğini indirip katıl, seçtiğin bir paketi ve Akatsuki Unvanı'nı ücretsiz kazan!
+Orochimaru veya Konan Paketi’ni almak için Efsane Ninja Sınavları’na katıl ve özel görevleri tamamlayarak özel Akatsuki unvanının kilidini aç!
+Kurallar:\n1. Günlük Görevler: Etkinlik jetonları kazanmak ve ninja sınavlarına başlamak için günlük görevleri tamamla!\n2. Ana Oyun Modu: Güçlü ninjalara meydan okumak ve ilerledikçe ödüller kazanmak için etkinlik jetonlarını kullan. Ayrıca seçtiğin bir görünüm paketini ücretsiz kazanabilirsin!\n3. Sınırlı Süreli Görünüm Koleksiyonu: Susano'o Süper İfadesi'ni kazanmak için 5 NARUTO SHIPPUDEN görünüm paketi topla!\n4. Akatsuki Unvanı: Bu özel unvanın kilidini ücretsiz açmak için özel görevleri tamamla!
+Konan
+Bölüm 2: Efsane Ninja Sınavları Geri Dönüyor
+Konan
+Itachi Jetonu
+Süper Ninja Jetonu
+NARUTO SHIPPUDEN Evrensel Jetonu
+NARUTO SHIPPUDEN Jeton Çarkı Evrensel Fişi
+Itachi Fişi
+Pain Tendo Çark Fişi
+Madara Çark Fişi
+Obito Çark Fişi
+MP40 Çark Fişi
+Itachi Çevirme Parçacığı
+2027 Free Fire x NARUTO SHIPPUDEN
+Madara'nın Beyaz Maskesi
+Konan Başlık
+Konan Alt
+Konan Ayakkabı
+Konan Üst
+Akatsuki Şapkası (Başlık)
+Maskesiz Obito Yüz Boyası
+Itachi Ses Paketi
+Minato Ses Paketi
+Madara Ses Paketi
+Pain Tendo Ses Paketi
+Konan Ses Paketi
+Obito (On Kuyruklu'nun Sahibi) Ses Paketi
+Orochimaru Ses Paketi
+Itachi Ses Paketi
+Minato Ses Paketi
+Madara Ses Paketi
+Pain Tendo Ses Paketi
+Konan Ses Paketi
+Obito (On Kuyruklu'nun Sahibi) Ses Paketi
+Orochimaru Ses Paketi
+Amaterasu!
+Aptal küçük kardeşim.
+Sen zayıfsın.
+Çoktan genjutsunun etkisi altındasın.
+Affet beni, Sasuke... Bu son kez.
+Güçlenmişsin.
+Düşmanımsın ama senden hoşlandım.
+Sana inanıyorum.
+Yakında döneceğim.
+Sen de dans edecek misin?
+Benim zirvedeki zamanlarımı gördün mü hiç?
+Peki, sırada kim var?
+Hahahahaha!
+Gerçek hayalime ulaşana kadar seninle bu savaşın tadını çıkaracağım.
+Dünya acıyı hissetsin.
+Acıyı hisset. Acıyı düşün. Acıyı kabul et. Acıyı tanı.
+Biz Pain’iz.
+Sen karanlıksın. Işığın olmadığı bir dünyada çiçekler ancak solup gider.
+Ben solup gidebilecek bir çiçeğim, fakat seni burada yeneceğim!
+Bu kez... lütfen hiç solmayan bir umut çiçeği ol.
+Bana tüm umudumu kaybettiren, dünyanın ta kendisiydi.
+Hahahahaha!
+Geber.
+Hehehe.
+Bu dünyanın gerçeğini ortaya çıkaran kişi benim.
+İnsanlar ne kadar da kırılgan.
 Geçersiz bölge, lütfen müşteri hizmetleriyle iletişime geç.
 Günlük Beğeni limitine ulaştın
 Hassas içeriği dahil et
@@ -35,13 +150,18 @@ Geçersiz ödül kimliği.
 Hiçbir ödül yok.
 Şimdiki etkinliği henüz bitirmedin.
 Ön etkinliği henüz bitirmedin.
+Ödül limitine ulaşıldı
+Ödül zaten alındı
+Seviye düşük
+Etkinlik ayarlaması bulunamadı
+Geçersiz etkinlik durumu\n
 Zaten ön sipariş edildi, tekrar satın alınamaz.
 Seçkin Bilet'e zaten sahipsin!
 Premium paketini zaten satın aldın. Lütfen satın alma işlemini tekrarlama.
 Hiçbir ödül yok.
 Veli, denetlenen reşit olmayan hesaplar için üst sınıra ulaştı. Başvurun gönderilemez.
 Şu anda bekleme süresinde, bağlanma kaldırma işlemi iptal edilemez. Lütfen daha sonra tekrar deneyin.
-Your unbind information has been updated. Please wait while the page refreshes.
+Bağlantıyı kaldırma bilgileriniz güncellendi. Lütfen sayfa yenilenirken bekleyin.
 Bağlanma kaldırma bekleme süresinde. Lütfen daha sonra tekrar dene.
 Misafir hesap, reşit olmayan bir hesabın velisi olmaya uygun değildir.
 Bu oyuncunun beklemede çok fazla bağlama talebi var. Lütfen daha sonra tekrar dene.
@@ -590,6 +710,7 @@ Takası etkinleştirmek için hepsinin kilidini aç
 Harcama tutarı görüntülenen tutarla eşleşmiyor
 Evrensel Jeton mevcut değil
 Bu satın alma işlemi için yeterli jeton yok
+Sunucu meşgul. Evo Silahı'nı daha sonra kuşanmayı dene.
 Geçersiz yapılandırma, lütfen Müşteri Hizmetleriyle iletişime geç.
 Satın alınamıyor. Lütfen tekrar giriş yap ve daha sonra tekrar dene.
 Geçersiz eşya tipi, lütfen tekrar kontrol et.
@@ -751,6 +872,9 @@ Fiyatlandırma bilgilerinde hata.
 Mistik Mağaza sona erdi. Eşyalar şu anda mevcut değil.
 Mistik Mağaza şu an mevcut değil.
 Değiştirme özelliği henüz etkin değil. Oyunu yeniden başlattıktan sonra tekrar dene.
+Kullanıcı adı desteklenmeyen özel karakterler içeriyor. Düzenleyip tekrar dene.
+Süper İfade Alındı
+Süper İfade için yeterli miktarda toplanmadı
 Zaten takaslandı
 Eşleşen eşya yok
 Eşleşen eşya yok
@@ -871,6 +995,8 @@ Bu kod zaten kullanıldı
 Zaten satın alındı
 Geçersiz Kupon Kodu
 Ayarları nedeniyle bu oyuncuya arkadaşlık isteği gönderilemiyor
+Çok fazla istekte bulunuldu. Lütfen daha sonra tekrar dene.
+Ön ayar doğrulaması başarısız oldu
 Bu platform hesabı zaten kullanımda. Bağlanamıyor.
 Geçersiz OpenID. Lütfen oyuncu destek ile iletişime geç.
 Misafir hesaplar, diğer platformdan hesaplar ile bağlanamazlar.
@@ -1015,6 +1141,8 @@ Adım yapılandırma hatası
 Adım sayısı isteği hatası
 Etkinlik yapılandırma hatası
 Yetersiz Jeton
+Bu arkadaşın pulu hareket ediyor. Lütfen daha sonra tekrar dene.
+Bu arkadaşın hediye sırası dolu. Lütfen başka bir arkadaş seç.
 Harita tasarımı özellikleri, ihlaller nedeniyle hesabında yasaklandı. Ayrıntılar için oyuncu destek ile iletişime geç.
 Hesap bulunamadı
 Bu harita geçici olarak yasaklandı
@@ -1025,6 +1153,11 @@ Resmi gösterimde olan bir harita düzenlenemiyor.
 Tekrar abone olunamaz
 Yasaklı harita
 Haritanın süresi doldu
+Geri bildirimini gir
+Maks. {0} karakter
+Gönderilemedi. Daha sonra tekrar dene.
+Lütfen tekrar göndermeden önce bekleyin
+Bu harita için geri bildirim mevcut değil
 Sahne önizlemesi kaldırıldı
 Maks. takip edilen içerik üreticileri
 Geçersiz harita kodu
@@ -1042,6 +1175,7 @@ Geçersiz yuva ID
 Geçersiz yuva tipi
 Kilidi açılamıyor. Daha fazla detay için oyuncu destek ile iletişime geç.
 Yuva Kilitli
+Bu harita koruma altında ve silinemez veya çevrimdışı duruma getirilemez, önce korumayı kaldırın.
 Eşleştirme başarısız: uygun takım bulunamadı
 Şu anda üyelikle ilgili özelliklere erişim iznin yok
 Önerilen harita bulunamadı
@@ -1092,13 +1226,15 @@ Eylem başarısız oldu, yetenek kopyalandı
 İşlem başarısız oldu, yetenek miktarı limiti karşılamıyor
 Eylem başarısız oldu, bu yetenek kullanılamıyor
 İşlem başarısız oldu, mevcut modda desteklenmiyor.
+Zaten başka bir odadasın ve katılamazsın. Lütfen odadan çıkıp tekrar deneyin.
+Maçı yalnızca turnuva yöneticileri izleyebilir\n
 Takım QR kodunun süresi doldu
 Oda QR kodunun süresi doldu
 Katılma başarısız. Davet edenin Sosyal Ada/Eğitim Alanı durumu değişti.
 Katılma başarısız. Davet edenin durumu değişti.
 Arkadaşının moduna katılma başarısız. Lütfen daha sonra tekrar dene.
 Katılma başarısız. Oyuncu artık Sosyal Ada/Eğitim Alanında değil.
-Bu bölgenin oda sunucusu meşgul. Lütfen daha sonra tekrar dene.
+Bu bölgenin oda sunucusu meşgul (veri depolama). Lütfen daha sonra tekrar dene.
 Takım alım bilgisi hatası. Katılınamıyor.
 Oda durumu değişti. Katılınamıyor.
 Yüklenemedi, lütfen tekrar dene
@@ -8066,7 +8202,7 @@ Topluluk takımı
 Topluluk
 Arkadaş ekle
 Herkese açık
-Son oyundan tanımadığın oyuncular
+Son
 YAKINLARDA BİR OYUN OYNANMADI
 Grup:
 Klana katıl
@@ -27818,7 +27954,7 @@ Skor
 Belirli puan değeri ayarlanan
 Toplam takım puanı al
 Belirli belirlenmiş takımların belirli toplam puanlarını edin
-Takım
+Takımı Göster
 Bu ekibin puan varlığını elde edin(ler)
 Takımın mevcut tur skorunu ayarla
 Belirlenmiş takımların belirli bir tür mevcut tur puanlarını yapılandır
@@ -41378,7 +41514,7 @@ Maks. Derece: [S0]
 ADİL OYUN
 BOOYAH PASS
 Koleksiyonların burada
-Yarışma
+Çevrimiçi Kupa
 Daha fazla özelliği görmek için dokun
 ESPOR
 ETKİNLİKLER
@@ -42142,7 +42278,7 @@ Dönüş
 Gözetle
 Hayatta Kal
 Hazır
-Bu beceriyi kullanmadan önce mevcut beceri efektinin tamamlanmasını bekle
+Başka bir yetenek devrede, bunu henüz kullanılamazsın.
 Yetenek A124 tarafından devre dışı bırakıldı
 Konum Açığa Çıktı
 Yetenek bekleme süresinde. Geçici olarak kullanılamıyor.
@@ -42230,8 +42366,8 @@ Bu takım incelemedeki şüpheli oyuncu(lar) içeriyor. Şu anda katılınamıyo
 Günlük sağlıklı oyun oynama limitimize ulaştın. Lütfen biraz dinlen. Tekrar çevrimiçi olma zamanı:
 Bildirim
 Giriş desteklenmiyor. Lütfen oyunu bölgenin resmi uygulama mağazasındaki en son sürüme güncelle.
-Free Fire Hindistan, gerçek dünyaya dayanmayan sanal bir dünyada geçiyor. Elenirsen endişelenme, tekrar canlanabilirsin.\n\nİyi şanslar ve iyi eğlenceler!
-Free Fire Hindistan
+Oyun, sanal bir dünyada geçer ve gerçek dünyayı temel almaz. Haklanırsan endişelenme, yeniden doğabilirsin.\n\nBol şans ve iyi eğlenceler!
+Bilgi
 Oyunun ilk açılışı daha uzun sürebilir. Oyun yükleniyor, lütfen bekle...
 Kaynak yükleniyor, lütfen bekle
 Uygunsuz Avatar
@@ -43246,7 +43382,7 @@ Savunma Desteğinin tüm aşamalarının kilidini [ffba00]{0}[-]/{1} kez aç
 Hava desteği yüzünden elen
 EÇ modunda 7. turda katliam yap
 Bir Canlandırma Noktasında dirilirken yere seril ancak bu durumda takım arkadaşlarını başarılı bir şekilde dirilt
-İkili/takımlı BR modunda diriltildikten sonra varsayılan çıkarma silahıyla (G18) 1 düşmanı ortadan kaldır
+İkili/Takım BR modunda diriltildikten sonra, varsayılan iniş silahıyla (Bizon) 1 düşmanı hakla
 EÇ modunda yumrukla katliam yap
 [ffba00]{0}[-]/{1} tüfek görünümüne sahip ol
 [ffba00]{0}[-]/{1} HMT görünümüne sahip ol
@@ -43332,7 +43468,7 @@ Aktif Olma Süresi: {0}
 Yakında geliyor!
 Genel Puanlar
 Başarılarını profil sayfanda görüntüleyebilirsin. Başarı ayrıntılarını ve nasıl açılacağını görmek için rozete dokun. Savaş başarıları, odalarda biriken verileri içermez. Dereceyle ilgili kayıt, BR Dereceli S20 ve EÇ Dereceli S6'dan  başlar.
-Tümü
+Standart
 Mevcut puan: {0}\nBaşarı puanı kazanmak ve daha fazla ödül almak için başarı elde et!
 Tamamlandığında alınabilecek ödüller
 {0} Puan
@@ -43953,7 +44089,7 @@ Tırpan - Kemik Gaga
 Suzy, özünde nazik olan müthiş bir ödül avcısıdır. Yetimlere karşı zaafı var ve onunkine benzer bir çocukluk geçirmelerini önlemek için mesleğine devam etmeye istekli.
 Thala, zorlu koşullar altında büyümüş olmasına rağmen motivasyonu yüksek bir adamdır. Başarıyı çok çalışarak elde etti ve şimdi başkalarının kendi ışıklarını bulmalarına yardım etmeye kararlı.
 Suzy'nin gölge suikastçı kıyafeti.
-Thala'nın kriketçi kıyafeti.
+Thala'nın kriketçi kıyafeti
 Özel Parametre
 Feragatname
 Bu sayfadaki içerik Üretim Diyarı üreticisi tarafından üretilmiştir. Haklarına yönelik herhangi bir ihlal varsa, lütfen bizimle iletişime geç, ilgili içeriği en kısa sürede sileceğiz.
@@ -44057,7 +44193,7 @@ Ustan %s seni birlikte oynamaya davet etti!
 Takımın hazır. Geri gel ve eşleştirmeye başla!
 Takımın seni bekliyor. Geri gel ve hazır ol!
 Çevrimdışı Arkadaş Daveti
-Yakınlık Puanları toplama:\n1. Arkadaşınla maç yap ve oyunun süresine göre Yakınlık Puanları kazan.\n2. Arkadaşına beğeni at.\n3.Arkadaşına hediye gönder ve harcanan Altın ve Elmas miktarına göre Yakınlık Puanları kazan.\n4.Her Yakınlık Puanı kazanma yöntemi için günlük limit bulunur.\n5.Arkadaşınla Yakınlık Puanın belli bir seviyeyi aştıktan sonra, o arkadaşın çevrimiçi olduğunda Yakın Arkadaş Çevrimiçi bildirimi alırsın.
+Yakınlık Puanları toplama:\n1. Arkadaşınla maç yap ve oyunun süresine göre Yakınlık Puanları kazan.\n2. Arkadaşına beğeni at.\n3.Arkadaşına hediye gönder ve harcanan Altın ve Elmas miktarına göre Yakınlık Puanları kazan.\n4.Her Yakınlık Puanı kazanma yöntemi için günlük limit bulunur.\n5.Arkadaşınla Yakınlık Puanın belli bir seviyeyi aştıktan sonra, o arkadaşın çevrimiçi olduğunda Yakın Arkadaş Çevrimiçi bildirimi alırsın.\n6. Yakınlık puanınız belli bir değeri aştığında, arkadaşlarına çevrimdışı davetler gönderebilirsin.
 Ses Paketi
 Ses paketi henüz indirilmedi. {0} paket boyutu {1}M. İndirmeyi onaylıyor musun?
 Şiddetli Toksik Davranış
@@ -46737,7 +46873,7 @@ Bozulmaya karşı dayanıklı
 Doldurma hızını artırır ve vurulan düşmanlarda iyileştirme kesintisine neden olur.
 Nikita tarafından saldırıya uğradın, CP iyileşme miktarı azaldı.
 Zayıflatıcılar ile karşılaştığında, bağışıklık kazanır ve hareket hızı artar
-Bir rakibi yere serdikten veya aktif bir yetenek kullandıktan sonra, silahın şarjörü otomatik olarak dolar`
+Bir rakibi yere serdikten veya aktif bir yetenek kullandıktan sonra, şarjör otomatik dolar`
 Çanta - Taçlı Hükümdar
 Çanta - Klancı
 Çanta - Aranan Suçlu (Hayalet)
@@ -49022,7 +49158,7 @@ Ryden
 Şarj Bozan - BR S38 Özel: Vırak
 Hükümdarın Hazine Makinesi
 Ne Bu Kaos?
-Renk Patlaması
+Renk Cümbüşü
 İç Benlik
 Dev Ziyafet
 Kurbağa Binicisi
@@ -52356,7 +52492,7 @@ Düşen takım arkadaşına şu an yardım ediliyor
 Kaldırılacak takım arkadaşı yok
 Şifa Tabancasının artırılmış iyileştirme gücüne ve yere düşen takım arkadaşlarına uzaktan yardım etme yeteneğine sahip yükseltilmiş bir versiyonu
 Şifa Tabancası-Y
-[b]Hasar:[/b] Silahın gücü\n[b]Atış Oranı:[/b] Dakika başına yapılan atış sayısı\n[b]Menzil:[/b] Etkili atış mesafesi\n[b]İsabetlilik:[/b] Silahın ateş ederken stabilitesi\n[b]Hareket Hızı:[/b] Silahı taşırken hareket hızı\n[b]Şarjör:[/b] silahın aynı anda tutabileceği cephane\n[b]Doldurma Hızı:[/b]Şarjörü doldurmak için gereken süre\n[b]Zırh Delme:[/b] Silahın düşman zırhını delme yeteneği\n[b]İyileştirme :[/b] Her iyileştirme örneğinin değeri\n[b]Patlama Menzili:[/b] Silahın mühimmatının patlama etki menzili
+[b]Hasar:[/b] Silahın gücü\n[b]Atış Oranı:[/b] Dakika başına yapılan atış sayısı\n[b]Menzil:[/b] Etkili atış mesafesi\n[b]İsabetlilik:[/b] Silahın ateş ederken stabilitesi\n[b]Hareket Hızı:[/b] Silahı taşırken hareket hızı\n[b]Şarjör:[/b] silahın aynı anda tutabileceği cephane\n[b]Doldurma Hızı:[/b]Şarjörü doldurmak için gereken süre\n[b]Zırh Delme:[/b] Silahın düşman zırhını delme yeteneği\n[b]İyileştirme :[/b] Her iyileştirme örneğinin değeri\n[b]Patlama Menzili:[/b] Silahın mühimmatının patlama etki menzili\n[b]Geri Tepme:[/b]Sürekli ateş etme esnasında nişangahın ne kadar yükseleceği, değer ne kadar yüksekse, o da o kadar yükselir.
 Yüksek hasar ancak nispeten düşük atış hızı, orta menzilli savaşlar için ideal
 Dengeli, orta menzilli dövüşler için ideal
 Yüksek atış oranıyla yakın-orta menzilli savaşlar için ideal
@@ -54785,7 +54921,7 @@ Liderlik tablosunda değil
 Bölge
 Bu Hafta
 Diğerleri
-1. Oyuncuların derece \n puanlarına veya yıldızlarına dayalı dereceli maçlar için konum tabanlı liderlik tablosu eklendi.\n2. Dereceli Şan Unvanları [ffba00]her Pazartesi[-] 01:00'de sıfırlanacak. Elde edilen unvanlar bir hafta boyunca saklanacak.\n3. Bölgesel Dereceli Liderlik Tablosu, kalifiye olmak için en azından Büyük Usta olmayı gerektirir ve gerçek zamanlı olarak güncellenir. Bölgesel Dereceli Şan Unvanları [ffba00]otomatik olarak gösterilecek[-] ve kaldırılamayacak.\n4. Yeni sezondaki başlangıç ​​liderlik tablosu sıralamanız, önceki sezondaki sıralamandan etkilenecek.
+1. Oyuncuların derece \n puanlarına veya yıldızlarına dayalı dereceli maçlar için konum tabanlı liderlik tablosu eklendi.\n2. Dereceli Şan Unvanları [ffba00]her Pazartesi[-] 01:00'de sıfırlanacak. Elde edilen unvanlar bir hafta boyunca saklanacak.\n3. Bölgesel Dereceli Liderlik Tablosu, kalifiye olmak için en azından Büyük Usta olmayı gerektirir ve gerçek zamanlı olarak güncellenir. Bölgesel Dereceli Şan Unvanları [ffba00]otomatik olarak gösterilecek[-] ve kaldırılamayacak.\n4. Yeni sezondaki başlangıç ​​liderlik tablosu sıralamanız, önceki sezondaki sıralamandan etkilenecek. \n Dereceli Şan unvanları misafir hesaplarda kullanılamaz.
 Liderlik Tablosu Kuralları
 Silah ({0})
 Bu Haftanın Şan Unvanları
@@ -55111,7 +55247,7 @@ Kullanıcı
 Değer
 Vektör
 Blok Komut Dosyası
-Yıkılma
+Çöküş
 Temel Ayarlar
 Oynanış Ayarları
 Güvenli Bölge Bitiş Noktası
@@ -55290,7 +55426,7 @@ BR-Dereceli [fs=18](Günlük Limit: {0}/{1})[/fs]
 Ekip Çarpışması [fs=18](Günlük Limit: {0}/{1})[/fs]
 EÇ-Dereceli [fs=18](Günlük Limit: {0}/{1})[/fs]
 Yalnız Kurt [fs=18](Günlük Limit: {0}/{1})[/fs]
-Dereceli Takas Mağazası
+Derece Takas Mağazası
 Orion'un Kızıl Harekatını kullanarak aynı anda 2 düşmanı devir veya ortadan kaldır
 Wukong'un Kamuflajını 10 saniye içinde 3 kez kullan
 Dimitri'nin İyileştiren Kalp Atışını kullanarak tek seferde en az 4 kez kaldır
@@ -56359,8 +56495,8 @@ Buz Festivali
 Kış Diyarı, EÇ savaşlarını dönüştüren Buzlu Raylar ve Kuzey Işıkları ile geliyor
 FF Paraları raylarda mevcut. Git ve onları kap!
 Raylardaki Paralar
-Buzlu Raylar artık haritada! Hızlı hareket ve yoğun savaşlar için atla.
-Dondurucu
+Buzlu Raylar artık haritada!  hızlı hareket etmek ve savaşmak için hemen atla.
+Seçili bölgelerde Buzlu Raylar belirdi, hızlı hareket etmek ve savaşmak için hemen atla.
 Buzlu Raylar
 Çekil
 Kay
@@ -59019,7 +59155,7 @@ Prime Seviye Detayları
 Prime Seviye
 Senin Puanın: {0}
 {0} Puan
-1. Prime, yalnızca {0} elmas harcayarak ilk kez erişebileceğin özel bir statüdür.\n2. Toplamda 8 adet Prime Seviyesi vardır ve her seviye kendine özgü ayrıcalıklar sunar. Üst seviyeler, alt seviyelerin tüm ayrıcalıklarını da içerir.\n3. Prime Seviyen, Prime Puanları kazandıkça artar. Bu puanlar, hesabının geçmişine göre birikir.\n4. Prime Puanları ağırlıklı olarak elmas elde ederek kazanılır (1 elmas = 1 puan).\n5. Prime oyuncusu olduktan sonra, mevcut Prime Seviyeni korumak için her ay herhangi bir miktarda puan kazanman gerekir.\n6. Bir ay boyunca hiç puan kazanılmazsa, sonraki ayın ilk gününde Prime Seviyen 1 seviye düşer. Ancak, 1. seviyenin altına düşmezsin. \n7. Prime Seviyen düşerse, daha önce ulaştığın en yüksek seviyeye herhangi bir miktarda puan kazanarak anında geri dönebilirsin. \n8. Aylık Prime Liderlik Tablosu her ayın ilk günü saat 04.00’te, Yıllık Prime Liderlik Tablosu ise yılın ilk günü saat 04.00’te sıfırlanır.\n9. Prime Liderlik Tablosu'ndaki anonimlik özelliği, açıldıktan 10 dakika sonra devreye girer.
+1. Prime, yalnızca {0} elmas harcayarak ilk kez erişebileceğin özel bir statüdür.\n2. Toplamda 8 adet Prime Seviyesi vardır ve her seviye kendine özgü ayrıcalıklar sunar. Üst seviyeler, alt seviyelerin tüm ayrıcalıklarını da içerir.\n3. Prime Seviyen, Prime Puanları kazandıkça artar. Bu puanlar, hesabının geçmişine göre birikir.\n4. Prime Puanları ağırlıklı olarak elmas elde ederek kazanılır (1 elmas = 1 puan).\n5. Prime oyuncusu olduktan sonra, mevcut Prime Seviyeni korumak için her ay herhangi bir miktarda puan kazanman gerekir.\n6. Bir ay boyunca hiç puan kazanılmazsa, sonraki ayın ilk gününde Prime Seviyen 1 seviye düşer. Ancak, 1. seviyenin altına düşmezsin. \n7. Prime Seviyen düşerse, daha önce ulaştığın en yüksek seviyeye herhangi bir miktarda puan kazanarak anında geri dönebilirsin. \n8. Aylık Prime Liderlik Tablosu her ayın ilk günü saat 04.00’te, Yıllık Prime Liderlik Tablosu ise yılın ilk günü saat 04.00’te sıfırlanır.\n9. Prime Liderlik Tablosu'ndaki anonimlik özelliği, açıldıktan 10 dakika sonra devreye girer.\n10. Prime'dan gelen Avatar çerçeve ödülleri, misafir hesaplarda kullanılamaz.
 Prime Davetiye
 Prime {0}'a dönmek için [S0] kazan
 Seçenekler
@@ -60552,7 +60688,7 @@ Kutsal Ağaç Hava Desteği'ni sizin takım aldı
 Tsukuyomi
 Tsukuyomi sona erdikten sonra etkilenen bölgelerde Tsukuyomi Hava Destekleri belirir
 Tsukuyomi'den etkilendi
-Tsukuyomi sona erdi. Tsukuyomi Hava Desteği belirecek.
+Tsukuyomi sona erdi
 Puanlara ulaşıldı. Kızıl Ay belirecek
 Daha Hızlı EP Dönüşümü
 EP dönüşümü {0} artıyor
@@ -61234,8 +61370,8 @@ Düşük CP'li düşmanları bul
 1000 Elmas Paketi
 50 BP Seviyesi
 20 BP Seviyesi
-1 Özel Oda Kartı
-3 Özel Oda Kartı
+1 Gelişmiş Oda Kartı
+3 Gelişmiş Oda Kartı
 % {0} Puan
 % {0} puan kazan!
 Prime Seviyeni yükseltmek için sınırlı süreli bonus seni bekliyor!
@@ -61650,13 +61786,13 @@ Ninja Savaşı Jetonu
 Ninja Dövüş Jetonu
 Naruto Evrensel Jeton
 Kırmızı Ninja Fişi
-Mavi Ninja Fişi
+Çark Parçası
 Itachi Yükseliş Fişi
 Madara Çark Fişi
 MP40 Çark Fişi
 Obito Çark Fişi
 Pain Tendo Çark Fişi
-Asi Ninja Kafa Bandı
+Haydut Ninja Kafa Bandı
 2025 Free Fire x Soul Land
 Itachi Başlık
 Minato Başlık
@@ -61900,7 +62036,7 @@ EÇ-Doruk yakında bitiyor
 Yeni bir EÇ-Doruk sezonu başladı!
 [x0.4][S0][-][FFBA00]{0}[-] daha kazanarak [FFBA00]EÇ-Doruk[-] modunun kilidini aç
 Doruk modu şu anda açık değil
-[FFBA00]1. Katılım Şartları[-]\n 1.1 Rütbe: Katılımcının Doruk modunu oynayabilmek için sezonda belirli bir rütbeye ulaşmış olmalıdır.\n1.2 Zaman: Katılımcı sadece 18:00 - 00:00 saatleri arasında Doruk maçları oynayabilir.\n\n[FFBA00]2. Doruk Puanları[-]\n2.1 Bir Doruk maçı sona erdiğinde, oyuncuların Doruk Puanları, maç içi performanslarına ve sonuçlara göre değişir.\n2.2 Başlangıç Doruk Puanı 1200'dür. Bir önceki sezonun Doruk Puanları, belirli kurallara göre kısmen bir sonraki sezona aktarılır.\n2.3 Oyuncular belirli Doruk Puanlarına ulaştıklarında Doruk Ödüllerinin kilidini açabilir. Ödüller, yeni sezon başladığında sıfırlanır.\n\n3. [FFBA00]Eşleştirme Kuralları[-]\n3.1 Doruk modu varsayılan olarak solo oynanır. Tüm oyuncular, yükleme ekranından maç bitimine kadar anonim kalır, maç bitiminde isimler açıklanır.\n3.2 Doruk modunda emülatör kullanımı yasaktır.
+[FFBA00]1. Katılım Şartları[-]\n 1.1 Rütbe: Katılımcının Doruk modunu oynayabilmek için sezonda belirli bir rütbeye ulaşmış olmalıdır.\n1.2 Zaman: Katılımcı sadece 18:00 - 00:00 saatleri arasında Doruk maçları oynayabilir.\n\n[FFBA00]2. Doruk Puanları[-]\n2.1 Bir Doruk maçı sona erdiğinde, oyuncuların Doruk Puanları, maç içi performanslarına ve sonuçlara göre değişir.\n2.2 Başlangıç Doruk Puanı 1200'dür. Bir önceki sezonun Doruk Puanları, belirli kurallara göre kısmen bir sonraki sezona aktarılır.\n2.3 Oyuncular belirli Doruk Puanlarına ulaştıklarında Doruk Ödüllerinin kilidini açabilir. Ödüller, yeni sezon başladığında sıfırlanır.(Doruk\nmodunda kazanılan avatar çerçeveleri ve unvanlar misafir hesaplarda\nkullanılamaz.)\n\n[FFBA00]3. Eşleştirme Kuralları[-]\n3.1 Doruk modu varsayılan olarak solo oynanır. Tüm oyuncular, yükleme ekranından maç bitimine kadar anonim kalır, maç bitiminde isimler açıklanır.\n3.2 Doruk modunda emülatör kullanımı yasaktır.
 Haftalık Top 10
 Açmak için [x1.8][S0][-] [x1.6][S1][-][FFBA00]{0}[-] ulaş
 EÇ-Doruk Açıldı
@@ -62290,7 +62426,7 @@ Bir sınav görevini tamamladıktan sonra ödüller kazan!
 Tekrar Dene
 Ninjutsu & Ninja Aleti
 Paket Koleksiyonu
-[fec21c]4[-] NARUTO SHIPPUDEN kıyafet paketinden 6 tanesini toplayarak büyük ödülü al!
+7 NARUTO SHIPPUDEN kıyafet paketinden [fec21c]5[-]  tanesini toplayarak büyük ödülü al!
 Buna gerçekten katlandın mı?
 "Efsane Ninja Sınavı" etkinliğini indir ve katıl, ödül olarak bedava Orochimaru Paketi ve Akatsuki Unvanı kazan!
 Itachi Yükselişi
@@ -63294,7 +63430,7 @@ Aktif yeteneği kullanarak düşmanları siperden çıkar ve işaretlenmiş hede
 Uzun Vuruş
 Aktif yeteneğini kullanarak bir düşmanı işaretle, iyileşmesini azalt ve kafadan vuruşla hakla.
 Hasar Kralı
-[FFB300]{0}[-] CP’lik bir peluş fırlatır. Peluş [FFB300]{3} sn[-] boyunca kalır, engelleri aşar ve [FFB300]{1} m[-]’ye kadar uçar (BR modunda [FFB300]{2} m[-]). Görüş alanındaki en yakın düşmanı [FFB300]{4} m[-] menzil içinde takip eder ve patlayarak [FFB300]{5} m[-] yarıçapında hayali bir alan oluşturur. Bu alan içinde kullanıcı ve düşmanları [FFB300]Muhafız Duvar yerleştiremez[-]. Düşmanlar ayrıca saniyede [FFB300]{6}[-] CP kaybeder. Peluş yok edildiğinde alan kaybolur. Yok eden kişi [FFB300]{7} sn[-] işaretlenir. Bekleme süresi: [FFB300]{8} sn[-].
+[FFB300]{0}[-] CP’lik bir peluş fırlatır. Peluş [FFB300]{3} sn[-] boyunca kalır, engelleri aşar ve [FFB300]{1} m[-]’ye kadar uçar (BR modunda [FFB300]{2} m[-]). Görüş alanındaki en yakın düşmanı [FFB300]{4} m[-] menzil içinde takip eder ve patlayarak [FFB300]{5} m[-] yarıçapında hayali bir alan oluşturur, etkilenen düşmanları kısa bir süreliğine açığa çıkarır. Bu alan içinde kullanıcı ve düşmanları [FFB300]Muhafız Duvar yerleştiremez[-]. Düşmanlar ayrıca saniyede [FFB300]{6}[-] CP kaybeder. Peluş yok edildiğinde alan kaybolur. Yok eden kişi [FFB300]{7} sn[-] işaretlenir. Bekleme süresi: [FFB300]{8} sn[-].
 Düşman takip ediliyor
 Donuk Zihin
 Bir peluş fırlatarak Muhafız Duvarlarının yerleştirilemediği ve düşmanların zamanla hasar aldığı hayali bir alan oluşturur
@@ -64228,7 +64364,7 @@ Yardımcı Bot kullanıma hazır
 Her turda bir Yardımcı Robot kazanırsın. Bunu, takım arkadaşını uzaktan kaldırmak için kullanabilirsin. Ayrıca, takımın için güçlendirme satın alabileceğin Gizli Pazar EÇ Mağazasında açılır.
 Çantanda Yardımcı Robot varsa, düşen bir takım arkadaşını uzaktan kaldırabilirsin
 Yardımcı Robot
-Uzaktan Yardım Et
+Uzaktan Ayağa Kaldır
 Geliştirme, tüm eklentileri maksimum seviyeye yükseltir ve menzili, isabet oranını ve dahasını artırır
 Geliştirme, tüm eklentileri maksimum seviyeye yükseltir ve isabet oranını ve dahasını artırır
 Geliştirme, tüm eklentileri maksimum seviyeye yükseltir ve isabet oranını, şarjör kapasitesini ve dahasını artırır
@@ -65198,7 +65334,7 @@ Turnuva Ödülü Geri Dönüşü
 İşte sağlanan turnuva ödüllerinden kalan elmaslar. Şimdi kontrol et!
 Tebrikler! Turnuvadaki mükemmel performansın için aşağıdaki ödülleri kazandın!
 Turnuva Ödülleri
-Gösteri Maçı
+Turnuvalar
 Takım Sancağı
 {0}[FF1E00] yere serildi[-] ({1}'ın yeteneğiyle)
 Özel odalar için desteklenmiyor
@@ -65655,8 +65791,8 @@ Arama sonucu bulunamadı
 Henüz arkadaşın değiller ve veli olma isteği gönderilemez
 Veli olmaya uygun değil
 Doğrulanmamış
-12 Yaş Altı
-12-17
+13 Yaş Altı
+13-17
 18 yaş ve üzeri
 İkinci Doğrulama
 Lütfen yaş bilgilerini doğrula\n\nBu doğrulamadan sonra kısa bir süre boyunca tekrar doğrulama yapamayacağını unutma
@@ -65934,7 +66070,7 @@ Yalnızca Takım
 Eşleştirme, takımındaki en yüksek Doruk Puanına göre yapılır
 {0} Takım Zaferi
 Takım Zaferi Sezonu
-[FFBA00]1. Gereklilikler[-]\n1.1 Rütbe: Katılımcının Doruk modunu oynayabilmesi için sezonda belirli bir rütbeye ulaşmış olması gerekir.\n1.2 Zaman: Katılımcı Doruk maçlarını yalnızca 18:00–00:00 saatleri arasında oynayabilir.\n\n[FFBA00]2. Doruk Puanları[-]\n2.1 Bir Doruk maçı bittiğinde oyuncuların Doruk Puanları, maç içi performanslarına ve maç sonucuna göre değişir.\n2.2 Önceki sezonun Doruk Puanları, belirli kurallara göre kısmen bir sonraki sezona devredilir.\n2.3 Oyuncular ilgili Doruk Puanlarına ulaştığında Doruk Ödülleri açılır ve yeni sezon başladığında sıfırlanır.\n\n[FFBA00]3. Eşleştirme Kuralları[-]\n3.1 Doruk modu yalnızca takım halinde oynanabilir ve eşleştirme, 4 kişilik ekipteki en yüksek Doruk Puanına göre yapılır.\n3.2 Yükleme ekranından başlayarak mevcut Doruk maçı bitene kadar tüm oyuncular anonim kalır; maç bitince isimleri görünür.\n3.3 Doruk modunda simülatör kullanımına izin verilmez.
+[FFBA00]1. Gereklilikler[-]\n1.1 Rütbe: Katılımcının Doruk modunu oynayabilmesi için sezonda belirli bir rütbeye ulaşmış olması gerekir.\n1.2 Zaman: Katılımcı Doruk maçlarını yalnızca 18:00–00:00 saatleri arasında oynayabilir.\n\n[FFBA00]2. Doruk Puanları[-]\n2.1 Bir Doruk maçı bittiğinde oyuncuların Doruk Puanları, maç içi performanslarına ve maç sonucuna göre değişir.\n2.2 Önceki sezonun Doruk Puanları, belirli kurallara göre kısmen bir sonraki sezona devredilir.\n2.3 Oyuncular ilgili Doruk Puanlarına ulaştığında Doruk Ödülleri açılır ve yeni sezon başladığında sıfırlanır.(Doruk modunda kazanılan avatar çerçeveleri ve unvanlar misafir hesaplarda kullanılamaz.)\n\n[FFBA00]3. Eşleştirme Kuralları[-]\n3.1 Doruk modu yalnızca takım halinde oynanabilir ve eşleştirme, 4 kişilik ekipteki en yüksek Doruk Puanına göre yapılır.\n3.2 Yükleme ekranından başlayarak mevcut Doruk maçı bitene kadar tüm oyuncular anonim kalır; maç bitince isimleri görünür.\n3.3 Doruk modunda simülatör kullanımına izin verilmez.
 Takipte Kal
 Parti Parkuru (Beta)
 Yeni karakterler, daha iyi kontroller ve yerleşik Liderlik Tablosuyla yeni bir parkur modu.\nBu mod hala test aşamasında ve oyuncuya bağlı blokları desteklemiyor. Gelecekte daha fazla özellik eklemeye devam edeceğiz!
@@ -66047,9 +66183,9 @@ Oyuncu etkileşim HUD
 HUD Fotoğraf Çek
 Maç içi fotoğraf sistemi için HUD
 Dikey Kaydırma Miktarı
-Dikey kaydırma ilerlemesini belirtmek için [0.0, 1.0] aralığında bir float değeri (0.0 = başlangıç konumu, 1.0 = bitiş konumu)
+Dikey kaydırma ilerlemesini belirtmek için [0.0, 1.0] aralığında bir float değeri (0.0 = başlangıç konumu, 1.0 = bitiş konumu). Taraf kısıtlaması: Okuma ve yazma yalnızca istemci tarafında geçerlidir; sunucu tarafında okuma her zaman sabit varsayılan değeri döndürür ve yazma etkisizdir.
 Yatay Kaydırma Miktarı
-Yatay kaydırma ilerlemesini belirtmek için [0.0, 1.0] aralığında bir float değeri (0.0 = başlangıç konumu, 1.0 = bitiş konumu)
+Yatay kaydırma ilerlemesini belirtmek için [0.0, 1.0] aralığında bir float değeri (0.0 = başlangıç konumu, 1.0 = bitiş konumu). Taraf kısıtlaması: Okuma ve yazma yalnızca istemci tarafında geçerlidir; sunucu tarafında okuma her zaman sabit varsayılan değeri döndürür ve yazma etkisizdir.
 Kemik Çevirme
 Kemik düğümünün dünya uzayındaki dönüşü, Euler açıları olarak (X, Y, Z = ilgili eksen etrafındaki dönüş, derece cinsinden)
 Oyun İçi_Eşleştirme_Menzil Dışı
@@ -66373,7 +66509,7 @@ Gökkanat her aşamada form değiştirir
 Hava Desteği Yağıyor
 İlk küçülmeden sonra Güvenli Bölge, son bölgeye kadar küçülmeye devam edecek!
 Harekete Devam!
-Güvenli Bölge daha hızlı küçülecek
+Güvenli Bölge daha hızlı küçülecek!
 Daha Hızlı Tehlike
 Yerde yalnızca taarruz tüfekleri ve nişancı tüfekleri bulunur. Diğer silah türleri Otomatlardan veya Hava Desteklerinden elde edilebilir.
 Yalnızca Uzun Menzil
@@ -67846,7 +67982,7 @@ Otomatik kaydetme özelliğinin türünü değiştirmek mevcut çevrimiçi veril
 Etkinleştirildiğinde oyuncu verileri otomatik olarak kaydedilir ve sonraki maçlarda kullanılır. Not: Her özellik en fazla 4 KB veri depolayabilir.
 Oluştur
 Oyun testi kaydı yok
-Lütfen önce Veri Deposu Modülü'nü etkinleştirin.
+Lütfen önce Veri Depolama Modülü'nü etkinleştirin.
 Oyun testini Kaydet
 Bu oyuncunun kayıt özelliği
 Varsayılan Değer
@@ -67875,12 +68011,12 @@ Bağlantı bilgisini değiştir
 Mevcut yaş bilgisinin bağlantısını kaldır ve yeniden doğrula? Lütfen dikkat: Bu işlemden sonra, tekrar kullanabilmen için önemli bir bekleme süresi olacak.
 Müşteri Hizmetleri ile iletişime geç
 Sistem, mevcut bölgenizin [ffba00]Hindistan[-] olduğunu tespit etti. Ancak, [ffba00]Hindistan dışı[-] bir istemci kullanıyorsunuz ve bu nedenle kayıt olamazsınız.\nLütfen ağınızı kontrol edin ve bölgenizi değiştirmek için bir [ffba00]VPN/proxy[-] kullanmadığınızdan emin olun. Bölgeniz doğruysa, kayıt olmak için en son Free Fire Hindistan istemcisini Hindistan uygulama mağazasından indirip kurun.
-Sistem, hesabının [ffba00]Hindistan[-] bölgesinde olduğunu tespit etti. Şu anda kullandığın istemci bu bölgeden hesaplara giriş yapamaz.\nLütfen kaydolmadan önce en son Free Fire Hindistan istemcisini Hindistan uygulama mağazasından indir ve yükle. Herhangi bir sorunla karşılaşırsan, lütfen Müşteri Hizmetleri ile iletişime geç.
+Sistem, hesabının [ffba00]Hindistan[-] bölgesinde olduğunu tespit etti. Şu anda kullandığın istemciyle bu bölgedeki hesaplara giriş yapılamaz.\nLütfen giriş yapmadan önce Hindistan uygulama mağazasından en güncel Free Fire Hindistan istemcisini indirip yükle. Herhangi bir sorunla karşılaşırsan lütfen Müşteri Hizmetleri ile iletişime geç.
 Sistem, hesabının [ffba00]Hindistan[-] bölgesinde olmadığını tespit etti. Mevcut istemcin Free Fire Hindistan ve yalnızca [ffba00]Hindistan[-] bölgesindeki hesaplardan girişleri destekliyor. Lütfen hesapları değiştir veya bölgen için doğru istemciyi indir.\nHerhangi bir sorunla karşılaşırsan, lütfen Müşteri Hizmetleri ile iletişime geç.
 144 FPS
 Görünürlük
-Şu anda kullandığınız deneme istemci sürümü yakında yeni bir istemci sürümüne taşınacak. Taşıma işleminden sonra, tüm misafir hesaplar kaybolacak. Hesabınızı korumak için lütfen hesabınızı en kısa sürede bağlayın.
-Mevcut deneme istemciniz yakında yeni bir sürüme taşınacak. Taşıma sırasında Arayüz ayarlarınız kaybolacak. Oyun deneyiminizi korumak için lütfen ayarlara gidin ve Arayüz ayarlarınızı mümkün olan en kısa sürede buluta yükleyin.
+Şu anda kullandığınız istemci sürümü yakında yeni bir sürüme geçecek. Taşıma işleminden sonra, tüm misafir hesaplar kaybolacaktır. Hesabınızı korumak için lütfen hesabınızı en kısa sürede bağlayın.
+Mevcut istemciniz yakında yeni bir sürüme geçecek. Taşıma sırasında Arayüz ayarlarınız kaybolacak. Oyun deneyiminizi korumak için lütfen ayarlara gidin ve Arayüz ayarlarınızı en kısa zamanda buluta yükleyin.
 Önemli Hatırlatma
 Özel Hava Desteği Ayrıcalıklı Paket 1
 Özel Hava Desteği Ayrıcalıklı Paket 10
@@ -69715,7 +69851,7 @@ Zıpla
 Zıplama Yayı
 A124'ün Savaş Heyecanı nedeniyle hız azaldı.
 Hareket hızı [FFB300]%{0}[-] oranında azalır, [FFB300]{1}[-]sn sürer
-Düşmanları etkisiz hale getiren [FFB300]{0}m[-] alanda bir elektromanyetik dalga yayar; yetenek kullanımını ve etkileşim geri sayımını keser [FFB300]{3}[-] hasar verir. [FFB300]{1}sn[-] sürer. Bekleme süresi: [FFB300]{2}s[-].
+Düşmanları etkisiz hale getiren [FFB300]{0}m[-] menzilde bir elektromanyetik dalga yayar; yetenek kullanımını ve etkileşim geri sayımını keser [FFB300]{3}[-] hasar verir. Etkilenen düşmanlar kısa bir süreliğine açığa çıkar.[FFB300]{1}sn[-] sürer. Bekleme süresi: [FFB300]{2}s[-].
 Aktif yetenek [FFB300]{0}[-]sn boyunca devre dışı
 Hareket Hızı %[FFB300]{0}[-] artar, [FFB300]{1}[-]sn sürer
 Düşmanları etkisiz hale getiren bir elektromanyetik dalga yayar
@@ -69877,7 +70013,7 @@ Hızlı Katıl Popüler Modlar
 {0} kıl payı bir zafer kazandı!
 Bu hafta {0} kere ezdin!
 Bu hafta arkadaşının galibiyetleri
-Eğlence Özeti
+Nakavt Özeti
 Kazanma Oranını Göster
 Maç: [FFB300]{0}[-]
 Kazanma Oranı: [FFB300]{0}[-]
@@ -70002,17 +70138,17 @@ G36 - S52 Özel: Kuzu Kuzu
 Muhafız Duvar - Çıtır Dilimler
 Muhafız Duvar - Kızıl Kurt
 Muhafız Duvar - Kızıl Kapı
-Muhafız Duvar - S38 Özel: Canlı
+Muhafız Duvar - EÇ-Dereceli Özel: Canlı
 Muhafız Duvar - Tembel Arzu
 Muhafız Duvar - Yıldırım Duvarı MVP
-Muhafız Duvar - EWC 2026
+Muhafız Duvar - FFWS Ortak Üretimi
 Muhafız Duvar - Disko Ritmi
 Muhafız Duvar - Cesaret Kaptanı
 Muhafız Duvar - Sonsuzluk
 Muhafız Duvar - Rey'in Kanatları
 Muhafız Duvar - Kırık İkili
 Gloo Wall - Boyut Patlaması
-Muhafız Duvar - S52 Özel: Kuzu Kuzu
+Muhafız Duvar - BR-Dereceli Özel: Kuzu Kuzu
 Muhafız Duvar - lnwTrue
 Muhafız Duvar - Yavru Kartal
 El Bombası - Elma Geri Sayım
@@ -70071,11 +70207,11 @@ M500 - Saf Spica
 Pala - Elektro Metamorfoz
 Pala - Boyutsal Kabadayı
 Pala - S53 Özel: Spica
-Pala - SEA Sonbahar 2026
+Pala - FFWS GF 2026
 Pala - Kuzu Kuzu Hav
 MAG-7 - Kızıl Kader
 Lüks Teknesi
-Kırık İniş
+Gök Dalışı - Kırık İniş
 Tenxi iş birliği tema şarkısı
 Cari yang Baru
 AAA iş birliği tema müziği
@@ -70119,7 +70255,7 @@ At - Ay Işığı
 Cip - Canlı Yeşil
 Cip - Kızıl Samuray
 Cip - Boyutsal Sürüklenme
-Cip - SEA Sonbahar 2026
+Cip -  FFWS GF 2026
 Canavar Kamyon - Pamuk Sargıları
 Canavar Kamyon - S52 Özel: Kuzu Kuzu
 Motosiklet - Kırık Tüyler
@@ -70667,6 +70803,9 @@ Soygun Jetonu
 Cephe Jetonu
 Mikrofon Jetonu
 Müzik Jetonu
+Ateş Parşömeni
+Toprak Parşömeni
+Su Parşömeni
 Turuncu Parçacık
 Sarı Parçacık
 Mor Parçacık
@@ -71334,7 +71473,7 @@ Bebek Kartal (Başlık)
 Kızıl Kor (Yüz Boyası)
 Kelebek Yüz Boyası
 Kırık Parıltı (Yüz Boyası)
-SEA Sonbahar 2026 (Yüz Boyası)
+FFWS GF 2026 (Yüz Boyası)
 Havalı Bakış (Yüz Boyası)
 Canlı Yeşil (Maske)
 Kızıl Savaşçı (Maske)
@@ -71342,7 +71481,7 @@ Kızıl Savaşçı (Maske)
 Rin Maske
 Metalik Ritim (Maske)
 Cesaret Kaptanı (Maske)
-Sokak Tarzı (Maskesi)
+Sokak Tarzı (Maske)
 Rey Mysterio (Maske)
 Kor Kırığı (Maske)
 Dalgalı Kırılma (Maske)
@@ -71827,7 +71966,7 @@ Tüm garantili ödüller alındı. Başka bir tahtaya yönlendiriliyorsun!
 {0} çevirmeden sadece {1} tanesi kullanıldı çünkü tüm ödüller alındı.
 TÜM ÖDÜLLER
 KURALLAR
-1. Hücuma katıl! Aynı tahtada diğer oyuncularla birlikte çevir.\n2. Diğer oyuncular çevirdikçe mevcut ödüllerin sayısı azalır.\n3. Her tahta aynı ödül dizilimi ve miktarlarıyla başlar.\n4. Çevirmek ve tahtadaki rastgele bir kademeden ödül kazanmak için elmasları kullan.\n5. Her tahtada daha yüksek kademeli ödüller sınırlıdır.\n6. İstediğin ödül artık mevcut değilse başka bir tahtaya geçebilirsin. Ancak, bir tahtadan ayrıldıktan sonra ona geri dönemezsin.\n7. Tüm ödüller (veya garantili ödüller) biterse, farklı kalan ödül miktarlarıyla otomatik olarak başka bir tahtaya taşınırsın.\n8. Tüm ödüller bitmeden ödüllerini kazanmak için diğer oyuncularla yarış!
+1. Hücuma katıl! Aynı tahtada diğer oyuncularla birlikte çevir.\n2. Diğer oyuncular çevirdikçe mevcut ödüllerin sayısı azalır.\n3. Her tahta aynı ödül dizilimi ve miktarlarıyla başlar.\n4. Çevirmek ve tahtadaki rastgele bir kademeden ödül kazanmak için elmasları kullan.\n5. Her tahtada daha yüksek kademeli ödüller sınırlıdır.\n6. İstediğin ödül az kaldıysa veya başkaları tarafından alındıysa. bir sonraki tahtaya geçebilirsin. Ancak, bir tahtadan ayrıldıktan sonra ona geri dönemezsin.\n7. Bir sonraki tahtaya her {0}s içerisinde bir kez geçebilirsin, ama bir önceki tahtaya dönemezsin..\n8.Tüm ödüller (veya garantili ödüller) biterse, farklı kalan ödül miktarlarıyla otomatik olarak başka bir tahtaya taşınırsın.\n9. Tüm ödüller bitmeden ödüllerini kazanmak için diğer oyuncularla yarış!
 YENİ AYRICALIK
 İlk sen çevir!
 Mesajını özelleştir!
@@ -71939,7 +72078,9 @@ Yüksek hasarlı, art arda hızlıca iki mermi ateşleyen bir keskin nişancı t
 TEC-9
 Yüksek atış hızına sahip, mükemmel yakın menzilli seri atış hasarı olan, esnek bir yedek silah olarak ideal bir tabanca
 Geri tepme
+FIRLATILABİLİR
 Alan yıkılıyor
+Salıncağı kullandıktan sonra hareket hızı artışı kazandı
 1 oyuncuyu Ödül Hedefi olarak seç
 Yönetici Avı
 Yönetici'yi tüm oyuncular için Ödül Hedefi yap
@@ -71950,7 +72091,7 @@ Bacak boyutu x{0}
 Vücut boyutu x{0}
 Yetenek Bekleme Süresi
 CP Doldurma
-Tam Vücut Boyutu
+Tam Vücut
 Kol Boyutu
 Kafa Boyutu
 Bacak Boyutu
@@ -71998,7 +72139,7 @@ Oylamayı şimdi başlat? ({0} dk geçerli)
 Yenilmez, görünür duruma geçilsin mi? Daha sonra izleyici moduna geri dönemezsin, ancak Yönetici olarak diğer eylemleri hâlâ gerçekleştirebilirsin.
 Kaydedilen ön ayar silinsin mi?
 Hayatta olan tüm oyunculara {0} verilsin mi?
-Hayatta olan tüm oyunculara {1} dakika boyunca {0} verilsin mi?
+Hayatta olan tüm oyunculara {0} verilsin mi? ({1} dk sürer)
 [ffe400]{0}[-] konumuna 1 Yıldırım Saldırısı çağır?
 Hayatta olan tüm oyunculara 1 Yıldırım Saldırısı çağırılsın mı?
 {1} ödülle [ffe400]{0}[-] avla?
@@ -72026,7 +72167,7 @@ Maça Başla
 Devam eden bir maça katıl
 Maç bulunamadı
 Hedef oyuncu maçta değil
-Katılınamıyor. Hedef maç Yönetici Çılgınlığı gereksinimlerini karşılamıyor.
+Katılınamıyor. Gereksinim karşılanamadı.
 Önerilen
 Kaydet
 Çalıştır
@@ -72065,6 +72206,9 @@ Diğer oyuncular Toplanma'dan ayrıldı
 [ffe400]{0} son maçta kaldırma[-]
 [ffe400]Son maçlardan birinde {0} diriltme[-]
 Son Vuruş
+M590 Kafadan Vuruşlar
+Yalnızca M590 ile kafadan vuruş, sınırsız Muhafız Duvar ve cephane
+Ekip Çarpışması: M590 Kafadan Vuruşlar
 Bu kutu tekrar açılamaz
 Bu Firefig'i maçtan çıkarmak için [37e347]{0}[-] süreyle taşı
 Firefig: Nadir bir koleksiyonluk eşya. Maçtan çıkarıp koleksiyonuna eklemek için bir süre taşı.
@@ -72085,11 +72229,15 @@ Kozmik Nabız Jetonu
 Çanta - Dino Barbekü
 Çanta - Lamba Canavarı
 Çanta - Ay Keki
+Çanta - Rüzgar Ninja Yıldızı
+Çanta - Tsunade'nin Pelerini
 Çanta - Kavun Parşömeni
 Çanta - Baykuş Çeliği
 Çanta - Akrep İğnesi
 Çanta - Akrep İpleri
 Çanta - Cesur Bebek
+Çanta - Gemi
+Çanta - Omnitrix
 Kozmik Hükümdar Sancağı
 EÇ-Dereceli S39 Usta Sancağı
 EÇ-Dereceli S39 Kahraman Sancağı
@@ -72102,6 +72250,7 @@ Görev Baykuşları Sancağı
 BR-Dereceli S54 Usta Sancağı
 BR-Dereceli S54 Kahraman Sancağı
 Yıldız Akrepleri Sancağı
+Ben 10 Sancağı
 Sopa - S54 Özel: Akrep
 Sopa - Maskeli Tilki
 Sopa - Güneş Kahramanı
@@ -72111,6 +72260,7 @@ Yıldız Akrepleri
 Çılgın Meyve
 Kozmik Güçlü Vuruş
 Kozmik Girdap
+La Calabaza
 Firefig Tanıtım
 Alev Saldırısı!
 Sürünerek çık
@@ -72121,6 +72271,7 @@ Sessiz Sokma
 Kasırga İtişi
 Tuhaf Güç
 Hindi Balonu
+Alien X Gücü
 Skorp - Mamba Alevi
 Skorp - Orion
 Son Vuruş - Dino Vuruşu
@@ -72153,19 +72304,47 @@ EÇ-Dereceli S39 Kahraman Avatarı
 EÇ-Dereceli S40 Usta Avatarı
 EÇ-Dereceli S40 Kahraman Avatarı
 Magma Füzyonu Avatarı
+FFWS 2026 Paradox Gaming Avatarı
+FFWS 2026 PIRATE ESPORTS Avatarı
+FFWS 2026 TEAM INFINITIY Avatarı
+FFWS 2026 BTR Avatarı
+FFWS 2026 ONIC Avatarı
+FFWS 2026 RRQ Avatarı
+FFWS 2026 RESURRECTION Avatarı
+FFWS 2026 TAG Avatarı
+FFWS 2026 TSG Avatarı
+FFWS 2026 LYON Avatarı
+FFWS 2026 XPROJEKT Avatarı
+FFWS 2026 HORAA Avatarı
+FFWS 2026 Total Winner Avatarı
+FFWS 2026 AG Global Avatarı
+FFWS 2026 AG BRU Avatarı
+FFWS 2026 Stellar Esports Avatarı
+FFWS 2026 GOW Esports Avatarı
+FFWS 2026 P Esports Avatarı
+FFWS 2026 FLASH Avatarı
+FFWS 2026 Blue Cheese Avatarı
+FFWS 2026 Gun Dynasty Avatarı
+FFWS 2026 Fluxo Avatarı
+FFWS 2026 Fluxo Avatarı
+FFWS 2026 LOUD Avatarı
 Yeni Kenta Avatarı
 Yeni Kenta Balon Kafa
+Hinata Avatarı
 Çılgın Meyve Avatarı
 Görev Baykuşları Avatarı
 BR-Dereceli S54 Usta Avatarı
 BR-Dereceli S54 Kahraman Avatarı
 Yıldız Akrepleri Avatarı
+Ateş Topu Avatarı
+Alien X Avatarı
 Katana - Kozmik Yarık
 Katana - Görülmemiş
 Yağma Kutusu - Kutuda Kedicik
 Yağma Kutusu - Maytap Rulosu
 Yağma Kutusu - Çarpık İkizler
 Yağma Kutusu - Tavşan Aslan Dansı
+Yağma Kutusu - Kurbağa Cüzdan
 Yağma Kutusu - Muz Ninjası
 Yağma Kutusu - Muz Tekniği
 Yağma Kutusu - Baykuş Çadırı
@@ -72181,15 +72360,27 @@ M200 - Morse
 M60 - Magma Füzyonu
 M7 - Mamba Alevi
 M7 - Rin
-Parang - Kedicik Bakıcısı
+Pala - Kedicik Bakıcısı
 Pala - Dönen Satır
 Pala - Akrep İğnesi
 Pala - Hindi Bageti
+Pala - Elmas Kafa Satır
+MAG-7 - Ben 10
 AC80 - Maskeli Tilki
-Görülmemiş Pençeler
+Gök Dalışı - Görülmemiş Pençeler
 MP5 - Fırtına Arenası
+FFI özel lobi müziği
+FFI Müziği
+Diwali 2026 özel şarkısı
+Tere Naal Yaari
+NARUTO SHIPPUDEN iş birliği müziği
+Blue Bird
+NARUTO SHIPPUDEN iş birliği tema şarkısı
+Ana Tema
 Fırtına Arenası tema şarkısı
 Fırtına Arenası
+2026 FFWS tema müziği
+EN ÜST SEVİYENE ULAŞ
 Katmanlı kürk dokularını ve dağınık ışık efektlerini görüntüler
 P90 - S40 Özel: Ninja
 Tava - S39 Özel: Baykuş
@@ -72211,10 +72402,14 @@ Gök Tahtası - Tombul Tavşan
 Gök Tahtası - Kavun Ninja Bıçağı
 Gök Tahtası - Baykuş Kanatları
 Gök Tahtası - Akrep Yıldızı
+Gök Tahtası - Hava Kaykayı
 TEC-9 - Mamba Alevi
 TEC-9 - Dasha
 Hançer - S40 Özel: Ninja
 Hançer - Baykuş Şerifi
+Ateş Topu
+Ben 10 Görünüm Değiştirici
+Alien X
 USP-2 - Alevli Dino
 Mini Uzi - Kedicik Bakıcısı
 Yüzen Araba - S39 Özel: Baykuş
@@ -72223,17 +72418,18 @@ At - Baykuş Tırnakları
 Cip - Mirzapur Kralı
 Cip - Baltalı Kaçış
 Cip - Akrep Tekerler
+Cip - Hurda RV
 Canavar Kamyon - Maskeli Kaçış
 Canavar Kamyon - Fırtına Voltajı
 Motosiklet - Turbo Hindi
 Kamyonet - Kavun Motoru
 Tuk Tuk - S40 Özel: Ninja
 Kedicik Bakıcısı setinden rastgele bir silah görünümü (Trogon + Mini Uzi) almak için aç.
-Kedicik Bakıcısı (Trogon + Mini Uzi) Silah Sandığı
+Kedicik Bakıcısı (Trogon + Mini Uzi) Silah Kutusu
 Magma Füzyonu setinden rastgele bir silah görünümü (M60) almak için aç.
-Magma Füzyonu (M60) Silah Sandığı
+Magma Füzyonu (M60) Silah Kutusu
 Maskeli Tilki (AC80 + M1014) silah setinden rastgele bir silah görünümü almak için aç
-Maskeli Tilki (AC80 + M1014) Silah Sandığı
+Maskeli Tilki (AC80 + M1014) Silah Kutusu
 Takım arkadaşı AFK: Galibiyet serisi korundu
 Daha Hızlı Kanama
 Yere serildikten sonra çok daha hızlı kan kaybedersin
@@ -72265,6 +72461,7 @@ Magma Anka Paketi
 Alev Dinozoru Paketi
 Akademi Tatlısı Paketi
 Kızıl Aksaklıklar Paketi
+Hinata Paketi
 Muz Ninjası Paketi
 Dişi Aslan İçgüdüsü Paketi
 Baykuş Korucu Paketi
@@ -72272,6 +72469,8 @@ Akrep Zehri Paketi
 Maskeli Tavşan Paketi
 Hayalet Gelin Paketi
 Ay Kahramanı Paketi
+Şanslı Kız Paketi
+Gwen Tennyson Paketi
 Pelerinli Dehşet Paketi
 Kozmik Hükümdar Paketi
 Red Bull Paketi
@@ -72289,6 +72488,7 @@ Maskeli Tilki Paketi
 Hayalet Kovboy Paketi
 MAMA Paketi
 Güneş Kahramanı Paketi
+Ben Tennyson Paketi
 {0} indirmesi tamamlandı. Şimdi oyna?
 Beğenebileceğin haritalar bulduk. Oynamadan önce kaynakları indir.
 Daha fazla eğlenceli Üretim Diyarı haritası keşfet!
@@ -72305,6 +72505,11 @@ Bir haritayı oynadıktan sonra diğer oyuncuların görebilmesi için bir puan 
 Üretim Diyarı, oyuncular tarafından oluşturulan haritaları bir araya getirir ve her harita benzersiz bir oynanış deneyimi sunar.
 Üretim Diyarı'nda, diğer oyuncular tarafından oluşturulan haritaları keşfedebilir, oynayabilir ve paylaşabilirsin.
 Üretim Diyarı'nda popüler haritaları ve yaratıcı oynanışa sahip haritaları bulabilirsin.
+SAKİN KAMP
+BAHÇENİ KAZ!
+HADİ BALIK TUTALIM
+TEK ATIŞ 1V1
+HER ŞEY KIRMIZI 2V2
 Yönetici Yıldırım Saldırısı çağırdı
 [ffe400]Herkes[-] Yıldırım Saldırısından Etkilendi
 Yönetici üzerine Yıldırım Saldırısı çağırdı
@@ -72478,24 +72683,24 @@ Derece Paketleri kazanmak ve Yıllık Ödülleri yakalamak için dereceli oyna!
 Derece Paketleri almak için dereceli oyna
 Yıllık Ödülleri geri kazanmak için Derece Paketlerinin kilidini aç
 Yıllık Ödülleri kaçırdın mı?
-Yıllık Ödül şansı: [FFBA00]{0}[-], [FFBA00]{1}[-] Derece Paketinde Yıllık Ödül garanti
+[c][FFBA00]{0}[-][/c] Yıllık Ödül şansı, 1 ödül [c][FFBA00]{1}[-][/c] pakette garantidir
 Sonraki Yıllık Ödül {0} içinde yenilenir
 Alınmadı
-x{0} Aç
-[FFBA00]Diğer Ödüller[-]
+Aç
+[FFBA00]Tüm Ödüller[-]
 Ödül Ön İzlemesi
-[FFBA00]{0}[-]/{1} alındı
-Alınan Derece Paketi x{0}
-{0}/{1} dk
+Alındı:
+Alınan Derece Paketi [FFBA00]x{0}[-]
+[FFBA00]{0}[-]/{1} dk
 Sonrakini almak için [FFBA00]{0}[-] dk daha oyna
-[x0.n][S0][-] için oynama süresine ulaş
-Yenilenmesine [x0.n][S0][-]
+[x1][S0][-] için oynama süresine ulaş
+Yenilenmesine [x1][S0][-]
 Rastgele 1 al
 Ödüller güncellendi
-1. Geçerli oynama süresini artırmak ve haftada en fazla [FFBA00]{0}[-], toplamda en fazla [FFBA00]{1}[-] Derece Paketi kazanmak için BR-Dereceli/EÇ-Dereceli maçları tamamla. Derece Paketleri hedef derecelere ulaşarak da elde edilebilir.\n2.Derece Paketinin kilidini açarak içindeki ödülleri al; tekrarlanamaz Yıllık Ödül kazanma şansın var (yılda en fazla 12). Her ay rastgele bir Yıllık Ödül düşer ve saklanabilir. Her ayın ilk günü sabah 4:00'te yenilenir.\nBu etkinlik 2026-12-31 23:59:00 tarihinde sona erer.
+1. BR-Dereceli/EÇ-Dereceli maçlarında geçerli oynama süresi biriktirerek haftada en fazla [FFBA00]{0}[-] Derece Paketi kazan.\nDerece Paketleri, hedef derecelere ulaşarak da elde edilebilir.\nEn fazla [FFBA00]{1}[-] Derece Paketi tutabilirsin. Bu sınıra ulaştığında, Dereceli oynama süresiyle artık paket kazanamazsın. Bu sınırı aşan derece ödüllerinden kazanılan paketler otomatik olarak açılır.\n\n2. Derece Paketlerini açarak ödülleri al; daha önce sahip olmadığın bir Yıllık Ödülü kazanma şansın var (yılda en fazla [FFBA00]12[-]).\nHer ay kazanılabilecek rastgele bir Yıllık Ödül bulunur ve kullanılmayan haklar sonraki aylara devreder. Her ayın ilk günü saat 04.00'te yenilenir.\nDereceli oyunlardan kazanılan avatar çerçeveleri Misafir Hesaplarda kullanılamaz
 Derece Paketi
 Daha hızlı Derece Paketi ilerlemesi
-Haftalık Sayı: {0}/{1}
+Haftalık Sayı:
 Yıllık Ödüller için daha yüksek şans!
 Bahçe Paketi
 Bahçe Paketi, bahçeni kurmak için aletler almak için aç.
@@ -72884,21 +73089,21 @@ Silah görünümü ID listesi, oyuncu hesabına ait silah görünümü ID'sini d
 Kaynak ID
 Arayüz Kolay Listesi
 Yüksek performanslı sanallaştırılmış liste bileşeni, yalnızca görünür hücreler oluşturan ve onları yeniden kullanan, bir listede büyük miktarda bilgiyi görüntülemek için uygundur.
-Hücre düzeni yönü (Yatay/Dikey).
-Hücrenin boyutu.
+Hücre düzeni yönü (Yatay/Dikey). Taraf kısıtlaması: Bu denetimin geçerli örneği yalnızca istemci tarafında bulunur; özelliklerin okunması ve yazılması yalnızca istemcide geçerlidir.
+Hücrenin boyutu. Taraf kısıtlaması: Bu denetimin geçerli örneği yalnızca istemci tarafında bulunur; özelliklerin okunması ve yazılması yalnızca istemcide geçerlidir.
 Bilgi Listesi
-Liste, veri kaynağını gösterir, yalnızca istemci tarafı depolamadır.
-Hücre boşluğu.
-Düzen kısıtlama türü.
-Her satır/sütundaki hücre sayısı.
-Konteynerin dikey ofseti.
-Konteynerin yatay ofseti.
+Listenin görüntülediği veri kaynağı. Taraf kısıtlaması: Bu denetimin geçerli örneği yalnızca istemcide bulunur; veriler yalnızca istemcide depolanır ve okuma ile yazma yalnızca istemcide geçerlidir.
+Hücre boşluğu. Taraf kısıtlaması: Bu denetimin geçerli örneği yalnızca istemci tarafında bulunur; özelliklerin okunması ve yazılması yalnızca istemcide geçerlidir.
+Düzen kısıtlama türü. Taraf kısıtlaması: Bu denetimin geçerli örneği yalnızca istemci tarafında bulunur; özelliklerin okunması ve yazılması yalnızca istemcide geçerlidir.
+Her satır/sütundaki hücre sayısı. Taraf kısıtlaması: Bu denetimin geçerli örneği yalnızca istemci tarafında bulunur; özelliklerin okunması ve yazılması yalnızca istemcide geçerlidir.
+Konteynerin dikey ofseti. Taraf kısıtlaması: Bu denetimin geçerli örneği yalnızca istemci tarafında bulunur; özelliklerin okunması ve yazılması yalnızca istemcide geçerlidir.
+Konteynerin yatay ofseti. Taraf kısıtlaması: Bu denetimin geçerli örneği yalnızca istemci tarafında bulunur; özelliklerin okunması ve yazılması yalnızca istemcide geçerlidir.
 Hücre Prefab
-Hücre prefabrik varlığı; çalışma zamanında, bu şablona göre hücre örneklerini klonlar.
+Hücre prefabrik varlığı; çalışma zamanında, bu şablona göre hücre örneklerini klonlar. Taraf kısıtlaması: Bu denetimin geçerli örneği yalnızca istemci tarafında bulunur; özelliklerin okunması ve yazılması yalnızca istemcide geçerlidir.
 Ekstra Önbellek Satır Sayısı
-Görüntü alanı dışında kalan ekstra önbelleğe alınmış hücre satırlarının sayısı.
+Görüntü alanı dışında kalan ekstra önbelleğe alınmış hücre satırlarının sayısı.  Taraf kısıtlaması: Bu denetimin geçerli örneği yalnızca istemci tarafında bulunur; özelliklerin okunması ve yazılması yalnızca istemcide geçerlidir.
 Çoklu Seçime İzin Ver
-Aynı anda birden fazla hücre seçimine izin verilip verilmeyeceği.
+Aynı anda birden fazla hücre seçimine izin verilip verilmeyeceği. Taraf kısıtlaması: Bu denetimin geçerli örneği yalnızca istemci tarafında bulunur; özelliklerin okunması ve yazılması yalnızca istemcide geçerlidir.
 Ek Gardırop Kıyafeti Sıralama Türü
 Ekstra Dolap Kıyafetini Düzenle: Ön, Arka, Varsayılan
 Başa ekle
@@ -72933,7 +73138,7 @@ Arka model varlığı. Boş veya geçersizse, temel silah arka modeline geri dö
 Kamyonet Modeli
 Yerdeki alma modeli varlığı. Boş veya geçersiz olduğunda temel silahın yerdeki alma modeline geri dönülür.
 Çanta İkonu
-Çanta ve toplama arayüzleri için silah ikonu varlıkları. Boşsa, temel silah Çantası veya toplama ikonlarına geri dönülür.
+Çanta ve toplama arayüzleri için silah ikonu varlıkları. Boşsa, temel silah çantası ikonuna geri dönülür.
 Yuva İkonu
 HUD silah yuvası ve silah değiştirme arayüzü ikon varlıkları. Boşsa, temel silah yuvası ikonuna geri dönülür.
 Haklama İkonu
@@ -72953,9 +73158,9 @@ Ateş etme efekti varlıkları. Yapılandırma etkinleştirildiğinde, standart 
 Vuruş Efekti
 Vuruş VFX varlığı. Yapılandırma geçerli olduğunda vuruş parçacık görsel efektlerini değiştirir.
 Oyuncular veya Çarpışma bileşeni eklenmiş Varlık bu etkinliği destekler. Not: İstemcide, yalnızca yerel oyuncu bu etkinliği tetikler, yerel oyuncu dışındaki oyuncular tetiklemez.
-This is an Ultra Airdrop. Capture it to get the powerful Lv. 5 armor! You can also destroy the pillars to capture faster.
-Woo, a random event! In this match, you'll receive Gloo Walls over time!
-Here comes a random event! If you're eliminated, your main weapons will be carried over to the next round!
+Bu bir Ultra Hava Desteği. Ele geçirerek güçlü Sv. 5 zırhı elde et! Daha hızlı ele geçirmek için sütunları da yok edebilirsin.
+Vay, rastgele bir etkinlik! Bu maçta zamanla Muhafız Duvar kazanacaksın!
+Rastgele bir etkinlik başlıyor! Haklanırsan ana silahların bir sonraki tura aktarılır!
 Hedef bulundu
 Kahraman Akademisinde herhangi {0} haritayı tamamla
 Düşmana yakınlaşmak için depar at
@@ -72973,9 +73178,9 @@ Bu ön ayar henüz açmadığın yetenekler içeriyor. Önce onları satın al.
 Bu ön ayar, kilidini açmadığınız yetenekler veya teçhizatlar içeriyor
 Fırtına'yı kullanarak düşmanları oyala, ardından doğru anda ışınlanarak onları hazırlıksız yakala. Pasifler, ışınlandıktan sonra bir kalkan ve iyileştirme sağlar.
 Fırtına Pususu
-Duvarların içinden geçebilen, hızla ileri doğru hareket eden ve [FFB300]{0}s[-] süren dönen bir fırtına oluşturur. Fırtınanın isabet ettiği düşmanlara [FFB300]{1}[-] HASAR verir. Fırtına aktifken mevcut konumuna ışınlanmak ve [FFB300]{2}s[-] boyunca [FFB300]%{3}[-] HASAR azaltımı sağlayan bir kalkan elde etmek için yeteneğe tekrar dokun. Kullanıcı ışınlandıktan sonra fırtına kaybolur. Bekleme süresi: [FFB300]{4}s[-].
+Muhafız Duvarların içinden geçen, hızla ilerleyen ve [FFB300]{0}s[-] süren dönen bir fırtına oluşturarak isabet alan düşmanlara [FFB300]{1}[-] Hasar verir. Fırtına etkinken yeteneğe tekrar dokunarak fırtınanın bulunduğu konuma ışınlanabilir ve [FFB300]{2}s[-] boyunca [FFB300]%{3}[-] Hasar Azaltma sağlayan bir kalkan elde edebilirsin. Kullanıcı ışınlandıktan sonra fırtına kaybolur. Bekleme Süresi: [FFB300]{4}s[-].
 Fırtına Baskını
-Duvarların içinden geçen, girdap gibi dönen bir fırtına salar; düşmanlara hasar verir ve onları yavaşlatır. Kullanıcı, fırtınanın bulunduğu konuma ışınlanabilir.
+Muhafız Duvarların içinden geçen dönen bir fırtına oluşturarak düşmanlara hasar verir ve onları yavaşlatır. Kullanıcı, fırtınanın bulunduğu konuma ışınlanabilir.
 Düşmanları Tespit Et
 Şifa eşyaları
 Özel Fırlatılabilirler
@@ -73021,7 +73226,7 @@ Sıradan İkincil Silahlar
 Oto-Diriltme
 El Bombası Pişirme
 Donuk Flaş ve Ejder Flaş
-Age Verification:
+Yaş Doğrulaması:
 Şu anda bu oyuncuya mesaj gönderemezsin
 Doğum tarihini gir
 Tarih biçimi: YYYY-MM-DD
@@ -73063,6 +73268,7 @@ Veli E-postasını Bağlamayı Kaldır
 Yaş doğrulamasını tamamlamadan önce, yalnızca doğrulanmamış oyuncularla sohbet edebilirsin
 Yaş doğrulamasını tamamlamadan önce, herkese açık kanallarda mesaj gönderemez veya sohbet geçmişini görüntüleyemezsin
 Yaş kısıtlamaları nedeniyle ekibindeki bazı oyuncularla sesli sohbet edemezsin
+Oyun, sanal bir dünyada geçer ve gerçek dünyayı temel almaz. Haklanırsan endişelenme, yeniden doğabilirsin.\n\nBol şans ve iyi eğlenceler!
 DIGIMON MACERASI
 BLUE LOCK
 JUJUTSU KAISEN
@@ -73154,7 +73360,7 @@ Filo Darbesi
 Süper Tatsuya
 Yakın Dövüş Dizilimi
 Haklama yaptıktan sonra {0} kalıcı Kalkan Puanı al
-Victor'un Kalkanı
+Galibin Kalkanı
 BR: Evrim
 BR: Evrim modu Kaynakları
 Yere sermelerden EP kazanmanı ve yetenek etkinken daha hızlı hareket etmeni sağlayan geliştirilmiş Orion Yetenek Kartını kazan
@@ -73179,6 +73385,22 @@ Vurulan düşmanlara patlayıcı seri hasar veren gelişmiş bir Winchester kaza
 Seri Atış Winchester
 Sinyal Bozucu aktif
 Katılınamıyor: Gizlilik modunda
+Gamabunta Çağırma Süper İfadesi'nin kilidini açtın, ancak görünüşe göre almayı unuttun. Merak etme, sana oyun içi posta yoluyla gönderdik. İyi eğlenceler!
+Süper İfade Ödülü
+İlk NARUTO SHIPPUDEN iş birliği büyük ses getirmişti! Şimdi ninjalar geri döndü!
+Tekrar Hoşgeldin, Ninja
+Sharingan'ı Ele Geçir: Dokuz Kuyruklu'yu kontrol ederek belirli bir alana saldırmasını sağla. Alanın içindeki düşmanlar sürekli hasar alır.
+Hinata'nın Cesareti
+2 ödülden 1’ini Büyük Ödülün olarak seç. Diğer ödül satın alınabilir olacak.
+Aşağıdaki kıyafeti büyük ödülün olarak almak istediğini onaylıyor musun?
+Onayla
+EÇ Mağazası'nda ilk turda tabancaların yerini ninja yıldızları alacak.
+Orijinal etkinlikte alındı
+Mini Pass
+Satın almak için dönüm noktası ödülünün kilidini aç
+Tebrikler! Bu Süper İfadeyi aldın!
+Ninja Geri Dönüyor
+NARUTO SHIPPUDEN Çıkartma Seçim Sandığı
 Red Bull Ödül Sandığı
 Alvaro Firefig
 Sanırım patlama her şeyi çözemez.
@@ -73265,7 +73487,7 @@ Bekleme süresi iptal edişi. {0} saat sonra tekrar iste.
 Seninle Pyro Dostları kurma isteği
 Alınan Pyro Dostları İstekleri
 İstek Listesi
-Pyro Dostları, Yakınlık Puanı {0}'dan yüksek olan arkadaşlar için kullanılabilir
+{0} Yakınlık Puanı üzeri
 Pyro Dostları isteği gönder
 Arkadaşın {0} seni Pyro'nu yeniden ateşlemeye çağırıyor!
 Pyro'nun dostu seni çağırıyor!
@@ -73287,30 +73509,30 @@ Paylaş
 Solo Oyun
 Başla
 Takım Oyunu
-Flame Grenades, Super Energizers, and FGL-24 will appear in Clock Tower.
-Fiery Clock Tower
-Discounted Strange Weapons at Vending Machines!
-Strange Weapon Discount
-Discounted Storm Weapons at Vending Machines!
-Storm Weapon Discount
-More coin piles will appear on the ground
-Coin Rain
-More coins, gold-tier weapons, and Coin Jars will appear in Sentosa
-Gold Rush
-Most of the vehicles become Horses, giddy-up!
-Wild West
-Discounted new weapons at Vending Machines!
-New Weapon Discount
-More SMGs, shotguns and melee weapons will appear in Peak
-Peak Mania
-Start the match with 500 coins
-Rich Start
+Saat Kulesi'nde Alev El Bombaları, Süper Güç Vericiler ve FGL-24 ortaya çıkacak.
+Alevli Saat Kulesi
+Otomat İndirimi! Tuhaf Silahları daha ucuza al!
+Tuhaf Silah İndirimi
+Otomat İndirimi! Fırtına Silahlarını daha ucuza al!
+Fırtına Silahı İndirimi
+Yerde daha fazla jeton yığını ortaya çıkacak
+Jeton Yağmuru
+Sentosa'da daha fazla jeton, altın seviye silah ve Para Kavanozu ortaya çıkacak.
+Altına Hücum
+Araçların çoğu Ata dönüşecek. Deh!
+Vahşi Batı
+Otomat İndirimi! Yeni silahları daha ucuza al!
+Yeni Silah İndirimi
+Doruk'ta daha fazla SMG, pompalı tüfek ve yakın dövüş silahı ortaya çıkacak
+Doruk Çılgınlığı
+Maça 500 jetonla başla
+Zengin Başlangıç
 Oluşturuldu
 Tuhaf görüntüleri ele geçir, yok olup özel etkinlik malzemeleri bırakmalarını sağla
 Tuhaf Görüntü
 Yeni tuhaf görüntü yakalandı
-Restore {0}% armor durability
-Gain {0} temporary Shield Points
+Zırh dayanıklılığını %{0} yenile
+Geçici olarak {0} Kalkan Puanı kazan
 Görülmemiş
 Saklı Taraf ortaya çıktı
 İfşa Maskeleri ve Tuhaf Silahlar EÇ Mağazası'nda mevcut
@@ -73365,20 +73587,80 @@ Başarıyla Bağlandı
 Firefig alındı
 Firefig Göster
 Başarıyla Bağlandı. Firefig maçtan sonra çıkarılacak.
+Sharingan: Kontrol
+Dokuz Kuyruklu Etkinliği
+Ninjutsu Eşyaları
+Ye
+Sharingan: Kontrol yakalandı
+Sharingan: Kontrol yakalanıyor
+İptal
+Onayla
+Bir alan seçmek için sürükle
+Bir patlama bölgesi seç
+Kullanınca haritayı aç ve Dokuz Kuyruklu'nun Kuyruklu Canavar Bombası'nı bırakacağı bölgeyi seç.
+Sharingan: Kontrol
+Bu alanı seçemezsin
+Sharingan: Kontrol alındı
+Atlamak için herhangi bir yere dokun
+Sharingan: Kontrol belirdi
+Dokuz Kuyrukl'nun saldırısını kontrol et
+Ninjutsu, ninja araçları ve Dokuz Kuyruklu'nun patlamasını yöneten Sharingan: Kontrol belirecek
+Dokuz Kuyruklu Etkinliği
+Ninja Akademisi
+8 Trigram Dönüşünü kullanır
+8 Trigram Dönüşünü kullanıyor
+8 Trigram Dönüşü tarafından geri savruldu
+8 Trigram Dönüşü Geri Savurması
+Düşman geri savruldu
+İleri atılır ve fiziksel hasarı engelleyen ve düşmanları geri savuran bir çakra kalkanı oluşturur
+8 Trigram Dönüşü
+Kendini korumak ve düşmanları geri savurmak için ileri atılır ve bir çakra kalkanı oluşturur
+Gizli Yaprak Köyü
+Dokuz Kuyruklu uçağa saldıracak!
+Vurulmuş Uçak
+Dokuz Kuyruklu’nun Vuruşu etrafa enkaz saçtı.
+Dokuz Kuyruklu'nun Vuruşu
+Dokuz Kuyruklu cephanelikleri havaya uçurdu!
+Patlamış Cephanelikler
+Hasar verildi
+Tehlike Bölgesi
+Kuyruklu Canavar Bombası düşüyor
+Evlere girip siper al!
+Dokuz Kuyruklu bu alana saldırıyor!
+Ichiraku Ramen Dükkanı
+Takviye alındı
+Sallan
+Salıncak
 Işık yükselsin. (Kullanıcı, kabine teçhizat, Altın veya Fişler gibi gizli hediyeler yerleştirebilir. Hediyeler 10 oyuncu için geçerlidir.)
 Parlak Alev
 TV Korkusu
 İkizler
+Gölge Klon Tekniği
+Rasengan Şarjı
+Yumruk Tokuşturma!
 Fırtına Kralı
 Fırtına Ekibi
 Ekran mı, şaka mı? (Kullanıcı, kabine teçhizat, Altın veya Fişler gibi gizli hediyeler koyabilir. Hediyeler 10 oyuncu için geçerlidir.)
 Ekran Terörü
 Görülmemiş Çerçeve
+NARUTO SHIPPUDEN Çerçevesi
 Fırtına Arenası Çerçevesi
 Kızıl Aksaklıklar Çıkartması
 Boşluk Adam Çıkartması
 Kırmızı Yağmurluk Çıkartması
 Pelerinli Dehşet Çıkartması
+Naruto Çıkartması
+Sakura Çıkartması
+Kakashi Çıkartması
+Sasuke Çıkartması
+Jiraiya Çıkartması
+Rock Lee Çıkartması
+Hinata Çıkartması
+Orochimaru Çıkartması
+Deidara Çıkartması
+Minato Çıkartması
+Itachi Çıkartması
+Tsunade Çıkartması
 Kozmik Hükümdar Çıkartması
 FFWS Şampiyon Çıkartması
 Dikey Tırmanıcı kullanırken optimize edilmiş görünüm için kamerayı otomatik döndür
@@ -73397,13 +73679,13 @@ Almak için web etkinliğindeki görevleri tamamla
 As Yönetici
 Daha önce Dokuz Kuyruklu'nun Vuruşu veya Efsane Ninja Sınavları'na katıldıysan, geri dönen ninjalar için özel unvanı almak üzere tekrar düzenlenen Dokuz Kuyruklu'nun Vuruşu etkinliğine katıl!
 Görülmemiş Albümünde kayıtları topla, koleksiyon hedeflerine ulaş ve ödülleri kap!
-Görülmemiş Görüldü
+O Seni Tanıyor
 İndir
 İndiriliyor
 Kuşan
 Kıyafet kuşanıldı
 Tekrar Dene
-Wardrobe
+Dolap
 1. Üretim Diyarı harita kapak görselleri artık 20:9 en boy oranına standartlaştırıldı.\n2. Özelleştirilmiş özellikler için adlandırma kuralları iyileştirildi. Özelleştirilmiş bir özellik oluştururken veya yeniden adlandırırken, sistem geçersiz karakterleri ve desteklenmeyen kodlama formatlarını kontrol edecektir. Gereksinimleri karşılamayan adlar kaydedilemez ve oyuncular bunları değiştirmeye ve tekrar denemeye yönlendirilecektir. Eski bir haritayı açarken, kaydederken veya yayınlarken, oyuncular ayrıca geçersiz karakterler içeren özelleştirilmiş özellikleri çözmeye yönlendirilecektir.\n3. Özelleştirilmiş harita yükleme ekranında görselleri ve metni özelleştirme desteği eklendi.\n4. Bir haritayı tamamladıktan sonra, oyuncular artık oluşturucunun bilgilerini doğrudan sonuç ekranında görüntüleyebilir, ayrıca oluşturucuyu takip edebilir veya takibi bırakabilir.\n5. Üretim Diyarı harita detayları sayfası, harita bilgileri, oynanış ve etkileşimli özelliklerin daha net bir sunumunu sağlamak için tamamen optimize edildi. Haritanın tahmini eşleştirme zorluğu eklendi ve popülerlik, olumlu derecelendirme ve oynama oturumu sayısı gibi bilgilerin gösterimi iyileştirildi. Oyuncular ayrıca oluşturucu bilgilerini görüntüleyebilir, oluşturucuları takip edebilir, haritaları paylaşabilir ve Harita Kodunu kopyalayabilir.\n\nDaha güçlü özellikler geliştirilme aşamasında, takipte kalın!
 Platform
 1111 Şans Kutusu 1
@@ -73441,6 +73723,10 @@ Korku Kutusu
 İkilem Kutusu
 Bir Şarj Bozan Çılgın Tavşan almak için aç
 Şarj Bozan Çılgın Tavşan Yağma Kutusu
+FFWS Sandığı (Avatar)
+FFWS Sandığı (Tişört)
+Free Fire x Shopee Sandığı
+Free Fire x Shopee Premium Sandık
 Silah Seçim Kutusu 1
 Silah Seçim Kutusu 2
 Silah Seçim Kutusu 3
@@ -73520,6 +73806,9 @@ Evrensel Çark Fişi
 Evrensel Çark Fişi
 Evrensel Çark Fişi
 2026 Free Fire x BLUE LOCK
+2026 Free Fire x NARUTO SHIPPUDEN
+2026 Free Fire x Ben 10
+Ben 10 Özel Jetonu
 Siyah Maske
 Mavi Maske
 Kızıl Maske
@@ -73530,20 +73819,25 @@ Turuncu Yıldırım
 Kozmik Komet Jetonu
 [S0] hedefine [fs=22][b][803A41]{0}[/b][-][/fs] kez daha ulaşarak al
 {0} almak için
-[S0] hedefine [fs=22][b][803A41]{0}[/b][-][/fs] kez ulaş
+Almak için [S0] hedefine [fs=22][b][803A41]{0}[/b][-][/fs] kez ulaş
 {1}/{0} içinde yayınlanacak
 \n{1}/{0} içinde yayınlanacak
 EÇ modunda görüntülemek ve varsayılan unvanı değiştirmek için kuşan
 Her EÇ turunda MVP olunduğunda göster
 Oyuncu Bilgisi üzerinden gör ve kuşan
-MVP Unvanı
-MVP Unvanı - Derece 2027
+MVP İşareti
+MVP İşareti - Derece 2027
 Kullanım süresi yığılabilir
 Kullanım dönemi
 EÇ MVP Panosu
 EÇ MVP Tablosu - Derece 2027
 Kasadan kuşanılabilen bir MVP Panosu. EÇ modunun her turunda MVP unvanını elde ettiğinde göstermek için kuşan.
+Hinata
 Derece Hedeflerine Git
+Ben Tennyson
+Şanslı Kız
+Gwen Tennyson
+BEN 10
 Meteor Desteği geliyor
 Meteor Desteği indi
 Hile yapan oyuncunun adı
@@ -73592,19 +73886,26 @@ Dinozor Fosili (Maske)
 Pelerinli Dehşet (Maske)
 Baykuş Maskesi
 Akrep Maskesi
+Gri Madde Maskesi
+Vilgax Maskesi
 Pelerinli Dehşet (Alt)
+Ben 10 Fişi
 Alev Dinozoru (Maske)
 Akademi Tatlısı (Maske)
 Kızıl Aksaklıklar (Maske)
+Kakashi'nin ANBU Maskesi
+Hinata Başlık
 Akrep Zehri (Maske)
 Maskeli Tavşan (Maske)
 Ay Kahramanı (Maske)
+Şanslı Kız Maskesi
 Kozmik İmparatoriçe (Alt)
 Kedisever (Alt)
 Magma Anka (Alt)
 Alev Dinozoru (Alt)
 Akademi Tatlısı (Alt)
 Kızıl Aksaklıklar (Alt)
+Hinata Alt
 Muz Ninjası (Alt)
 Dişi Aslan İçgüdüsü (Alt)
 Baykuş Korucu (Alt)
@@ -73612,6 +73913,8 @@ Akrep Zehri (Alt)
 Maskeli Tavşan (Alt)
 Hayalet Gelin (Alt)
 Ay Kahramanı (Alt)
+Şanslı Kız Alt
+Gwen Tennyson Alt
 Kozmik İmparatoriçe (Başlık)
 Kedisever (Başlık)
 Magma Anka (Başlık)
@@ -73625,6 +73928,7 @@ Maskeli Tavşan (Başlık)
 Hayalet Gelin (Başlık)
 Ay Kahramanı (Başlık)
 Kozmik İmparatoriçe (Yüz Boyası)
+Gaara'nın Dövmesi
 Dişi Aslan İçgüdüsü (Yüz Boyası)
 Hayalet Gelin (Yüz Boyası)
 Kozmik İmparatoriçe (Ayakkabı)
@@ -73633,6 +73937,7 @@ Magma Anka (Ayakkabı)
 Alev Dinozoru (Ayakkabı)
 Akademi Tatlısı (Ayakkabı)
 Kızıl Aksaklıklar (Ayakkabı)
+Hinata Ayakkabı
 Muz Ninjası (Ayakkabı)
 Dişi Aslan İçgüdüsü (Ayakkabı)
 Baykuş Korucu (Ayakkabı)
@@ -73640,12 +73945,15 @@ Akrep Zehri (Ayakkabı)
 Maskeli Tavşan (Ayakkabı)
 Hayalet Gelin (Ayakkabı)
 Ay Kahramanı (Ayakkabı)
+Şanslı Kız Ayakkabı
+Gwen Tennyson Ayakkabı
 Kozmik İmparatoriçe (Üst)
 Kedisever (Üst)
 Magma Anka (Üst)
 Alev Dinozoru (Üst)
 Akademi Tatlısı (Üst)
 Kızıl Aksaklıklar (Üst)
+Hinata Üst
 Muz Ninjası (Üst)
 Dişi Aslan İçgüdüsü (Üst)
 Baykuş Korucu (Üst)
@@ -73653,6 +73961,8 @@ Akrep Zehri (Üst)
 Maskeli Tavşan (Üst)
 Hayalet Gelin (Üst)
 Ay Kahramanı (Üst)
+Şanslı Kız Üst
+Gwen Tennyson Üst
 Pelerinli Dehşet (Başlık)
 Fırtına Arenası (Başlık)
 Akademi Yıldızları (Yüz Boyası)
@@ -73690,6 +74000,7 @@ Maskeli Tilki (Alt)
 Hayalet Kovboy (Alt)
 MAMA (Alt)
 Güneş Kahramanı (Alt)
+Ben Tennyson Alt
 Kozmik Hükümdar (Başlık)
 Red Bull (Başlık)
 Kedicik Bakıcısı (Başlık)
@@ -73720,6 +74031,7 @@ Maskeli Tilki (Ayakkabı)
 Hayalet Kovboy (Ayakkabı)
 MAMA (Ayakkabı)
 Güneş Kahramanı (Ayakkabı)
+Ben Tennyson Ayakkabı
 Kozmik Hükümdar (Üst)
 Red Bull (Üst)
 Kedicik Bakıcısı (Üst)
@@ -73739,22 +74051,64 @@ Maskeli Tilki (Üst)
 Hayalet Kovboy (Üst)
 MAMA (Üst)
 Güneş Kahramanı (Üst)
+Ben Tennyson Üst
 Görülmemiş Ses Paketi
+Naruto Ses Paketi
+Sasuke Ses Paketi
+Sakura Ses Paketi
+Kakashi Ses Paketi
+Jiraiya Ses Paketi
+Hinata Ses Paketi
 Fırtına Arenası Ses Paketi
 Pro Kışkırtmalar Ses Paketi
 Mirzapur Ses Paketi 1
 Mirzapur Ses Paketi 2
+Hoş Geldin FFI Ses Paketi
+Ne?! Ses Paketi 1
+Ne?! Ses Paketi 2
 Ölülerin Günü 2026 Ses Paketi
 Görülmemiş Ses Paketi
+Naruto Ses Paketi
+Sasuke Ses Paketi
+Sakura Ses Paketi
+Kakashi Ses Paketi
+Jiraiya Ses Paketi
+Hinata Ses Paketi
 Fırtına Arenası Ses Paketi
 Pro Kışkırtmalar Ses Paketi
 Mirzapur Ses Paketi 1
 Mirzapur Ses Paketi 2
+Hoş Geldin FFI Ses Paketi
+Ne?! Ses Paketi 1
+Ne?! Ses Paketi 2
 Ölülerin Günü 2026 Ses Paketi
 Şşş... dinle!
 Maskeni tak!
 Bir oyun... oynamak istiyorum
 Kim o?
+Daha arkadaşını bile kurtaramıyorsan nasıl Hokage olacaksın?
+Sonumuz birlikte olacak, Sasuke.
+Hayalim Hokage olmak!
+Çünkü biz arkadaşız!
+Rasengan!
+Gölge Klonu Tekniği!
+Kaybettim.
+Kaybeden ninja.
+Yıldırımla birlikte kaybol!
+Amaterasu!
+Hahahahaha!
+Ha!
+Sanırım sonunda o ikisine yetiştim!
+Bu sefer hepiniz beni arkamdan izleyeceksiniz!
+Selam! Günaydın millet! Bugün hayat yolunda biraz kayboldum...
+Arkadaşlarına değer vermeyenler çöpten farksızdır!
+Arkadaşlarımı kimseye yedirmem!
+Geri dönemeyeceğime bahse gir.
+Asla pes etmeyeceğim! Vermem gereken asıl karar bu!
+Kuyudaki kurbağa engin denizde hayatta kalamaz.
+Çünkü... Naruto’dan gerçekten çok hoşlanıyorum!
+Burada kendi isteğimle duruyorum.
+Sözümden asla dönmem... bu benim ninja yolum!
 Karanlık boşluk arenaya çöküyor!
 Fırtına'nın içinden, Booyah'a!
 BEN fırtınayım!
@@ -73776,6 +74130,18 @@ Kırmızı çiçek, mavi çiçek, Munna Bhaiya güzel
 Bu harikaydı, patron
 Bu şey vahşi! Tüm sistemi sarsıyor.
 Evet, yani, hemen düşünmedik ama düşüneceğiz.
+Hindistan'a Zafer
+Önünde saygıyla eğiliyorum, Anavatanım
+Doğu ya da Batı, Hindistan en iyisi!
+Yalnızca gerçek galip gelir.
+Ciddi misin? Arabamı çarptın, özür dilemek veya hasara bakmak için durmadın bile ve sonra da basıp gittin?İnanılmaz!
+Bu 'ne, ne'ler de neyin nesi?
+Özür bile yok!
+İnanamıyorum! Bu ne şimdi... Şu günümüz insanları!
+Sakiiiiin
+Ne?!
+Ah-do-su-sa-sai?
+Bana mı diyorsun?
 Seni küçük canavar!
 Benim gibi acı çek!
 Ekibim nerede?
@@ -73786,7 +74152,34 @@ Mırmır Terlikler
 Pelerinli Dehşet (Ayakkabı)
 Kavun Ayakkabılar
 2026 FFWS Şampiyonu (Üst)
+FFWS 2026 Paradox Gaming Forması
+FFWS 2026 PIRATE ESPORTS Forması
+FFWS 2026 TEAM INFINITY Forması
+FFWS 2026 BTR Forması
+FFWS 2026 ONIC Forması
+FFWS 2026 RRQ Forması
+FFWS 2026 RESSURECTION Forması
+FFWS 2026 TAG Forması
+FFWS 2026 TSG Forması
+FFWS 2026 LYON Forması
+FFWS 2026 XPROJEKT Forması
+FFWS 2026 HORAA Forması
+FFWS 2026 Total Winner Forması
+FFWS 2026 AG Global Forması
+FFWS 2026 BRU Forması
+FFWS 2026 Stellar Esports Forması
+FFWS 2026 GOW Esports Forması
+FFWS 2026 P Esports Forması
+FFWS 2026 FLASH Forması
+FFWS 2026 Blue Cheese Forması
+FFWS 2026 Gun Dynasty Forması
+FFWS 2026 Fluxo Forması
+FFWS 2026 LOS Forması
+FFWS 2026 LOUD Forması
 Pelerinli Dehşet (Üst)
+Ben 10 Jetonu
+Gizli Yaprak Jetonu
+Gizli Yaprak Özel Jetonu
 Onur Düellosu
 Neredeyse
 Daha çok çalış
@@ -73815,6 +74208,8 @@ Haklama/Nakavt Bilgisi
 Cyberpunk Filtresi
 Skeç Filtresi
 Altın Çağ Filtresi
+Özelleştirilmiş ifade grubu
+Özelleştirilmiş Hızlı Mesajlar
 Emoji grubunun kilidi henüz açılmadı. Lütfen önce maç dışında alın.
 Piksel Filtresi
 RGB Ayrımı Filtresi
@@ -73972,6 +74367,2338 @@ Sonar El Bombası
 Pozisyon Sonar El Bombası ile tespit edildi.
 Güvenli Bölge Yakınlık Uyarısı
 Yeniden ateşleme süresini azaltmak için Dereceli oyna
+Koleksiyonu Ziyaret Et
+Toplam Yükseltme İlerlemesi
+Elmas Satın Alma Güncellemesi
+Değerli oyuncumuz,\nSon Elmas satın alımınızın %100 Çaylak Bonusu için uygunluk gereksinimlerini karşılamadığını lütfen unutmayın. Bu nedenle, %100 bonus uygulanmadı ve ilgili satın alma aşaması için standart Elmas miktarı hesabınıza yüklendi.\n%100 Çaylak Bonusu yalnızca 14 günden daha kısa süre önce oluşturulmuş hesaplar için geçerlidir ve satın alma işlemi oyun hesabınızla aynı sunucuda yapılmalıdır.\nBu satın alma işlemiyle ilgili herhangi bir sorunuz varsa, yardım için Oyuncu Destek Ekibimizle iletişime geçin.\nAnlayışınız için teşekkür ederiz.
+Yıl Sonu Şenlikleri
+Etkinlik sona erdi. Kazandığın ancak almadığın dönüm noktası ödülleri bu postaya eklendi. Lütfen ödülleri topla.
+Alınmamış Etkinlik Ödülleri
+Cadılar Bayramı
+Holi
+Khmer Yeni Yılı
+Sipariş İşleniyor\n
+Sipariş yoğunluğu nedeniyle siparişinizin işleme alınması normalden uzun sürebilir. Sabrınız için teşekkür ederiz.
+Dostun 💑%s seninle takım olmak istiyor! Booyah seni bekliyor!
+Dost 👩‍❤️‍💋‍👩 Takım Daveti
+Yeniden Birleşme Günü
+Şafak Aegis
+İlkbahar 2027
+Yaz Tatili
+Büyük Ödül kazanıldı! Tüm dönüm noktası ödülleri verildi!
+Büyük Ödül alındı! Kilitli kalan tüm dönüm noktası ödülleri verildi!
+Büyük Ödülü kazandığında tüm dönüm noktası ödülleri otomatik olarak verilir\n
+Kış Diyarı 2027
+Düzenli aralıklarla ekstra hasar veren güçlendirilmiş buz mermileri ateşler. Bu silahla bir düşmanı yere serdiğinde onu buz heykeline dönüştürür. Donmuş düşman elendiğinde heykel patlayarak yakındaki düşmanlara hasar verir.
+Klasik
+Donuk
+MAC10
+Yılın Üreticisi Kazananı
+Yılın Üreticisi Yıldızı
+Özel Üretici Onuru
+Global Efsane Üretici
+CIS
+LATAM
+MY
+NA
+SSA
+2026
+2028
+Konum erişimi devre dışı. Sistem ayarlarından oyunda etkinleştirmek için "Ayarlar"a dokunun.
+Konum erişimi devre dışı. Oyun için etkinleştirmek için Ayarlar > Gizlilik ve Güvenlik > Konum Hizmetleri'ne gidin.
+Ayarlar
+Sürüm uyumsuz. Odaya girilemedi.
+Sevgili İçerik Üreticisi,\nBu yılın İçerik Üreticisi Ödülü'nü kazandığın için tebrikler! Free Fire'a yaptığın olağanüstü katkılar için teşekkür ederiz. Ödülün verildi ve şu şekillerde kullanılabilir:\nÖdül Görünümü: Profil ayarlarından görüntüleyebilir veya değiştirebilirsin.\nProfil: Profil düzenleme ekranında bir yuvaya tak.\nGeçerlilik: Kalıcı.\nYaratıcılığın ve desteğin için teşekkür ederiz. Daha harika içerikler üretmeni sabırsızlıkla bekliyoruz!
+Sevgili İçerik Üreticisi,\nBu yılın İçerik Üreticisi Ödülü'nü kazandığın için tebrikler! Free Fire'a yaptığın olağanüstü katkılar için teşekkür ederiz. Ödülün verildi ve şu şekillerde kullanılabilir:\nÖdül Görünümü: Profil ayarlarından görüntüleyebilir veya değiştirebilirsin.\nProfil: Profil düzenleme ekranında bir yuvaya tak.\nGeçerlilik: Verildiği tarihten itibaren 365 gün.\nYaratıcılığın ve desteğin için teşekkür ederiz. Daha harika içerikler üretmeni sabırsızlıkla bekliyoruz!
+İçerik Üreticisi Ödül Bildirimi
+Diriltme Kartı alındı
+Diriltme Çağrısı
+Donmuş Kale
+Ele geçirme başarılı
+Yönetici {0} üzerine [ffe400]Yıldırım Saldırısı[-] çağırdı
+Görev başarısız. Hedef diğer oyuncular tarafından haklandı.
+Ödül Avı'nda Hayatta Kal
+Yönetici {0} hedefine [ffe400]{1}[-] uyguladı ({2} dk sürüyor)
+Yönetici {0} hedefine [ffe400]{1}[-] takviyesi uyguladı (tüm maç boyunca sürer)
+Yönetici, {0} için [ffe400]{1}[-] düşürdü
+Yönetici [ffe400]{1}[-] ile {0} hedefini ödüllendirdi
+Yönetici her oyuncuya [ffe400]{0}[-] verdi
+Yönetici, {0} hedefine [ffe400]{1}[-] Dönüşümünü uyguladı ({2} dk sürer)
+Yönetici tüm oyunculardan Dönüşüm etkilerini kaldırdı
+{0}:
+Derece Puanı cezası yok
+Ben {0}. Benimle dilediğin gibi sohbet edebilirsin! Ne kadar uzun süre hayatta kalırsan, ödüllerin de o kadar iyi olur.
+Ben {0}. Hadi bu maçta biraz eğlenelim!
+Derece Puanı cezası yok. Hadi gidelim!
+Bunu nasıl oynamak istersin? Beni bilgilendir!
+Av başladı! Hedefi bul ve ikramiyeyi kap!
+Peşimdeler! Sıkıysa yakala!
+Sıradaki sürpriz yolda!
+Oyun Yöneticisi
+Maç başladıktan sonra açılır
+[ffe400]Etki Aktif: {0}[-]
+[ffe400]Devam ediyor: {0}[-]
+Hayatta olan tüm oyunculara 1 Yıldırım Saldırısı çağırılsın mı?
+[ffe400]Rastgele oyunculara[-] {0} verilsin mi?
+Tüm oyunculardan Dönüşüm efektleri kaldırılsın mı?
+Ön ayarı sil?
+Ben Resmî bir yöneticiyim. Bu maçta oynanışı değiştireceğim!
+Yönetici Girişi
+{0} konumuna in
+Rastgele bir konuma in
+Yönetici Çılgınlığı Ödül İadesi
+({0}) Maçı esnasında gönderdiğin bazı ödüller teslim edilemedi. {1} tarafına iade edildi.\n(Bu durum, alıcının takımında boş yer varsa, bir oyuncu maçı erken terk ederse veya bir oyuncu çevresel hasar nedeniyle elenirse yaşanabilir.)
+Yönetici Çılgınlığı Telafisi
+({0}) Maçındaki bir yöneticiden{1} aldın. Bu kozmetik eşyaya zaten sahip olduğun için telafi olarak {2} alacaksın.
+Zaten ayrıldığın bir maça katılamazsın
+Yönetici zaten bu maçta
+Aktif etkinliklerin durumunu görmek için dokun
+Etkinlik İlerlemesi
+Dönüşümü İptal Et
+Ödül Seçimi
+Elmaslar ve Görünümler:
+Ödüller: {0}/2
+{0} boyunca avlandım, ama hayatta kaldım ve ödülümü kazandım!
+Dönüştü! Şimdi dev miyim, yoksa küçük mü?
+Yönetici {0} ödüllü bir Av başlattı. Neredeyse aldım!
+Başıma {0} ödül konmuştu ve neredeyse ödülü kazanıyordum!
+Gök Dalışı - Kılıç Yağmuru (7 Gün)
+Çanta - Fena Kartopu  (7 Gün)
+Gök Tahtası - Fena Kartopu (7 Gün)
+Yönetici maçta
+Yönetici Çılgınlığı Bonusu
+Yüksek değerli nadir bir ganimet ele geçirdi!
+Serbest Kamera
+Temel
+Av görevi devam ediyor. Başka bir görev başlatılamaz.
+UID bulunamadı
+Maç bulunamadı
+Yönetici Çılgınlığı'nı Paylaş
+Kaydettiğiniz ödül seçimi artık geçerli değil. Lütfen yeniden bir ödül seçin.
+Oyuncunun mevcut modunda katılım desteklenmiyor.
+Yönetici izinlerine sahip değilsin.
+Oyuncu eşleştirme yapıyor
+Katılınamıyor. Hile önleme sistemi tarafından engellendi.
+Bir yönetici zaten katıldı
+Oyuncu özel bir maçta
+Oylama zaten devam ediyor. Başka bir tane başlatılamaz.
+Oyuncunun derecesi çok düşük.
+Hata nedeniyle katılınamıyor.
+Bu aşamada maça katılamazsın\n
+{0} indiriliyor...
+Yeterince ödül yok
+Ödül seçilemedi. Lütfen daha sonra tekrar dene.
+Bakım nedeniyle geçici olarak devre dışı.
+Oyuncunun yere serilme, güçlendirilme veya avlanma gibi en fazla 3 mevcut durumunu gösterir
+Kaydedilmiş ön ayar sınırına ulaşıldı
+Kaydedilemedi. Lütfen daha sonra tekrar dene.
+Görünür durumdayken izleyemezsiniz
+İşlem başarıyla tamamlandı
+Bu ön ayar şu anda kullanılamıyor
+Başarıyla kaydedildi
+Ön ayar zaten mevcut\n
+Bu oyuncuyu seçemezsin\n
+Ödül avının hedefi sensin! {0} kazanmak için hayatta kal.
+[ffe400]Hayatta kaldın[-]! {0} alabilirsin.
+{0} alabilirsin\n
+Haklandın. Ödül Avı başarısız oldu.
+[ffe400]{0}[-] çevresel hasar nedeniyle elendi. Ödül Avı başarısız oldu.
+Şu anlık etkinlik yok
+Çevresel Haklanma
+{0}, hayatta kalan tüm oyuncular arasında eşit olarak paylaştırılacak
+Yönetici canlı sohbeti devre dışı bıraktı.
+Eşleştirme
+Yönetici Ödülleri
+Şu An Maçta
+Yere serilmiş hedef seçilemez\n
+Başka bir ödül avı zaten aktif.
+Oyuncu çevrimdışı.
+Yönetici, {0}'a [ffe400]{1}[-] Dönüşümünü uyguladı (tüm maç boyunca sürer)
+Dönüşüm efektleri tüm oyunculardan kaldırıldı
+Devam eden maç yok
+Yönetici Çılgınlığı için kaynaklar
+Daha fazla görmek için dokun
+[ffe400]{0}[-] Malzemeleri
+Gönderen: {0}
+Yönetici tüm oyunculara Dönüşüm uyguladı ({0} dk sürer)!
+Yönetici katıldı! Çılgınlık başlasın!
+Yüksek değerli ödül avı başlatıldı!
+Yöneticiyi avlama zamanı!
+Yönetici savaş alanına giriyor!
+Yöneticiden herkes için bir hediye!
+Özel oda ön ayarı paylaşıyorum.
+Başlamak için [fs=36][b][ffe400]{0}[/b][-][/fs] oyuncu daha gerekiyor
+Bu ön ayar zaten mevcut
+Maks. özel ön ayar sayısına ulaşıldı. Lütfen önce bazılarını silin.
+Paylaşılan ön ayardan oluşturulan ön ayar
+Ön ayarı kullanmak için tara
+Odaya katılmak için tara
+Bu paylaşılan içerikten yeni bir ön ayar oluşturulsun mu?
+Bu ön ayar henüz kaydedilmedi. Şimdi kaydedilsin mi?
+Paylaşılan içerik artık mevcut değil
+[ffe400]{0}[-], [ffe400]{1}[-] olarak değiştirildi
+{0} değiştirildi
+Ön Ayarı Kaydet
+Etiket çok uzun
+Özel Ön Ayarlar [FFBA00]{0}[-]/{1}
+Kaydet ve Uygula
+Bu ön ayar mevcut odada kullanılıyor ve silinemez
+Silah Kısıtlamaları
+Karakter Yetenekleri
+Oda Sahibi
+Bir isim gir
+Ön Ayar İsmi
+Ön Ayar İsmi Girin
+Etiket Seç
+En fazla 3 etiket seç veya gir
+Özel etiket girmek için dokun ({0} karaktere kadar)
+Önerilen Etiketler
+Bu ön ayarı sil?
+Bu isim zaten mevcut bir etiket tarafından kullanılıyor
+Ön Ayarı Sil
+Yeni ön ayar olarak kaydet
+İsim zaten mevcut bir ön ayar tarafından kullanılıyor
+Bir dahaki sefere bu odayı oda ön ayarlarından hızlıca yeniden oluşturabilirsin.
+Maks. özel ön ayar sayısına ulaşıldı.
+Yeniden İsimlendir
+Sil
+Son zamanlarda {0} arkadaş tarafından kullanıldı
+Bu ön ayarı sil?
+Arkadaşlar tarafından kullanılıyor
+Tüm Mikrofonlar Açık
+Pompalı Tüfekler
+2v2
+4v4
+6v6
+{0} Tur
+Yasaklama/Seçim
+Özel Mağaza
+Takım Savaşı
+{0} karaktere izin verilir
+Sadece seçili karakterler kullanılabilir
+Yasaklandı
+Seçilen karakterler kullanılamaz
+Karakterler
+Bu karakter, odanın karakter kısıtlamaları nedeniyle seçilemez.
+Seçtiğin karaktere izin verilmiyor
+Belirtilen karakterler ve yetenekler bu odada kullanılabilir
+Belirtilen karakterler ve yetenekler bu odada yasaklandı
+Tüm karakterleri izinli
+Tüm karakterler yasaklandı
+{0} karakter yasaklandı
+Kısıtlamalar
+[fs=36][b][ffe400]{0}[/b][-][/fs] Yasaklandı
+Karakter Kısıtlamaları
+İzin Ver
+Yasakla
+Özel
+Tümünü Yasakla
+Bir karakter veya yetenek adı gir
+Silah Görünümü Özelliklerini Devre Dışı Bırak\n
+Yasaklandı
+Kısıtlama yok
+Engelleme Ayarlarına git
+Ayarlara git
+{0} zaten seçili. {1}'i seçmek önceki seçimleri temizleyecektir. Devam edilsin mi?
+Karakterleri Seç
+Bu maçta hangi yeteneklerin seçileceğini veya yasaklanacağını seç
+İzinli
+Görmek için dokun
+ffe400]{0}[-] Kurucu tarafından etkinleştirildi
+Oda sahibi [ffe400]{0}[-] seçeneğini devre dışı bıraktı\n
+Kurucu [ffe400]{0}[-] olarak değişti\n
+Takım/Oda İsteklerini Engelle\n
+Genel Ayarlar
+Malzemeler
+Savaş
+Çevre
+Oda yok. Bir tane oluştur!
+Takma ad silinsin mi?
+Referans paketindeki takma ad {0}
+Komut dosyasından takma ad
+Takma Ad Yöneticisi
+Özel Takma Ad
+Özel Demet
+Kavşak Türü
+Demet
+Bu demet silinsin mi?
+Demeti Düzenle
+Demet Ögesi
+En az bir öge içermelidir.
+Veri depolamadan demet
+Referans paketinden demet {0}
+Komut dosyasından demet
+Demet Yöneticisi
+Birleşim Türü
+Yeni bir koleksiyon türü. Özel bir kaldırma animasyonuna sahip olmak için Kasada kuşan.
+İyileşirken özel bir poza sahip olmak için bunu kuşan.
+Sağlık Kiti Kullan (Şafak Öncesi)
+Maçta özel bir düşme pozuna sahip olmak için bunu kuşan.
+Düşme Pozu (Şafak Öncesi)
+Takım arkadaşlarını kaldırırken özel bir poza sahip olmak için bunu kuşan.
+Varsayılan - Özel Ayağa Kaldırma Pozu Yok\n
+Takım arkadaşlarını kaldırırken özel bir poza sahip olmak için bunu kuşan.
+Ayağa Kaldırma (Şafak Öncesi)
+Yalıçapkını - Şafak Delen
+Çanta - Yıldız Suyu Jölesi
+Çanta - Yumruk Eldivenleri
+Çanta - Küllü Ritim
+Çanta - Renk Tüpleri
+Çanta - Hain Kartopu
+Çanta - Yıldız Yağmuru Festivali
+Çanta - Şehir Vektörü
+Çanta - Yeni Çağ
+Çanta - Google Play Buzlu Miço
+Çanta - Şafak Tacı
+Çanta - Bağlılık Yemini
+EÇ-Dereceli Temel Kahraman Sancağı
+EÇ-Dereceli Kıdemli Kahraman Sancağı
+CS-Dereceli Premium Kahraman Sancağı
+EÇ-Dereceli Temel Usta Sancağı
+CS-Dereceli Kıdemli Usta Sancağı
+EÇ-Dereceli Premium Usta Sancağı
+BR-Dereceli Temel Kahraman Sancağı
+BR-Dereceli Kıdemli Kahraman Sancağı
+BR-Dereceli Premium Kahraman Sancağı
+BR-Dereceli Temel Usta Sancağı
+BR-Dereceli Kıdemli Usta Sancağı
+BR-Dereceli Premium Usta Sancağı
+Yıldızl Hidro Sancağı
+Kedi gücü! Sancağı
+Vahşi Doğan Sancağı
+Tarz Üretim Sancağı
+Renk Cümbüşü Sancağı
+Grafiti Kelly Sancağı
+Grafiti Alvaro Sancağı
+Koş Kelly Koş Sancağı
+Şafak Öncesi Sancağı
+Frey'in Sancağı
+Mega Chamoy Sancağı
+Beyzbol Sopası - Yıldız Suyu Sarmalı
+Beyzbol Sopası - Kartopu Parçalayıcı
+Beyzbol Sopası - Kriket Kükremesi
+Beyzbol Sopası - Altıların Kralı
+Beyzbol Sopası - Gül Goncası
+Baloncuk Süresi
+Kemik Ritmi
+Bum Bum
+Dans Grubu
+Yıldız Kuzey Işığı
+Yıldız Lambası
+Rozet Göster
+Onur Kalkanı
+Özgüven Yumruğu
+Bıçakla Kayma
+Kaykay Partisi
+On Yıllık Atış
+Kalp Dansı
+Kırmızı Cepler
+Sakinle
+Aceleyle
+PARAFAL - Yumruk Kedi
+Son Vuruş - Taç Harekatı
+Son Vuruş - Şafak Hükmü
+Yıldız Darbesi
+Yumruk - Şafak Başkaldırısı
+Muhafız Duvar - Yumruk Kedi
+Muhafız Duvar - Snickers
+Muhafız Duvar - Kriket Kalesi
+Muhafız Duvar - Lala'nın Gelişi
+Muhafız Duvar - Haydut Zincirleri
+Muhafız Duvar - Yıldız Yağmuru Galası
+Muhafız Duvar - Yeni Çağ
+Muhafız Duvar - Google Play Buzlu Çiti
+Muhafız Duvar - Şafak Hakimiyeti
+Muhafız Duvar - Şafak Yaratıcısı
+Muhafız Duvar - Bağlılığın Kucağı
+Muhafız Duvar - İlkbahar Yaprakları
+El Bombası - Yıldız Suyu Prizması
+El Bombası - Yumruk Patlaması
+El Bombası - Küllü Çekirdek
+El Bombası - Renk Sıçraması
+Yıldızlı Havai Fişekler
+Şafak Hesaplaşması
+EÇ-Dereceli Temel Kahraman Avatarı
+EÇ-Dereceli Kıdemli Kahraman Avatarı
+EÇ-Dereceli Premium Kahraman Avatarı
+EÇ-Dereceli Temel Usta Avatarı
+EÇ-Dereceli Kıdemli Usta Avatarı
+EÇ-Dereceli Premium Usta Avatarı
+BR-Dereceli Temel Kahraman Avatarı
+BR-Dereceli Kıdemli Kahraman Avatarı
+BR-Dereceli Premium Kahraman Avatarı
+BR-Dereceli Temel Usta Avatarı
+BR-Dereceli Kıdemli Usta Avatarı
+BR-Dereceli Premium Usta Avatarı
+Yıldız Hidro Avatarı
+Kedi gücü! Avatarı
+Vahşi Doğan Avatarı
+Tarz Üretim Avatarı
+Renk Cümbüşü Avatarı
+Grafiti Kelly Avatarı
+Grafiti Alvaro Avatarı
+Koş Kelly Koş Avatarı
+Şafak Öncesi Avatarı
+Frey Avatarı
+Balon Kafalı Frey
+Mega Chamoy Avatarı
+At - Haydut Akıncı
+At - Yıldız Yağmuru Bineği
+At - Karlı Şafak
+Katana - İşlenmiş Yıldız Yağmuru
+Katana - Şafak Çizgisi
+Ayağa Kaldır
+Özel bir ayağa kaldırma animasyonuna sahip olmak için Kasada kuşan.
+Savaş Kartı - Şafak Kılıcı
+Yağma Kutusu - Yıldız Suyu Laboratuvar Kiti
+Yağma Kutusu - Küllü Ateş
+Yağma Kutusu - Küllü Yıkıcı
+Yağma Kutusu - Sivrisinek Sarmalı
+Yağma Kutusu - Kriket Kükreyişi
+Yağma Kutusu - Çakal Bakışı
+Yağma Kutusu - Yıldız Yağmuru Karahindibası
+Yağma Kutusu - Yeni Çağ
+Yağma Kutusu - Google Play Donmuş Hediye
+Yağma Kutusu - Şafak Bıçağı
+Yağma Kutusu - Beyaz Kesim Tavuk
+M1014 - Yeni Çağ
+M1887 - Yıldız Yağmuru Parıltısı
+Woodpecker - Şafak Yaratıcısı
+M24 - Alevli Bağlılık
+M249 - Haydut Vekil
+Pala - Küllü Kabza
+Pala - Alevli Bağlılık
+MAG-7 - Yıldız Yağmuru Gecesi
+Gök Dalışı - Kılıç Yağmuru
+Free Fire x NARUTO SHIPPUDEN Bölüm 2 iş birliği müziği
+Pain Tema Müziği
+Yıldız Yağmuru Festivali tema şarkısı
+Yıldız Yağmuru Festivali
+Ela e Ele
+Free Fire: Koş Kelly Koş tema şarkısı
+Hangi Taraf
+2026 Kış Diyarı tema şarkısı
+Şafak Öncesi
+Vale Vale lobi müziği
+Vale Vale Lobi Müziği
+Tava - Böcek Öldürücü
+Paraşüt - Yıldız Yağmuru Festivali
+Paraşüt - Şehir Vektörü
+Paraşüt - Yeni Çağ
+Paraşüt - Google Play Süzülüşü
+Paraşüt - Şafak Öncesi
+Yoldaş Görünümü: Buzlu Ejdercik
+On Yıllık Şan
+Bizon - On Yıllık Zafer
+Bizon görünümünü geliştirmek için kullanılan malzeme. Etkinliklerde elde edebilir veya Mağazadan satın alabilirsin.
+On Yıllık Şan Jetonu
+Kalkan Tabancası - Haydut Vekil
+Tırpan - Yumruk Pençesi
+Tırpan - Haydut Biçen
+Tırpan - Yeni Çağ
+Tırpan - Şafak Hilali
+Gök Tahtası - Yıldız Suyu Virtüözü
+Gök Tahtası - Yıldız Suyu DNA'sı
+Gök Tahtası - Yumruk Kedi
+Gök Tahtası - Yumruk Kaykay
+Gök Tahtası - Küllü Ateş Patlaması
+Gök Tahtası - Şeytani Kar Topu
+Gök Tahtası - Kayan Yıldız
+Gök Tahtası - Yeni Çağ
+SPAS12 - Yıldız Suyu Virtüözü
+Thompson - Renk Patlaması
+Şafak Görünüm Değiştirici
+USP-2 - Küllü Yıkıcı
+Vektör - Şehir Drifti
+Cip - Küllü Yıkıcı
+Motosiklet - Yumruk Kedi
+Motosiklet  - Altın Çakal
+Motosiklet  - Yıldız Yağmuru Işıltısı
+Spor Araba - Zafer Çağı
+Spor Araba - İlkbahar Esintisi
+Kamyonet - Şafak Öncesi
+Tuk Tuk - Yıldız Suyu Virtüözü
+VSS - Alevli Bağlılık
+Yakın dövüş ses efektleri
+Renk Patlaması setinden rastgele bir silah görünümü (Thompson) almak için aç\n
+Renk Patlaması (Thompson) Silah Yağma Kutusu
+Haydut Vekil setinden rastgele bir silah görünümü (Shield Gun) almak için aç.
+Haydut Vekil (Kalkan Tabancası) Silah Yağma Kutusu
+Yıldız Yağmuru Gecesi (MAG-7) Silah Yağma Kutusu
+Yıldız Yağmuru Gecesi (MAG-7) Silah Yağma Kutusu
+Alevli Bağlılık setinden rastgele bir silah görünümü (M24 + VSS) almak için aç\n
+Alevli Bağlılık (M24 + VSS) Silah Yağma Kutusu
+Bahar Çiçeği setinden rastgele bir silah görünümü (XM8) almak için aç.
+Bahar Çiçeği (XM8) Silah Yağma Kutusu
+XM8 - Bahar Çiçeği
+Yıldız Platformları haritada belirir. Kıymetli ganimetleri almak için onları etkinleştir!
+Yıldız Işığı Hediyeleri
+Rastgele eşyalar elde etmek için bir Yıldız Platformu kullan. Saat Kulesi'ndeki platformlar daha iyi ödüller verir. Zamanla daha fazla yıldız ışığı biriktikçe ödüller de iyileşir.
+Yıldız Platformu
+Savaş Heyecanı
+Yere serme veya kaldırma sonrasında hareket hızı takviyesi kazan
+Yere serme veya kaldırma sonrasında CP yenileme takviyesi kazan\n
+yere serme veya kaldırma sonrasında bir Muhafız Duvar kazan
+Yarı Can
+Bu maçta tüm oyuncuların maks. CP değeri 200'den 100'e düşürülür\n
+Silah Güçlendirmesi
+Tüm HMT'lerin zırh delme gücü artar
+Tüm taarruz tüfeklerinin zırh delme gücü artar
+Tüm pompalı tüfeklerin şarjör kapasitesi artar
+Tüm taarruz tüfeklerinde yayılım azalır
+Pompalı tüfek tutarken hareket hızı büyük ölçüde artar
+Tüm HMT'lerin atış oranı artar
+Tüm Taarruz Tüfeklerinin atış oranı artar
+Yetenek Kapma
+İkinci yeteneğin olarak, düşman takımından rastgele bir aktif yetenek kazan
+Düşman yeteneği alındı: {0}
+Atış yaparken bomba atan gelişmiş bir AK47 kazan
+Bombacı AK47
+Alınan güçlendirmeler savaş alanına girdikten sonra etkili olacak
+{0} bonus Maks. CP kazan. Kafa ebatı Maks. CP ile büyür.
+Titan
+Maks. CP arttıkça silah ve yetenek hasarı artar
+Ağır Sıklet
+{0} bonus Maks. CP kazan
+Uzatılmış Yaşam
+Oscar'ın geliştirilmiş Yetenek Kartını al
+Süper Oscar
+Haklamalardan ve yardımlardan birikim kazan. Her birikim bonus maks. CP'yi %{0} artırır.
+Kafa ebatı CP ile büyür. Haklamalar ve yardımlar birikim kazandırır; her birikim bonus maksimum CP'yi %{0} artırır.
+Tank Motoru
+Dayanıklılık Dizilimi
+Hasar
+Hasar Bonusu
+Çömelirken hareket hızını %{0} artırır\n
+Hızlı Çömelme
+Sınırsız EP ve daha hızlı EP dönüşümü kazan
+Periyodik olarak bir Muhafız Duvar kazan
+Duvar Desteği
+Hasar aldıktan sonra kısa süreli hareket hızı artışı kazan
+Acı Depar
+Muhafız Duvarlar asla tükenmez
+Sonsuz Duvarlar
+Yere serildiğinde {0} sn boyunca normal yere serilmiş durumdaki hareket hızının %{1} kadarıyla hareket eder ve {2} sn sonra veya elendiğinde patlayarak her hedefe maksimum CP'sinin %{3}'ü kadar hasar verir.
+Son Patlama
+Bir Muhafız Duvar yerleştirildikten sonra, kısa süre boyunca Muhafız Duvarın dayanıklılığı ve kullananın CP'sini yeniler.
+Nairi'nin Gücü
+Hasar aldıktan sonra {0} geçici Kalkan Puanı al
+Panik Kalkanı
+Muhafız Duvar dayanıklılığını büyük ölçüde arttırır
+Demir Duvar
+Genel Dizilim
+Düşmana kilitlendikten sonra nişanınız hedefi kaybetmez
+Deadlock Nişan Al
+Hedef alana ateş topu fırlatan özel bir Mitralyöz kazan
+Alevli Mitralyöz
+Mermi asla tükenmez
+Sınırsız Cephane
+Kenta'nın geliştirilmiş Yetenek Kartını al
+Süper Kenta
+Artan atış oranı ve daha az mermi dağılmasıyla süper ateş moduna girmek için çömel
+Çömelerek Ateş
+Kanca Silahı kazan
+Kanca Silahı
+Steffie'nin geliştirilmiş Yetenek Kartını al
+Süper Steffie
+Şu an süper ateş modunda
+Destek Dizilimi
+Çömelerek bir çalıya dönüş. ateş etmek seni insan formuna geri döndürür. Ateş etmeyi bıraktıktan sonra tekrar bir çalıya dönüşürsün.
+Sinsi Wukong
+CP
+CP Bonusu
+{0}. seviyede açılır
+Yakın dövüş silahı hasarını artır ve bir yakın dövüş silahı kazan
+Kla'nın Bağı
+Yakında bir Dans El Bombası alanı oluştur. İçindeki düşmanlar dans etmeye zorlanır.
+Dans Havuzu
+Yakın dövüş silahıyla yaptığın her haklama ve yere serme, silahın menzilini artırır
+Büyüyen Kenar
+Bir düşmanı hakladıktan sonra {0} CP doldur
+Jota'nın Gücü
+Yakın dövüş silahlarının menzilini büyük ölçüde artır
+Uzun Menzil
+Nişan Yardımı, tıpkı silahlarda olduğu gibi yakın dövüş saldırılarına da uygulanır
+Manyetik Patlama
+Yakın dövüş silahları {0} kat hasar verir. Bıçak taşırken bonus olarak {1} hareket hızı ve {2} hasar azaltma kazanırsın.
+Kılıç Ustası
+Chrono'nun geliştirilmiş Yetenek Kartını al
+Süper Chrono
+Morse'un geliştirilmiş Yetenek Kartını al
+Süper Morse
+Yakın dövüş silahlarıyla saldırırken depara izin verilir
+Filo Darbesi
+Tatsuya'nın geliştirilmiş Yetenek Kartını al
+Süper Tatsuya
+Yakın Dövüş Dizilimi
+Haklama yaptıktan sonra {0} kalıcı Kalkan Puanı al
+Galibin Kalkanı
+EÇ: Evrim
+EÇ: Evrim modu için kaynaklar
+Dönüşmüş hâldeyken hareket hızını artıran geliştirilmiş Orion Yetenek Kartını kazan
+Süper Orion
+Bir deste seçmek için dokun\n
+Yetenek Cihazları
+Hız Bonusu
+Fırlatılabilirlerin hasarını ve fırlatma mesafesini artırır\n
+Güçlü Fırlatma
+Aşırı yüksek hasar veren {0} güçlendirilmiş Donuk Flaş kazan
+Süper Donuk Flaş
+Aşırı yüksek hasar veren {0} geliştirilmiş el bombası kazan
+Süper El Bombası
+Bombacı Dizilimi
+Evrim Bonusu
+Geliştirilmiş bir VSK94 kazan; nişangahı küçük bir alana genişler ve atışların içindeki tüm düşmanları vurmanı sağlar
+Menzilli VSK94
+Maks. CP %{0} azalır ve Hasar %{1} artar
+Camdan Top
+Bir düşmanı hakladıktan sonra kısa süreli bir hareket hızı artışı kazan
+Yırtıcının Deparı
+Rin'in geliştirilmiş Yetenek Kartını al
+Süper Rin
+Keskin Nişancı Dizilimi
+Vurulan düşmanlara patlayıcı hasarı veren gelişmiş bir Winchester kazan
+Seri Atış Winchester
+[FFB300]{0}[-] saniye boyunca [FFB300]{1}%[-] zırh delme kazanır.
+Zamanla, toplamda en fazla [FFB300]{0}[-] CP yeniler.
+Yetenek bekleme süresindeyken yere serme yapıldığında, bekleme süresi anında sıfırlanır
+Zincirli Atılım
+Düşmanları yere sererek bekleme süresini sıfırlar
+[FFB300]{0}[-]saniye boyunca [FFB300]%{1}[-] zırh delme kazanır ve [FFB300]{2}[-]saniye boyunca [FFB300]{3}[-] CP/s yeniler, toplamda [FFB300]{4}[-] CP.
+Aşırı Atılım
+Yetenek kullandıktan hemen sonra zırh delme ve CP doldurma kazanır
+Tüm bir ekibin taktiksel manevralar için kullanabileceği devasa, geçici bir Donmuş Kale oluşturur.
+Donmuş Kale
+İn
+Uçuş Enerjisi MAX
+Karlı Baykuş ile uçmak için bir yükselen hava akımına git.
+Yakınlarda uçan düşmanlara dikkat et!
+Yıldız Suyu Nova Paketi
+Yumruk Fare Paketi
+Küllü Atılgan Paketi
+Renk Patlaması Paketi
+Pofuduk Kartopu Paketi
+Gölge Çakal Paketi
+Haydut İnfazcı Paketi
+Gece Yarısı Yıldız Yağmuru Paketi
+Şehir Drifti Paketi
+Ateşli Bağlılık Paketi
+Bahar Yaprakları Paketi
+Yıldız Suyu Virtüözü Paketi
+Yumruk Kedi Paketi
+Küllü Yıkıcı Paketi
+Renk Patlaması Paketi
+Donuk Kartopu Paketi
+Kriket Pençesi Paketi
+Altın Çakal Paketi
+Haydut Vekil Paketi
+Yıldız Yağmuru Yazgısı Paketi
+Şehir Vektörü Paketi
+Alevli Bağlılık Paketi
+Bahar Çiçeği Paketi
+Yıldız Yağmuru Gecesi Paketi
+Yeni Çağ Paketi
+Şafak Yaratıcısı Paketi
+Şafak Yok Edici Paketi
+Yönetmen
+Performansın otomatik olarak oynatılıp oynatılmayacağı.
+Bir performans (pfm) kaynağına referans verir ve oynatımını kontrol eder.
+Oynatılacak performans (pfm) kaynağı.
+Güvenli Bölgenin küçülmesine
+Güvenli bölgeye ilerle!
+Güvenli Bölge küçülme sürecini burada eş zamanlı takip et
+{0} Bölgesi
+Güvenli Bölge
+Başarım tamamlama ilerlemesi:
+Başarım tamamlandı
+[FFBA00]{0}[-] içerisinde bir başarım kazandım:  [FFBA00]{1}[-]. Sen de dene!
+[FFBA00]{0}[-] içerisinde[FFBA00]{1}[-] başarım kazandım! İlerleme: [FFBA00]{2}[-]
+[FFBA00]{0}[-] içerisinde bir başarım kazanmaya çalıştım: [FFBA00]{1}[-], sen de dene!
+Tamamlandı
+Tamamlanmamış
+Harita Başarımları
+Başarım Listesini Düzenle
+Harita Başarım Modülü
+Başarım Ayarları
+CSV dosyası okunamadı
+Lütfen bir CSV dosyası seç\n
+Oynanış Önerileri
+Sorun Raporu
+Diğer Geri Bildirim
+Geliştirme Önerileri
+Geri Bildirim Detayları
+Desteklenmeyen içerik. Düzenle ve tekrar dene.
+Harita İsmi
+Mümkün olduğunca ayrıntılı olun. Üretici geri bildiriminizi takdir eder.
+Göndermek için tüm alanları tamamla
+Gönderildi! Üretici geri bildirimini takdir ediyor.
+Harita Geri Bildirimi
+Geri Bildirim Türü
+Üreticilere ne düşündüğünü söyle!
+Harita güncellendi
+Harita güncellendi, lütfen kaynakları güncelleyin ve tekrar deneyin.
+Tüm başarımlar tamamlandı\n
+Tamamlanmış başarım yok\n
+Üretim Diyarı haritasındaki güncellemeler hakkında bildirimler alın.
+Üretim Diyarı Harita Bildirimleri
+Başarım Listesi
+{0} oylamayı kazandı!
+Firefig'lerini takas etmek isteyen var mı?
+Günlük limite ulaşıldı
+Takası İptal Et
+Bu takas isteği iptal edilsin mi?
+İsteği İptal Et
+İstediğin Firefig'i seç
+Bu Firefig takas edilsin mi? Sahip Olunan: {0}.
+Takas Onayı
+Takas isteğinin süresi doldu.
+Mevcut değil
+Takas etmek için yeterli Firefig yok
+Yeterince Firefig yok
+BEN
+Teklif
+Takas Onayı
+Kontrol Et
+Aranıyor
+Firefig'leri hediye etmek için seviye çok düşük\n
+Firefig Hediyesi
+Misafir hesaplar Firefig'leri hediye edemez veya takas edemez
+Bugün zaten beğenildi\n
+Beğeni Geçmişi
+Başarıyla beğenildi
+Toplam Alınan Beğeni
+Ziyaret edilebilecek arkadaş yok
+Görüntülenecek Firefig yok\n
+Bu Firefig görüntülenemiyor
+Takas iptal edildi
+Bu kanal kapatıldı. Takas artık mevcut değil.
+Lütfen takası onaylayın
+Firefig takası yapmak için seviye çok düşük
+Takas başka biri tarafından kabul edildi
+Başka bir takım Bölge Çekirdeği Hava Desteği'ni ele geçirdi. Güvenli Bölge değişikliklerini izle.
+Bölge Çekirdeği Hava Desteği'ni ele geçirerek bir sonraki Güvenli Bölgeyi ortaya çıkar. Sonraki bölgeler onun etrafında daralır.
+Bölge Çekirdeği Hava Desteği {0}s içinde kapanacak.
+Bölge Çekirdeği Hava Desteği
+Bir sonraki Güvenli Bölge
+Ele geçirme başarılı! Sonraki Güvenli Bölge belirlendi, Sv. 5 Zırh alındı ve takım arkadaşları diriltildi.
+Başarıyla ele geçirildi. Gelecekteki Güvenli Bölgeler, Bölge Çekirdeği Hava Desteği'nin etrafında daralacak.
+Yükseltilebilir silahlar ve diriltme yok
+Yükseltilebilir silah özellikleri, mevcut rastgele etkinlik nedeniyle devre dışı
+Bu diriltme özelliği, mevcut etkinlik nedeniyle devre dışı
+Bu özellik, mevcut rastgele etkinlik nedeniyle devre dışı.
+Rastgele Etkinlik Kısıtlamaları
+Klasik Kurallar
+Maç başlangıcı diriltmesi sona erdi. Bu maçta başka diriltme yok.
+Diriltme Yok
+Yükseltilebilir Silahlar Yok
+Maç başlangıcı diriltmesi mevcut
+Yüksek düşüş sonrası inişte daha hızlı toparlan
+Yumuşak İniş
+Haritada daha fazla araç. Tüm oyuncular araç güçlendirmeleri kazanır.
+Araç kullanma hızın [FFB300]{0}%[-] artar. Araçtayken [FFB300]{1}%[-] daha az hasar alır ve düşmanların seni hedef alması zorlaşır. Nitro Desteği takılıyken araç kullanma hızın [FFB300]{2}%[-] artar ve araçtayken [FFB300]{3}%[-] daha az hasar alırsın.
+Misha burada!
+Düşmanları haklayarak, bir limite kadar biriken kalıcı SP kazan. Birikimler, haklandığında sıfırlanır.
+Her haklama [FFB300]{0} kalıcı Kalkan Puanı[-] kazandırır, en fazla [FFB300]{1} Kalkan Puanı[-]. Hat Trick yeteneği kuşanıldığında, her haklama için [FFB300]{2} kalıcı Kalkan Puanı[-] kazanılır, en fazla [FFB300]{3} Kalkan Puanı[-]. Elendiğinde sıfırlanır.
+Luqueta Geldi!
+Satın alım başarısız oldu. Lütfen tekrar dene.
+Yeterince para yok
+Sv.
+Maks.
+İçinde yükselir
+1. Etkinlik süresince, zamanında alınmayan tamamlanmış görevlerden kazanılan jeton ödülleri otomatik olarak kaydedilecektir.\n2. Etkinliğe girildiğinde kaydedilen tüm jetonlar tek seferde alınabilir.\n3. En fazla {0} jeton kaydedilebilir. Bu limitin üzerindeki jetonlar geri alınamaz.
+Kaydedilen Jeton Limiti: {0}
+[S0]x{0} kaydedildi, hemen al!
+Alınmamış Jetonlar
+Yıldız Yağmuru Festivali etkinliklerine katıl ve tonlarca ödül kazan!
+Yıldız Yağmuru Festivali
+[f1debe]Kalan jetonlar:[-] [ffc048]{0}[-]
+Otomatik ateşlenen kayan yıldızlar...
+Erken Çık
+Şimdi çıkılsın ve ateşlenen kayan yıldızların skoru sayılsın mı? Kullanılmayan ateşlemeler jeton olarak iade edilecek.
+Şimdi çıkılsın mı? Kullanılmayan atışlar jeton olarak iade edilecek.
+x{0}
+Puan Çarpanı
++{0}
+Tur Skoru
+Nişan almak için basılı tut ve sürükle
+Kayan yıldızı ateşlemek için bırak
+1. Etkinlik sırasında günlük görevleri tamamlayarak jeton kazan. Mini oyuna katılmak için jetonları harca.\n2. Kayan yıldızı hedeflemek için basılı tut ve sürükle, sonra fırlatmak için bırak.\n3. Farklı yıldızlara isabet etmek farklı puanlar ve efektler verir. Kayan yıldız sektikçe puan kazanmaya devam eder ve son skoru ekranın altına düştüğünde hesaplanır.
+Kural
+Ücretsiz Ödüller!
+Yıldız Yağmuru Festivali
+OTOMATİK
+Otomatik olarak kayan yıldızlar ateşler ve animasyonları hızlandırır
+Günlük Giriş
+Günlük Görevler
+Yıldız Yağmuru Paketi
+Yıldız Yağmuru M1887
+Yıldız Işığı Yolculuğu
+Bedava Ödüller Kazan!
+İlk Fırlatma Ücretsiz
+Ateşle x{0}
+Yıldız Yağmuru Festivali
+Etkinlik Skoru
+[f1debe]Bugün kalan jetonlar:[-] [fs=26][ffc048]{0}[-][/fs]
+[f1debe]Girişler:[-] [fs=30][ffc048]{0}[-][/fs][f1debe]/{1} gün[-]
+Yıldız Yağmuru Festivali'nin yeni rastgele etkinlikleri Battle Royale'de başladı. Hemen katıl ve dene!
+Rastgele Etkinlikler
+Deniz Feneri Yakalama
+Detaylar
+{0} Vuruş
+Süperstar!
+Yeni Rekor!
+S
+SS
+SSS
+Skor: {0}
+[f1debe]Bölgedeki oyuncuların[-] [fs=42][ffc048]{0}%[-][/fs] [f1debe]kısmını geçtin![-]
+Toplam Ateşlemeler
+Kayan Yıldız Sonuçları
+Genel Bakış
+Oyundan Çık
+Ücretsiz Fırlatma
+Yıldızlar gece gökyüzünü doldurur, ve deniz feneri aydınlanmayı bekler. Yıldızları toplamak için bir yolculuğa çık!
+[B1B1B1]Seninle takımlaşırken kazanılan en çok Altın Madalya sayısı: [-][ffba00]{0}[-]
+[ffba00]En İyi Puan:[-] Sezonun en iyi puanı olan [ffba00]{0}[-] değerine ulaştın.
+[ffba00]En Uzun Altın Madalya Serisi:[-] Üst üste [ffba00]{0}[-] Altın Madalya kazandın.
+Altın Şampiyon
+[FFBA00]Ödüller açıldı[-]
+Derece 2027
+Derece Yılı Skoru
+{0}'da açılır
+Büyük Usta
+Büyük Usta Amblemi
+Kahraman
+Kahraman Amblemi
+Kahraman derecesine ulaşarak bir Kahraman Amblemi elde et.
+Usta derecesine ulaşarak bir Usta Amblemi elde et.
+Büyük Usta derecesine ulaşarak Büyük Usta elde et.
+S{0} itibariyle amblem kazan
+Usta
+Usta Amblemi
+Amblemler
+Amblemler Güncellendi
+Üç derecenin her birinde kazanılan Amblemler, derece geçmişinizi daha iyi sergilemek için ayrı ayrı sayılır
+Yıllık Derece Paketi
+Derece Paketi depolama limitine ulaşıldı. {0} fazla paketler otomatik olarak açıldı.
+Haftalık limit: {0}/{1}
+Depolama limitine ulaşıldı. Paket kazanmak için mevcut paketleri aç.
+Açıldı: [FFBA00]{0}[-][x1][S0][-]
+Açıldı: [FFBA00]{0}[-][x1][S0][-], [FFBA00]{1}[-][x1][S1][-]
+Açıldı: [FFBA00]{0}[-][x1][S0][-], [FFBA00]{1}[-][x1][S1][-], [FFBA00]{2}[-][x1][S2][-]
+Derece Yılı, yıl boyunca BR-Dereceli ve EÇ-Dereceli derecelerini takip eder.\nKahraman seviyesine ulaşmak Derece Yılı Skorunu 1 artırırken, Usta seviyesine ulaşmak 2 artırır. İlgili unvanı kazanmak için {0} veya {1} puana ulaş.
+Depo limitine ulaşıldı. {0} fazla paketler otomatik açıldı.
+Depolama limitine ulaşıldı. Dereceli maçlardan paket kazanmaya devam etmek için mevcut olanları aç.
+Derece Paketi depolama limitine ulaşıldı. Dereceli maçlardan paket kazanmaya devam etmek için mevcut olanları aç.
+Haftalık limite ulaşıldı: {0}/{1}
+Nadir Derece Paketi
+Dereceli oynayarak Derece Paketleri kazan ve Yıllık Ödül kazanma şansı için onları aç.
+Derece Yılı Geçmişi artık burada.
+[x1][S0][-]{0} Kilidini Aç
+{0} kilidini aç
+[FFBA00]{0}[-] paket açılıyor
+[FFBA00]{0}[-] Derece Paketinde Yıllık Ödül garanti.
+[FFBA00]{0}[-]/{1}
+Derece Paketleri [x1][S0][-] [x1][S1][-] veya [x1][S2][-] olarak yükseltilme şansına sahip.
+Tüm Ödülleri Gör
+Yıllık Ödül seçiliyor
+Rastgele ödüller ve Yıllık Ödül kazanma şansı için Derece Paketlerini aç.
+DERECE ŞÖVALYESİ 2027
+DERECE KRALI 2027
+Bu unvanı kazanmak için 2027'de Derece Yılı Skorunu 10'a çıkar.
+Bu unvanı kazanmak için 2027'de Derece Yılı Skorunu 18'e çıkar.
+Bu özellik adı otomatik kayıt adlandırma gereksinimlerini karşılamıyor. Lütfen yeniden adlandırın.
+Otomatik kaydetme etkinleştirildikten sonra özellik adı veya komut dosyası adı değiştirilemez.
+Otomatik kaydetme etkin olduğunda, özellik adları yalnızca harf, sayı ve alt çizgi içerebilir ve sayı ile başlayamaz. Ayrılmış anahtar sözcüklere izin verilmez.
+Özellik adları ayrılmış anahtar sözcükler olamaz.
+Tümünü Temizle
+Bu özellikler kalıcı olarak silinecek, yine de devam edilsin mi?
+Dekoratif bir eşya. Free Bahçe'de kullan!
+Google Play Bahçe Arabası
+Dekoratif bir eşya. Free Bahçe'de kullan!
+Google Play Su Çarkı
+Sunucu odası sınırına ulaşıldı (veri depolama). Lütfen daha sonra tekrar deneyin.
+Silinen Özellikler
+Silme Zamanı
+Kanal Kodu
+Kanal Kod Tablosu
+Dekoratif bir eşya. Free Bahçe'de kullan!
+Üretim Diyarı - Google Play Buzlu Çiti
+Dekoratif bir eşya. Free Bahçe'de kullan!
+Üretim Diyarı - Google Play Hediye Kutusu
+Dekoratif bir eşya. Free Bahçe'de kullan!
+Üretim Diyarı - Google Play Paraşütü
+Dekoratif bir eşya. Free Bahçe'de kullan!
+Üretim Diyarı - Google Play Minik Miço Heykeli
+Parlayan kristaller ve çok renkli ışık şeritleriyle süslenmiş beyaz ahşap çit.
+Kulübe Çiti
+Kulübeni bir seviye yükseltir. Free Bahçe'de kullan!
+Kulübe Yükseltme Kartı
+Bahçendeki tüm bitkileri anında büyütür. Free Bahçe'de kullan!
+Anında Büyütme Kartı
+Üretim başarısız olursa dekorasyonunu korur. Free Bahçe'de kullan!
+Bahçe Koruma Kartı
+Yükseltilebilen bir kulübe. Free Bahçe'de inşa et!
+Kulübe
+Bu harita koruma altında, lütfen Üretim Diyarı ekibiyle iletişime geçin.
+Henüz silinmiş özellik yok
+Özellik kurtarıldı.
+Dekoratif bir eşya. Free Bahçe'de kullan!
+Google Play Çardağı
+Kodu Kullan
+Kod Kullanım Tablosu
+Kurtar
+Silinen özellikleri geri yükle\n
+Yinelenen özellik adı, kurtarma başarısız oldu.
+Tür mevcut değil, geri yükleme başarısız oldu
+Bu özelliğin komut dosyası adı zaten mevcut, lütfen değiştirin.
+Debug verilerini ayarla\n
+Dekoratif bir eşya. Free Bahçe'de kullan!
+Kardan Adam
+Dekoratif bir eşya. Free Bahçe'de kullan!
+Rüzgâr Çanı
+Dekoratif bir eşya. Free Bahçe'de kullan!
+Sokak Lambası
+Dekoratif bir eşya. Free Bahçe'de kullan!
+Lamba
+Dekoratif bir eşya. Free Bahçe'de kullan!
+Taş Yığını
+Dekoratif bir eşya. Free Bahçe'de kullan!
+Su Kuyusu
+Dekoratif bir eşya. Free Bahçe'de kullan!
+Ahşap Bank
+Çok fazla istekte bulunuldu. Lütfen daha sonra tekrar deneyin.
+Mevcut Kullanım Sayısı
+Kanal Kodları, üçüncü taraf kanallara kod sağlamak için kullanılır. Kullanılmamış bir kod, API aracılığıyla veritabanından alınarak oyuncuya verilir. Kullanımı üçüncü taraf platform tarafından gerçekleştirilir.
+Ödül kodları, oyun içi ödülleri almak için kullanılır ve API üzerinden doğrulanır. Topluluk etkinlikleri, kanal promosyonları ve benzeri senaryolar için uygundur.
+Üretici Merkezi
+Kanal Kodu Tablosu Ayarları
+Listeyi Düzenle
+Lütfen önce modülü etkinleştirin.
+Veri Depolama Modülüne Git
+Ayarlar mevcut değil
+Henüz tablo yok. Lütfen tablo oluşturmak için Veri Depolama modülüne gidin.
+Kod Kullanım Tablosu Ayarları
+Lütfen bir hediye kodu tablosu dosyası seçin\n
+Dekoratif bir eşya. Free Bahçe'de kullan!
+Google Play Salıncak Sandalye
+Botu Boşta Olarak Ayarla
+Varsayılan botun kontrolünü ele al ve boşta pozunu ayarla.
+Hedef.
+Poz
+Poz.
+Durum.
+Botu Konuma Taşı
+Kontrol edilen varsayılan Bot'u mevcut pozunu koruyarak hedef konuma taşı, vardığında bu pozda tutmaya devam et.
+Hedef.
+Konum.
+Durum.
+Bot Yeteneğini Kullan
+Kuşanılmış Nero veya Ryden yeteneğini belirtilen dünya koordinatlarında kullan, ya da mevcut hareketi kesmeden Ryden yeteneğini yeniden kullan.
+Hedef.
+Yetenek
+Yetenek
+Yetenek Eylemi
+Yetenek Eylemi.
+Konum.
+Durum.
+Bot Ağacını Sıfırla
+CP'yi yenilemeden veya görünümü değiştirmeden mevcut aşamanın varsayılan davranış ağacına sıfırla.
+Hedef.
+Durum.
+A
+Alfa kanalı değeri, 0 ile 255 arasında değişir. 0 değeri tam saydamlığı, 255 ise tam opaklığı ifade eder.
+Çarpıştırıcısı Olmayan Arayüzü Dahil Et
+Çarpıştırıcısı olmayan arayüz ögelerinin dahil edilip edilmeyeceği. doğruysa, tüm görünür arayüz ögeleri kontrol edilir; yanlışsa yalnızca çarpıştırıcısı olan (etkileşimli arayüz ögeleri) kontrol edilir.
+Kameradaki Pikselin Rengini Al
+Belirtilen ekran koordinatlarında oyuncunun o anda kontrol ettiği kameranın işlediği rengi getirir. Bu işlem asenkrondur; sonuç, çağrıdan sonraki karede döndürülür.
+Ekran Konumu
+Ekranın pozisyonu.
+Belirtilen ekran koordinatlarında, şu anda kontrol edilen kamera tarafından oluşturulan renk, çağrıdan sonraki karede asenkron olarak döndürülür. Okuma başarısız olursa saydam siyah (0) döndürür.
+Otomatik Depolama Değerini Doğrula
+Kaydetme işlemini gerçekleştirmeden, yalnızca mevcut özellik değerinin otomatik olarak kaydedilip kaydedilemeyeceğini kontrol eder.
+Doğrulanacak mevcut özellik değeri.
+Hediye Kodunu Asenkron Olarak Oluştur
+Belirtilen hediye kodu listesinden belirtilen hesaba asenkron olarak bir hediye kodu tanımla.
+Hediye kodunu alan oyuncunun Hesap ID'si, ondalık uint64 dizgesi olarak temsil edilir.
+Hediye Kodu Listesi Adı
+Hediye kodu listesinin adı.
+Hediye Kodu
+Arka uç tarafından döndürülen hediye kodu. Stokta kod bulunmadığında döndürülen sabit değer, arka uç sözleşmesinde tanımlanır.
+Hediye kodunun oluşturulma durumu.
+Hediye Kodunu Asenkron Olarak Kullan
+Belirtilen hesap için hediye kodunu asenkron olarak kullanır ve ait olduğu hediye kodu tablosunun adını ve kullanım durumunu döndürür.
+Hediye kodunu kullanan oyuncu hesabının benzersiz tanımlayıcısı.
+Hediye Kodu
+Kullanılacak hediye kodu.
+Hediye Kodu Listesi Adı
+Arka uç tarafından döndürülen hediye kodu listesinin adı.
+Bu hediye kodu işleminin durumu.
+Parçacık Yay
+Hedef parçacık yayıcısının mevcut yapılandırmasını kullanarak, kalan kapasitesiyle sınırlı olacak şekilde belirtilen sayıda parçacık yayar. Otomatik yayım hızı çarpanından etkilenmez ve oynatma durumunu değiştirmez. Kaynak hazır değilse istek daha sonra yayımlanmak üzere kuyruğa alınmaz.
+Parçacık Yayıcı
+Parçacıklar bileşenine sahip hedef özel nesne.
+Bu istek için üretilecek mutlak sayı. Değer 0 veya daha küçükse herhangi bir üretim gerçekleşmez.
+Başarım İlerlemesini Al
+Belirtilen başarım için mevcut oyuncunun ilerlemesini sorgular. Aynı yazara ait harita kodlarında sorguları destekler ve sorgu sonuçlarını döndürür.
+Hedef oyuncunun Hesap ID'si.
+Hedef başarımın ait olduğu harita kodu.
+Başarım Etiketi Anahtarı
+Başarım etiketi anahtarı. Bir haritadaki her anahtar benzersiz olmalıdır.
+Mevcut İlerleme
+Mevcut başarım ilerlemesi.
+Durum kodu.
+Başarım İlerlemesini Ayarla
+Belirtilen başarım için mevcut oyuncunun ilerlemesini ayarlar. Aynı yazara ait savaş alanı kodlarında sorguları destekler ve sorgu sonuçlarını döndürür.
+Hedef oyuncunun Hesap ID'si.
+Hedef başarımın ait olduğu harita kodu.
+Başarım Etiketi Anahtarı
+Başarım etiketi anahtarı. Bir haritadaki her anahtar benzersiz olmalıdır.
+Hedef İlerlemesi
+Hedef başarım ilerlemesi.
+Durum kodu.
+Harita Başarımlarını Al
+Belirtilen haritadaki tüm kullanılabilir başarımlar için mevcut oyuncunun ilerleme durumunu getirir. Aynı yazara ait savaş alanı kodları arasında sorgulamayı destekler ve sorgu sonuçlarını döndürür.
+Hedef oyuncunun Hesap ID'si.
+Hedef başarımın ait olduğu harita kodu.
+Başarım Etiket Anahtarı Listesi
+Başarım etiketi anahtarı. Harita altındaki her anahtar benzersiz olmalıdır.
+Mevcut İlerleme Listesi
+Mevcut başarım ilerleme listesi.
+Durum kodu.
+Etkinliği Oyuncuya Gönder
+Noktadan noktaya özel bir etkinliktir. Oyun sunucusu (GS) tarafından gönderildiğinde yalnızca belirtilen oyuncuya iletilir. İstemcide ise sunucuya iletilmeden yerel olarak yürütülür.
+Özel etkinlik ID'si.
+Hedef
+Hedef varlık.
+Etkinlik parametreleri. BigFloat desteklenmektedir.
+Etkinliği alan oyuncu.
+Yol Üzerinde Örnekleme
+Belirtilen özel eğri yolunu normalize edilmiş yol mesafesi oranında örnekler ve örneklenen noktanın dünya uzayındaki konumunu ve dönüşünü çıktı olarak verir.
+Yol Boyunca
+Örnekleme yapılacak özel eğri yolu.
+Oran
+Yol boyunca kat edilen mesafenin toplam yol uzunluğuna oranı 0 ile 1 arasında değişir, burada 0 başlangıcı ve 1 bitişi gösterir. Bu, eğri parametresi değildir.
+Örneklenen noktanın dünya uzayındaki konumunu alan değişkenin adı.
+Örneklenen noktanın dünya uzayındaki dönüşünü alan değişkenin adı.
+Yol Boyunca Senkronize Hareket Oluştur
+Sunucu ve istemci arasında yol boyunca senkronize edilmiş hareket oluşturur. Oyun sunucusu varlığı ve oynatma zamanı referansını senkronize ederken istemci her tikte yolu örnekler.
+Hedef Varlığı
+Hedef varlık.
+Hareket yolu.
+Oynatma stili: 1 Kez, Döngü, İleri - Geri.
+Hız eğrisi: Yatay eksen normalleştirilmiş zamanı (0–1), dikey eksen ise normalleştirilmiş yol ilerlemesini (0–1) temsil eder.
+Süre
+Tek oynatma süresi, birim: ms, 0'dan büyük olmalıdır.
+Tanjant'a Doğru
+Her zaman tanjanta dönük.
+Oluşturulduktan hemen sonra oynat.
+Oluşturulan senkronize yol boyunca hareket varlığı.
+Harita Etkileşim Arayüzünü Aç\n
+Mevcut haritanın etkileşim arayüzünü açar ve arayüz kapandığında giriş düğmesinin gizlenip gizlenmeyeceğini kaydeder. Platform modülü devre dışıysa veya mevcut ortam arayüzü desteklemiyorsa hata kaydı oluşturur ve arayüzü açmadan geri döner.
+Kapalıyken Açma Düğmesini Gizle
+Etkileşim arayüzü kapatıldığında giriş butonunun da gizlenip gizlenmeyeceği. Doğruysa arayüz 0 durumuna, yanlışsa 1 durumuna geçer.
+Harita Etkileşim Arayüzünü Kapat
+Kapatma davranışını güncelleyin ve mevcut haritanın maç içi etkileşim arayüzünü kapatın. Arayüz oluşturulmamışsa, oluşturmadan kapatma davranışını kaydedin.
+Kapalıyken Açma Düğmesini Gizle
+Etkileşim arayüzü kapatıldığında giriş butonunun da gizlenip gizlenmeyeceği. Doğruysa 0. duruma, yanlışsa 1. duruma geçilir.
+Harita Etkileşim Arayüzü Beğeni Durumunu Al\n
+Yerel oyuncunun beğenisini al\n
+Harita Etkileşim Arayüzü Abonelik Durumunu Al
+Bu harita için yerel oyuncunun abonelik durumunu al.
+Harita Etkileşim Arayüzü Yorum Durumu Al
+Yerel oyuncunun mevcut harita için yorum durumunu al.
+Muhafız Duvarı Oluştur
+Belirtilen dünya koordinatlarındaki konum ve yönde, bir oyuncu veya Bot için Muhafız Duvarı oluştur. Bunu, Muhafız Duvarı eşyası tüketmeden Hedef tarafından konuşlandırılmış kabul et.
+Muhafız Duvar'ın oluşturulduğu konum.
+Dünya uzayındaki yön, sonlu, sıfır olmayan bir vektör.
+Muhafız Duvarı'nı konuşlandıran oyuncu veya bot, boş olamaz.
+Toplu Arkadaş Kıyafeti Al
+Her oyuncu bu API her maçta yalnızca bir kez çağırabilir ve her çağrıda en fazla altı arkadaş yapabilir. Başarıyla alınan sonuçlar önbelleğe alınır ve yeniden sorgulanabilir. Arkadaş olmayanlar sonuçlara dahil edilmez ve bir hata kodu döndürülür.
+Arkadaş UUID Listesi
+UUID dize listesi, en fazla 6 öğe.
+Başarılı, arkadaş değil, geçersiz UUID, sorgu boyutu sınırı aşıldı, oturum başına sorgu sınırı aşıldı ve trafik izleme tetiklendi.
+Arkadaş Kıyafet Sözlüğü
+Arkadaş UUID anahtar olarak, kıyafet listesi değer olarak.
+Arkadaş Karakter Sözlüğü
+Arkadaş UUID'yi anahtar, mevcut anahtarı değer olarak kullan.
+Arkadaş Bilgilerini Al
+Yerel hesaptaki bir arkadaşın yakınlık seviyesini ve son çevrimiçi olma zamanını asenkron olarak alır. Arkadaşa ait tüm veriler yerel olarak mevcutsa işlem hemen tamamlanabilir; ancak API asenkron kalır.
+Arkadaş UUID
+Yerel hesabın oyun arkadaşının veya platform arkadaşının hesabı, ulong account_id biçimine normalleştirilir.
+Başarılı olduğunda Hata Yok döndürür; hedefin mevcut oyuncunun arkadaşı olmadığı doğrulanırsa Arkadaş Değil; ağ hataları, zaman aşımları, yanıt alınamaması veya çalışma zamanının kullanılamaması durumlarında Genel Hata döndürür. Geçersiz UUID'ler için mevcut parametre hatasını döndürür.
+Yakınlık Puanı
+friend_intimacy_value / FriendAccountInfo.friendIntimacyValue. Başarısız olursa değerini döndürür.
+Son Çevrimiçi
+last_login_at / Son Giriş Zamanı değerindeki saniye hassasiyetli zaman damgasını kullanarak varsayılan zaman damgası yerel dize biçiminde bir Tarih-Saat oluşturun. Bunu göreli zaman dizesine dönüştürmeyin. Başarısız olursa beklenen türde geçerli bir varsayılan zaman değeri döndürün.
+JSON Kod Çözme
+Bir JSON dizgesinin kodunu çözerek komut dosyasındaki Map/List yapılarına ve ilkel değerlere dönüştürür. İç içe geçmiş yapıları destekler.
+Json
+Çözümlenebilecek JSON metni.
+Bilgi
+Kodu çözülmüş komut dosyası verisi. Başarısız olursa boş.
+Başarılı veya başarısız durum kodu.
+JSON Kodlama
+Komut dosyasındaki Map/List yapılarını ve ilkel değerleri JSON dizgesine dönüştürerek kod çözme işlemini gerçekleştirir. İç içe geçmiş yapıları destekler.
+Bilgi
+JSON olarak kodlanabilen komut dosyası verileri
+Json
+Kodlama sonucu. Başarısız olursa boş bir dize döndürür.
+Başarılı veya başarısız durum kodu.
+Json Varlığını Oku
+Kayıtlı bir JSON varlığını okuyup doğrudan erişilebilen ve değiştirilebilen Harita veya Liste gibi komut dosyası verilerine çözümleyin.
+Json Varlık Kimliği
+Okunması gereken kayıtlı Json dosyası varlığı.
+Bilgi
+Kodu çözülmüş komut dosyası verileri. Okuma veya ayrıştırma başarısız olursa boş olur.
+Tür.
+Tür.
+Oyuncu Ürün Durumunu Kontrol Et
+Hedef oyuncunun lock_region değerine göre o bölgedeki belirtilen ürünün durumunu kontrol et.
+Kilit bölgesi sorgusunun hedef oyuncusu.
+Ürün Kodu
+Durumunun kontrol edilmesi gereken ürünün kodu.
+Ürün Durumu
+Hedef oyuncunun ait olduğu bölge için hesaplanan ürün durumu.
+Aracı, oyuncuya ait özel HUD üzerinden Araç kimliğine göre al.
+Sistem Mesajı Gönder
+Belirtilen oyunculara normal veya sabitlenmiş bir sohbet sistem mesajı gönderin. Alıcı listesi boş olmamalıdır; yinelenen oyuncular mesajı yalnızca bir kez alır. Gönderim öncesi doğrulama sırasında alıcılardan herhangi biri geçersiz veya çevrim dışıysa işlemin tamamı başarısız olur. Mesaj içeriği boş olmayan, en fazla 100 Unicode karakterinden oluşan düz metin olmalıdır.
+Hedefler
+Geçerli ve çevrimiçi oyunculardan oluşan boş olmayan bir liste. Yinelenen oyuncular ayıklanır.
+100 Unicode karakterini aşmayan boş olmayan düz metin. Zengin metin ve yerelleştirme anahtarları ayrıştırılmaz.
+Mesaj Türü
+Normal mesajlar sohbet listesine eklenir. Sabitlenen mesajlar ayrı bir görüntüleme kuyruğuna eklenir.
+Görüntüleme Süresi
+Yalnızca sabitlenmiş mesajlar için gereklidir. 0'dan büyük, sonlu bir sayı olmalıdır. Zamanlayıcı, mesaj gerçekten görüntülendiğinde başlar. Bu parametre normal mesajlar için yok sayılır.
+Sohbet Hud_V2 Oluştur
+Üretim Diyarı'ndaki maç içi sohbet penceresini aç ve mevcut istemcinin sohbet mantığı varlığını döndür. Aynı maçta yinelenen çağrılar aynı varlığı yeniden kullanır. Pencere kapatıldığında özellikleri korunur; maç sona erdiğinde varlık yok edilir. Sohbet genel olarak devre dışıysa veya varlık oluşturma başarısız olursa null döndür.
+Mevcut maç boyunca yeniden kullanılan istemci tarafı sohbet varlığı. Başarısızlık durumunda boştur.
+Gövde Dizinleri
+Animasyonu duraklatılacak vücut bölümlerinin dizin listesi.
+Gövde Dizinleri
+Animasyonun geri yükleneceği vücut bölümlerinin dizin listesi.
+Gövde Dizinleri
+Animasyonun sıfırlanacağı vücut bölümlerinin dizin listesi.
+Gövde Dizinleri
+Animasyonun durdurulması gereken vücut bölümü indekslerinin listesi.
+Oyuncu Verisi Animasyonunu Kumandayla Oynat
+Oyuncu için o anda etkin olan Oyuncu Verisi silah animasyonunu oynatır. Yalnızca Oyuncu Verisi silah animasyon kumandası, oyuncunun animasyon kumandasını geçersiz kılındığında etkinleşir.
+Oyuncu Verisine ait silah animasyonunu oynatması gereken oyuncular.
+Durum
+Oynatılacak animasyonun durum adı.
+Animasyonun oynatma hızı.
+Döngü
+Animasyonun döngü türü.
+Oyuncu Verisi Animasyonunu Kumandayla Durdur
+Oyuncunun o anda etkin olan Oyuncu Verisi silah animasyonunu durdurur. Yalnızca Oyuncu Verisi silah animasyon kumandası, oyuncunun animasyon kumandasını geçersiz kılındığında etkinleşir.
+Oyuncu Verisine ait silah animasyonunu durdurması gereken oyuncu.
+Gövde Dizinleri
+Animasyon oynatımının durdurulması gereken vücut bölümü indekslerinin listesi.
+Oyuncu Verisi Animasyonunu Kumandayla Duraklat
+Oyuncunun o anda etkin olan Oyuncu Verisi silah animasyonunu duraklatır. Yalnızca Oyuncu Verisi silah animasyon kumandası, oyuncunun animasyon kumandasını geçersiz kılındığında etkinleşir.
+Oyuncu Verisine ait silah animasyonunu duraklatması gereken oyuncu.
+Gövde Dizinleri
+Animasyonu duraklatılacak vücut bölümlerinin dizin listesi.
+Kumandayla Oyuncu Verisi Animasyonunu Devam Ettir
+Oyuncunun o anda etkin olan Oyuncu Verisi silah animasyonunu devam ettirir. Yalnızca Oyuncu Verisi silah animasyon kumandası, oyuncunun animasyon kumandasını geçersiz kılındığında etkinleşir.
+Silah animasyonuna devam edilmesi gereken Oyuncu Verisine sahip oyuncu.
+Gövde Dizinleri
+Animasyon oynatımının devam ettirilmesi gereken vücut bölümü indekslerinin listesi.
+Oyuncu Verisi Animasyon Kumandasını Sıfırla
+Oyuncunun o anda etkin olan Oyuncu Verisi silah animasyon kumandasını sıfırlar. Yalnızca Oyuncu Verisi silah animasyon kumandası oyuncunun animasyon kumandasını geçersiz kıldığında etkili olur.
+Oyuncu Verisi'ndeki silah animasyon denetleyicisi sıfırlanması gereken oyuncu.
+Gövde Dizinleri
+Oyuncu Verisi silah animasyonunun sıfırlanacağı vücut bölümü indekslerinin listesi.
+Silah Varlığından Silah Ekle
+Tek tek, var olan otomatik yuva ataması veya sahne yerleştirme kurallarını kullanarak, silah varlığından silah ekle.
+Hedef oyuncu.
+Silah Varlık Kimliği
+Silah Varlık Kimliği
+Silah başarıyla eklendi. Başarısız olursa boş döner.
+Silah Varlığından Silah Oluştur\n
+Bir silah varlığından alınabilir bir eşya oluştur; her çağrıda bir silah. Eşyayı otomatik olarak bir yuvaya yerleştirmek veya sahnede oluşturmak için mevcut kuralları uygula.
+Toplanabilir eşyanın oluşturulduğu konum.
+Silah Varlık Kimliği
+Özel silahın varlık kimliği.
+Operasyon tarafından oluşturulan silah alma varlığı, veya başarısızlık durumunda boşa düşer.
+Fare Tekerleği Kaydırıldığında
+Fare tekerleğiyle tetiklenen etkinlik.
+Kaydır
+Fare tekerleği kaydırma ofseti miktarı.
+İfade Yuvaya Bırakıldığında
+İfadeyi kuşanmak için sürükle.
+İfade eşyasının ID'si.
+Yuva ID'si
+İfade çarkının yuva ID'si.
+Tür.
+Tür.
+Tür.
+Otomatik Depolama Hatası Üzerine
+Otomatik depolama doğrulaması, okuma veya yazma başarısız olduğunda tetiklenir.
+Başarısız Değer
+Otomatik depolamanın başarısız olmasına neden olan verinin anlık görüntüsü.
+Hata
+Hata sıralamasını otomatik sakla.
+Otomatik depolama işlemi başarısız olan oyuncu varlığı.
+İstemci Yüklemesi Tamamlandığında
+Geçerli istemci yüklemeyi tamamladığında tetiklenir.
+Harita Etkileşim Arayüzünün Beğeni Durumu Değişti
+Yerel oyuncunun eylemi mevcut maçta haritanın beğenilme durumunu değiştirdiğinde tetiklenir. GS yeniden bağlantı kurtarma bildirimi alındığında tetiklenmez.
+Beğenildi
+Yerel oyuncunun mevcut maçta haritayı beğenip beğenmediği.
+Harita Etkileşimi Arayüzü Abonelik Durumu Değişti
+Mevcut harita favorilere eklendiğinde ve yerel oyuncunun favori durumu başarıyla değiştiğinde tetiklenir. Yazarın takip durumundaki değişiklikler bu etkinliği tetiklemez.
+Abone olundu.
+Yerel oyuncunun bu haritaya abone olup olmadığı.
+Sahnede Herkes Uyanık
+Sahne yüklendiğinde ve sahnedeki tüm nesneler uyandığında tetiklenir.
+Harita Etkileşim Arayüzü Üzerine Yorum
+Yerel oyuncu bir haritaya yorum göndermeyi başarıyla tamamladığında tetiklenir.
+Dürbün Açıldığında
+Oyuncu nişangâhtan nişan aldığında tetiklenir.
+Dürbünle Yaklaş
+Dürbün arayüzü. Varsayılan olarak yalnızca dürbün takılabilen bir silah kuşanıldığında görüntülenir.
+Gökyüzü Kutusu Sis Karışımını Etkinleştir
+Gökyüzü kutusunun sis efektlerini destekleyip desteklemediği.
+Hedef Dokusu İşleme
+Doku konteynerinin aracı.
+Konum.
+Başarım Bulunamadı
+Başarım mevcut değil.
+Başarım Harita Kodu Bulunamadı
+Harita kodu mevcut değil.
+Başarım Oyuncusu Bulunamadı
+Oyuncu bulunamadı.
+Başarım İlerlemesi Bulunamadı
+Başarımda herhangi bir ilerleme yok.
+Başarım Haritasında Başarım Yok
+Bu harita kodunda herhangi bir başarım bulunmamaktadır.
+Başarıma Erişim Reddedildi
+Başarımlara erişmek için yeterli iznin yok.
+Başarım Modülü Devre Dışı
+Başarım modülü henüz etkinleştirilmedi.
+Başarım Devre Dışı
+Başarım devre dışı bırakıldı.
+Başarım İsteği Zaman Aşımı
+Başarım isteği zaman aşımına uğradı.
+Başarım Oranı Sınırlı
+Başarım çağrıları çok sık yapılıyor.
+Arkadaş Değil
+Hedef hesabın, yerel hesabın ne oyun arkadaşı ne de platform arkadaşı olduğunu belirtir. Arkadaşlık verileri henüz mevcut değilse veya istek başarısız olduysa bu durum kullanılmaz.
+Emisyon Sayısı Ölçeği
+Parçacık yapılandırmasında aynı anda bulunabilecek maksimum parçacık sayısına uygulanan ve yalnızca mevcut parçacık yayıcı örneğini etkileyen negatif olmayan bir çarpan. Varsayılan değer 1 olarak ayarlanmıştır.
+Yayım Oranı Ölçeği
+Parçacık yapılandırmasının saniye başına otomatik yayımına uygulanan negatif olmayan bir çarpandır. Varsayılan değeri 1'dir. Bunu 0'a ayarlamak, mevcut veya manuel olarak yayımlanmış parçacıkları etkilemeden otomatik yayımı durdurur.
+Parçacık Hız Ölçeği
+Parçacık yapılandırmasının başlangıç hızına uygulanan negatif olmayan bir çarpan. Varsayılan değer 1'dir. Yalnızca değer ayarlandıktan sonra oluşturulan parçacıkları ve elle yayılan parçacıkları etkiler.
+Otomatik Depolama Sonucu
+Otomatik kaydetme değeri doğrulaması ve başarısızlık nedeni.
+Hiçbiri
+Doğrulamayı geçti veya herhangi bir hata yok.
+DEĞER BOYUTU SINIRI AŞILDI
+Serileştirilmiş otomatik kaydetme verisi ayrı boyut sınırını aşıyor.
+DESTEKLENMEYEN VERİ TÜRÜ
+Değer veya tür otomatik kaydetmeyi desteklemiyor.
+Hediye Kodu Verilme Durumu
+Oluşturulan hediye kodunun durumu
+Başarılı
+Hediye kodu başarıyla oluşturuldu.
+Tablo Kullanılamıyor
+İlgili Hediye Kodu listesi mevcut değil.
+Çok Sık
+Hediye kodu çok sık oluşturuluyor.
+Zaman Aşımı
+Hediye kodunu kullanma işleminin süresi doldu.
+Kullanılabilir Hediye Kodu Yok
+Hediye kodu listesinde dağıtılabilecek hediye kodu yok.
+Henüz Etkin Değil
+Hediye kodu henüz etkin değil.
+Süresi doldu
+Hediye kodunun süresi doldu.
+Tanımsız Hata
+Arka uç tarafından tanımsız bir hata döndürüldü.
+Hediye Kodu Kullanım Durumu
+Hediye kodu işleminin sonuç durumu.
+Başarılı
+Hediye kodu başarıyla kullanıldı.
+Kod bulunamadı
+Hedef hediye kodu bulunamadı.
+Tanımsız Hata
+Arka uç tarafından tanımsız bir hata döndürüldü.
+Kullanım Hakkı Kalmadı
+Bu hediye kodunun kullanım hakkı kalmadı.
+Bir Kullanıcı Tarafından Kullanılıyor
+Bu kullanıcı bu hediye kodunu kullandı.
+Geçersiz Kod
+Hediye kodu geçersiz.
+Çok Sık
+Hediye kodu işlemleri çok sık yapılıyor.
+Liste mevcut değil\n
+İlgili hediye kodu mevcut değil.
+Henüz Etkin Değil
+Hediye kodu henüz etkin değil.
+Süresi doldu
+Hediye kodunun süresi doldu.
+Zaman Aşımı
+Hediye kodunu kullanma işleminin süresi doldu.
+Silah Varlık Kimliği
+Özel silah varlık kimliğini tanımlamak için kullanılır.
+UI Aracı İşleme Hedefi
+Oyuncunun HUD düzenleyicisinde düzenlediği bir HUD'ı temsil eden bir Hud 3D işleme hedef dokusu varlığı.
+Konum.
+Gerçek Zamanlı İşleme
+Gerçek zamana göre görüntülenip görüntülenmeyeceği.
+Çözünürlük.
+Çözünürlük.
+Senkronize Yol Boyunca Hareket
+Yol Boyunca Senkronize Hareket Oluştur komutuyla oluşturulan, yol boyunca senkronize edilmiş bir hareket varlığıdır. Eğri yolu, senkronize edilmiş tiklere ve bir Bézier hız eğrisine göre örneklenir.
+Hedef Varlığı
+Hedef varlık.
+Eğri yolu.
+Ara animasyonunun tarzı.
+Hız eğrisi, yalnızca nesne oluşturulurken belirtilir.
+Süre
+Tek seferlik oynatma süresi (ms), yalnızca nesne oluşturulurken belirtilir.
+Tanjant'a Doğru
+Varlığın yöneliminin her zaman yol tanjantı doğrultusunda kalıp kalmayacağı.
+Geçen sürenin yüzdesi.
+Başlangıç Tik Sayısı
+Senkronize oynatma başlangıç tiki.
+Bot Boşta Pozu
+Varsayılan Üretim Diyarı botunun boştaki pozu.
+Ayakta
+Ayakta.
+Çömelir Halde
+Çömelir Halde.
+Yüzüstü.
+Bot Yetenek Eylemi
+Varsayılan Üretim Diyarı botunun yetenek eylemi.
+Kullan
+Kullan
+Yeniden Kullan
+Yeniden kullan
+Bot Kontrol Durumu
+Üretim Diyarı'nın varsayılan bot kontrol durumu
+Başarılı
+Başarılı.
+Geçersiz Hedef
+Hedef geçersiz.
+Yol Kullanılamıyor\n
+Yol kullanılamamaktadır.
+Yeniden kullanılacak hedef yok
+Yeteneği yeniden kullanmak için hedef yok.
+Ağaç Kullanılamıyor
+Davranış ağacı kullanılamıyor.
+Desteklenmeyen Hedef
+Hedef desteklenmiyor.
+Hedef Kullanılamıyor
+Hedef mevcut değil.
+Geçersiz Argüman
+Argüman geçersiz.
+Desteklenmeyen Yetenek Eylemi
+Yetenek eylemi desteklenmiyor
+Yetenek Kuşanılmadı
+Yetenek kuşanılmadı.
+Yetenek Hazır Değil
+Yetenek hazır değil.
+Durum Engellendi
+Durum engellendi.
+Meşgul
+Meşgul.
+Json Varlık Kimliği
+Üretim Diyarı Stüdyosu projesindeki kayıtlı json dosyası varlığı.
+Koleksiyon Türü
+Koleksiyon türünü belirten sıralama.
+Kıyafet
+Kıyafet.
+İfade
+İfade.
+Silah Görünümü
+Silah görünümü.
+Sistem Mesajı Türü
+Üretim Diyarı maç-içi sistem mesajlarının görüntülenme türü.
+Normal Sohbet
+Sistem mesajlarını sohbet mesajı listesinde göster.
+Sabitlenen Sohbet
+Ögeleri, mesaj listesine eklemeden sohbet penceresinin sabitlenmiş alanında sırayla göster.
+Sohbet Hud'u
+İstemci tarafında yerel, oturum içi bir sohbet mantığı varlığıdır. Mevcut oturum boyunca yeniden kullanılır ve sohbet penceresi kapatıldıktan sonra da korunur.
+Özel Çıkartma Sekmesi Listesi
+Sosyal modülün varsayılan Sohbet Çıkartmaları Sekme Listesinin derin kopyası olarak başlatılır. Her sekme; ID, Sekme Adı, Sekme Simgesi, Sekme Adı Yerelleştirme Anahtarı ve Sohbet Çıkartması Öğe Listesi alanlarını içeren bir sözlüktür. Her çıkartma öğesi, Çıkartma ID'si ve Kaynak Adı içerir. JSON kodlama ve JSON çözme işlemlerini destekler. Yeniden atandığında yeni değeri doğrular ve geçerliyse özel içeriğe hemen geçer. Boş bir liste içeriği temizler; geçersiz veriler önceki değeri değiştirmez.
+Özel Hızlı Mesaj Listesi
+Sosyal modülün varsayılan Hızlı Sohbet Mesaj Ögeleri Listesinin derin kopyası olarak başlatılır. Ögeler olarak: ID, İçerik ve Yerelleştirme Anahtarı içeren sözlükler kullanır. JSON kodlama ve JSON çözmeyi destekler. Yeniden atandığında yeni değeri doğrular ve geçerliyse hemen özel içeriğe geçer. Boş liste içeriği temizler; geçersiz veriler önceki değeri değiştirmez.
+İfade ID'si
+İfade öge ID'si. Öge seçici, kullanılabilir ifadeleri bir tablodan dinamik olarak yükler.
+İfade ID Listesi
+Oyuncunun hesabına ait ifadeleri temsil eden İfade ID'lerinin listesi.
+Aracın hız güçlendirmesini kullanmasına izin ver.
+Araç güçlendirmesinin bekleme süresi.
+Güçlendirmenin süresi.
+Güçlendirme sırasındaki maksimum hız.
+Güçlendirme sona erdiğinde yavaşlama süresi.
+Güçlendirmenin yavaşlaması sırasındaki maksimum hız.
+Toplama İkonu
+Özel silah görünümü geçersiz kılma etkinleştirildiğinde, sürüklenebilir çanta öğesi için gösterilen silah ikonu ve toplama listesindeki silah ikonu değiştirilir. Özel ikon boş veya geçersizse orijinal ikon kullanılır.
+Ateşleme Sesi Döngüde Mi
+Özel görünüm geçersiz kılma etkinleştirildiğinde ve ateş etme ses efekti varlığı geçerliyse, özel ateş etme sesinin döngüye girip girmeyeceğini belirler. Varsayılan olarak devre dışıdır; ses her atışta bir kez çalar.
+Oynama Süresi (ms)
+Ay Kovalamacası
+Yelpaze şeklindeki menzil içindeki bağlantısız düşmanları kısa süreliğine ifşa eder ve onları hakladıktan sonra ekstra CP doldurma sağlar.
+Güneş Yankısı
+Bir düşmana bağlıyken yere serdiğinde, Tutulma Bağı'nı otomatik olarak bir kez tetikler
+Yeteneklerini geliştirmek için [ffba00]Eğitim Alanı[-]na git
+Alıştırmalar ve yetenek pratiği için [ffba00]Kahraman Akademisi[-]'ni ziyaret et
+Daha iyi olmak mı istiyorsun? Şunu dene:
+Muhafız Duvarların içinden geçen, hızla ilerleyen dönen bir fırtına oluşturur ve [FFB300]{0}s[-] sürer. İsabet ettiği düşmanlara [FFB300]{1}[-] Hasar verir. Fırtına etkinken mevcut konumuna ışınlanmak için yeteneğe tekrar dokun. Fırtına oluşturulduğunda, [FFB300]{2}s[-] boyunca %[FFB300]{3}[-] Hasar Azaltma sağlayan bir kalkan kazandırır. Kullanıcı ışınlandıktan sonra fırtına kaybolur. Bekleme Süresi: [FFB300]{4}s[-].
+Eğitim Alanı kaynakları indirilmedi\n
+Takımdayken giriş yapılamaz.
+İlk maçını tamamla
+[0000ff]Ödülleri kazanmak için [-][ff0000]oyna[-] [00ff00]{0}[-]
+Çağrı Ödülü Kazanıldı
+Seni daha yakından tanımamıza yardımcı olacak kısa bir anket!\nAnketi daha sonra Emektar oyuncu bölümünde de tamamlayabilirsin.
+Emektar, son birkaç gündür karşılaştığınız sorunları öğrenmek için [ffba00]geri dönen oyunculara yönelik yeni bir anket[-] hazırladık. Geri bildiriminiz gelişmemize yardımcı olmaktadır!\nAnketi daha sonra Emektar oyuncu bölümünden de tamamlayabilirsin.
+CP'n tam dolu değilken, [ffba00]EP[-] CP'ni yenilemek için otomatik harcanır. CP barı üstündeki sarı bar mevcut EP'ni gösterir.\nMantar yiyerek, soluk cihazları kullanarak veya kamp ateşinin yanında EP kazan.
+Uzak bir bölgeye hızlıca ulaşman mı gerekiyor? Fırlatıcı'yı kullan. Onu istediğin yöne çevir ve yolculuğun tadını çıkar!
+Silah hasarı mesafeyle birlikte azalır.\nHasar düşüşü silah türüne göre değişir: Keskin nişancı tüfekleri uzun menzilde yüksek hasarını korurken HMT hasarı orta menzilde önemli ölçüde düşer. Bu farklılıkları anlamak, her silah türünü daha etkili kullanmana yardımcı olur.
+Haritaya dağılmış Savaş Sandıklarını açıp silahlar elde et.\nSandıklar zamanla yükselerek daha iyi ganimet sunar.
+İHA'lar bazen haritada görünür. Sarı tarama alanlarının içindeki tüm oyuncuların konumları haritada açığa çıkar.
+Dürbün takılı silahlarla dürbün açıkken ateş edebilirsin.\n Nişangâhla nişan almak, uzaktaki düşmanları daha net görmeni ve daha isabetli ateş etmeni sağlar.
+Fırlatma Rampaları Battle Royale'de kullanılabilir. Sabit fırlatıcılardan farklı olarak, nerede ve ne zaman fırlatılacağınız konusunda daha fazla esneklik sunarlar.\nTakım arkadaşların da seyahat etmek için Fırtlatma Rampanı kullanabilir.
+Haritadaki araçlar daha hızlı yol almanıza yardımcı olur ve bazıları takım arkadaşlarını da taşıyabilir.\nDüşmanlara çarparak onları havaya savurabilir ve hasar verebilirsiniz.
+İşaret düğmesini sürükleyerek veya haritada bir konuma dokunarak işaretle.\nİşaret, kaldırana kadar senin ve takım arkadaşlarının görebileceği şekilde kalır.
+Haritanın her yerine çelik halatlar dağılmıştır. Diğer tarafa hızla ulaşmak için uçlardan birindeki çelik halatı kullan.\nÇelik halattayken yönünü değiştirebilir veya erken inebilirsin. Yine de dikkatli ol—çok yüksekten düşmek hasar verebilir!
+Havaya sıçramak için bir lastiğin üzerine zıpla. Farklı lastikler seni farklı yönlere fırlatabilir. Hemen dene!
+Hasar Düşüşü
+Nişangâhla Nişan Almak
+İşaret
+Oyun istemcin Free Fire VN'ye taşındı. Lütfen burada başka bir giriş yöntemi bağla ve orada giriş yapmak için onu kullan. Bağlamadan geçiş yaparsan veya Apple ile giriş yaparsan mevcut hesabını kullanamazsın.
+İstemciniz Free Fire VN'ye taşındı. Geçiş yapmadan önce misafir hesabınızı buradan bağlayın. Aksi takdirde hesabınızı Free Fire VN'de kullanamazsınız.
+Hesabını Güvende Tut
+Şimdi İndir
+İstemciniz Free Fire VN'ye geçirildi. Oynamaya devam etmek için lütfen yeni istemciyi indirin.
+Free Fire VN'yi İndir
+Kasırganın hareket hızı [37be7b]artırıldı[-]\nKalkan süresi: 5sn→[37be7b]8 sn[-]\nKalkan tetikleme koşulu: ışınlanınca →[37be7b]kasırga salındığında[-]
+Peluşun CP'si: 1→[37be7b]80[-]
+Etkinleştirildiğinde hareket hızı azalması: %5→[ed3d0a]%15[-]
+Bağlantı süresi: 10 sn→[37be7b]15 sn[-]\nAnında yere serme eşiği: 30 CP→[37be7b]35 CP[-]
+Işınlanma sınırı: 2 kez→[37be7b]3 kez[-]
+Dönüşüm hâlindeyken hareket hızı azalması: %10→[37be7b]%5[-]
+Geçici Kalkan Puanları alırken, [FFB300]%{1}[-] hareket hızı güçlendirmesi [FFB300]{0} sn[-] boyunca kazanır.
+Ekstrem Hız
+Geçici Kalkan Puanları elde ederken kısa süreliğine hız artışı de kazanır.
+Etki içerisinde, [FFB300]{0}m[-] içindeki düşmanların yönünü gösteren bir belirteç oluşturur.
+Ekstrem Duyu
+Yakındaki düşmanların yönünü gösteren bir işaret oluşturur\n
+:v
+?
+GÖRÜŞÜRÜZ
+Sürekli iyileşme etkinleştirildi\n
+Haklamalar artık ekstra para kazandırıyor.
+Savaş ve hareket çevikliği artırıldı\n
+Düşman konumları açığa çıkarıldı
+Sahne Işığı güçlendirmesi kayboldu
+Sokak Köpeği Ritmi
+Ritimle havla!
+Terliğimi bırak!
+Hop! Bu bir kemik değil!
+Karlı Saat Kulesi
+Kış Diyarı 2026 Özel. Saat Kulesi, kar yağışının altında sıcak bir şekilde parlıyor.
+Gümüş Bıçak
+2026 Kış Diyarı'na Özel. Donu kesip geçen gümüş bir bıçak.
+Bugünkü Derecem
+İlk
+Skor
+Hepsini Gör
+Tüm Zamanlar
+Bugün
+Sezon Sertifikası'nı kazandığın için tebrikler! Sonuçlarını kesinleştirmek için lütfen çıkış yap.
+Sezonun En İyisi
+En İyi Kayıt
+Dereceye Göre Sertifika Durumu
+Son {0} maçın ortalama performansı
+Mevcut
+Önceki Performans
+Altın Kanat Sertifikası kazanıldı
+Gümüş Kanat Sertifikası kazanıldı
+Son 10 maçtaki ortalama puanın {0}'ı aştı.
+Altın Kanat Sertifikası
+Sezon Sertifikası puanının kilidini açmak için [ffba00]{0}[-] Dereceli maç tamamla
+Yeni Sezon Sertifika Madalyası eklendi. Göz at!
+[ffba00]{0}[-] puanına ulaşarak bir Sezon Sertifikası madalyasının kilidini aç!
+Sezon Sertifikası {0} derecesi için tekrar kazanılmalı
+Sezon Sertifikasını Göster
+[ffba00]{0}[-]/{1} Maç tamamla
+En düşük {0} maç puanları hariç tutuldu
+{0} Altın Kanat Sertifikası kaydedildi
+{0} Gümüş Kanat Sertifikası kaydedildi
+Sezon Sertifikası'nın kilidini açmak için Kahraman seviyesine ulaş. {0} ardışık maçta yüksek bir ortalama puan elde ederek sertifikayı kazan.
+Gümüş Kanat Sertifikası
+Sertifika kazanmak için serüvenin başlıyor!
+Sezonun geri kalanında bir Altın Kanat Sertifikası kazanmak için [ffba00]{0}[-] puana ulaş
+Sezonun geri kalanında bir Gümüş Kanat Sertifikası kazanmak için [ffba00]{0}[-] puana ulaş.
+Sezon Puanı ({0} veya üstü)
+{0} ardışık maç üzerinden en yüksek ortalama puan
+Sezon Sertifikası
+Bir takım arkadaşı AFK kaldı. Bu maç sayılmayacak.
+Hile şüphesi tespit edildi. Bu maç sayılmayacak.
+Gümüş Kanat Sertifikası'nı kazanmaya bir adım uzaktasın!
+Altın Kanat Sertifikası'nı kazanmaya bir adım uzaktasın!
+Sis efektinden etkilenir\n
+Düştüm!
+Bir düşmanı düşürdüm!
+Sv. 5 zırh almak ve takım arkadaşlarını diriltmek için ele geçir
+Ultra Hava Desteği
+Aşamalar halinde ele geçir ve daha yüksek kaliteli ganimetin kilidini aç
+Savunma Hava Desteği
+Yüksek seviye ganimet içerir
+Hava Desteği
+Mevcut olduğunda Cephanelik Anahtarı veya paralarla kilidi açılır. Yükseltmeler ganimeti iyileştirir.
+Cephanelik
+Sürüşe Katıl
+Yere Serme Yarışı
+Bu maçta {0} yere serme hedefine ulaşan ilk takım bir Avantaj Puanı kazanır
+Yere serme hedefine ilk ulaşan takım bir Avantaj Puanı kazanır.
+{0} düşmanı önce yere ser
+Düşman Takımı devirme hedefine ilk ulaştı ve bir Avantaj Puanı kazandı.
+Takımın yere serme hedefine ilk ulaşan oldu ve bir Avantaj Puanı kazandı.
+Şifa Işını
+İyileştirme sağlama
+Bölge Tarama
+Taranıyor
+Kalkan Bariyeri
+Kalkan Bariyerleri oluşturma
+Sis Siperi
+Duman salınıyor
+Yıldız gözlemi
+Yıldız Fener
+Bıçak Hazır
+Rüya Takım
+Kılıç Ustaları
+Yıldız Yağmuru Festival Çerçevesi
+Şafak Öncesi Çerçevesi
+Kayan Yıldız Çıkartması
+Yıldız Işığı Çıkartması
+Gümüş Bıçak Çıkartması
+Şafaktan önce ortaya çıkar. (Kullanıcı kabine teçhizat, Altın veya Fiş gibi gizli hediyeler yerleştirebilir. Hediyeler 10 oyuncu için geçerlidir.)
+Buz Baykuşu
+Donmuş Kale ortaya çıktı
+Donmuş Kale
+Karlı Baykuş Uçuşu'nu ve etkinliğe özel silahları ve eşyaları dene. Donmuş Kale'nin önündeki Yeti Heykeli'ni ele geçirerek bölge çöküşünü tetikle.
+Yükselen bir hava akımıyla havaya çık ve Karlı Baykuş ile uç.
+Yükselen bir hava akımıyla havaya çık ve Karlı Baykuş ile uç
+Yeti Heykelini ele geçirerek bereketli ödüller kazan ve bölge çökmesini tetikle
+Yeti Heykelini ele geçirerek bereketli ödüller kazan ve bölge çökmesini tetikle
+Çevredeki alanda yıkılmayı tetiklemek için özel bir Cephanelik açın
+Yeni bir etkinlik bölgesini keşfet
+Yepyeni etkinlik silahlarını dene
+Yeni bir etkinlik cihazını dene
+Karlı Baykuş Uçuşu
+Çökme Bölgesi
+Çöken Cephanelik
+Donmuş Kale
+Donmuş Silahlar
+Donmuş Kale
+Dans Et
+Ele geçirmeye hazır
+Ele geçirme başarılı
+Belirdi
+Girildi
+Yeti Heykeli
+Bölge yakında çöküyor
+Çökme Bölgesi
+Çökmüş
+Kış Diyarı Cephaneliğinin kilidi {0}s içinde açılacak
+Kış Diyarı Cephaneliği açıldı
+Başarıyla açıldı
+Çökme Bölgesi belirdi
+Bölge çökecek
+Çöküş
+Bölge yıkılıyor
+Çökme Bölgesini terk et yoksa haklanacaksın!
+Yepyeni Donmuş Kale bölgesi
+Donmuş Kale'nin önünde. Onu ele geçirerek bol ödüller kazan ve bölge çökmesini tetikle.
+Yeti Heykeli
+Buz ve karla dolu bir dünyada oynamanın yeni yolları!
+Kış Diyarı: Şafak Öncesi
+Frost Castle
+BR-Dereceli'ye git\n
+Otomatlar yerleştir ve tek bir maçta onlardan {0} para kazan
+2027 Derece Yılı boyunca [ffba00]{0}[-]/{1} kez Kahraman ol
+10 farklı modda oyna
+BR: Evrim'de 20 kart seç ve kullan\n
+10 m içinde bir düşman varken bir takım arkadaşını dirilt\n
+Solara'nın en uzun kaydırağında bir uçtan diğerine kay
+2027 Derece Yılı boyunca Dereceli veya EÇ-Doruk maçlarında [ffba00]{0}[-]/{1} düşmanı hakla
+2027 Derece Yılı boyunca Dereceli veya EÇ-Doruk maçlarında [ffba00]{0}[-]/{1} takım arkadaşını dirilt
+2027 Derece Yılı boyunca Dereceli veya EÇ-Doruk maçlarında [ffba00]{0}[-]/{1} yardım al
+2027 Derece Yılı boyunca BR-Derecelide [ffba00]{0}[-]/{1} kez Usta ol
+2027 Derece Yılı boyunca EÇ-Derecelide [ffba00]{0}[-]/{1} kez Usta ol
+2027 Derece Yılı boyunca Dereceli veya EÇ-Doruk maçlarında [ffba00]{0}[-]/{1} düşmanı kafadan vuruşla hakla
+2027 Derece Yılı boyunca [ffba00]{0}[-]/{1} BR-Dereceli maç oyna
+2027 Derece Yılı boyunca [ffba00]{0}[-]/{1} EÇ-Dereceli veya EÇ-Doruk maçı oyna
+Henüz mevcut değil. Takipte kal!
+Karanlık İşler
+Kahramanlık Tekrarı
+Oynamanın 10 Yolu
+Evrim Uzmanı
+Burunlarının Dibinde
+Daha gelmedik mi?
+Haklama Uzmanı
+Ekibin Can Simidi
+Yardım Eli
+BR Dehası
+EÇ Dehası
+Tam İsabet
+Tüm Gün BR
+Tüm Gün EÇ
+Henüz Mevcut Değil
+Derece Yılı
+Açılma Zamanına Göre Bölge Sıralaması:
+No. {0}
+Yıldönümü Sırları
+Sınırlı Süreli
+Çok fazla mod, çok az zaman!
+Belki bir sonraki dizilim daha iyi olur?
+Şşş... hiçbir şey görmediler.
+Bu bayağı uzun bir kaydırak!
+Henüz mevcut değil. Takipte kal!
+Etkinlik sona erdi
+Etkinlik devam ediyor
+Etkinliğe git
+Etkinlik henüz başlamadı
+Şimdiye kadarki en iyi ödül: Her oyuncuya ücretsiz bir Evo Bizon. Bu yolculukta bizimle olduğunuz için teşekkür ederiz, birlikte 2027 yılı boyunca sürecek ve birbirinden unutulmaz sürprizlerle dolu bir kutlamalara başlıyoruz.
+Hedeflerini daha yükseğe taşı, attığın her adımı değerlendir ve yeteneklerini ortaya koy. Daha büyük ödüller, gelişmiş dönüm noktaları ve yepyeni bir derece ve puanlama sistemiyle 10. Yıl Dönümü Derece Yılı, zirveye ulaşmak için attığın her adımı çok daha anlamlı ve değerli kılıyor!
+Bu 10. Yıl Dönümü'nde kuralları SEN koyuyorsun, senin oynayış tarzı ve ödüllerinden, kıyafet tasarımlarına kadar, tüm yaratıcılığını ortaya çıkar ve bu yolda ödülleri kazan!
+Silahlar Uyandı. Zırhlar Yenilendi. Savaş Stili Dönüştürüldü.
+Free Fire'ın ilk orijinal serisi: arkadaşlığın, büyümenin ve savaşların hikayesi. Yanında savaşacak ekibi bul. EKİP DAVETİ ALINDI: [EVET] VEYA [EVET].
+Tüm efsaneler bir yerden başlar. Topluluk turnuvalarından, FFWS Küresel Finalleri'ne yüksel. Sahne senin!
+Etkinlik henüz mevcut değil. Takipte kalın!
+Ücretsiz Evo Bizon
+Yeni Derece Sistemi
+Birlikte Oluştur
+Evrimleşmiş Savaş
+GÜN DOĞUMU
+Pro'ya Giden Yol
+Vaha Diyarı
+Yeteneklerde Ustalaş
+Dünyalar Çarpışıyor
+Yeni Macera
+Takipte kal
+10. Yıl Dönümü
+Büyük 10
+Yeni
+Geri dönmek için boş bir alana dokun\n
+Sona erdi
+Başlamadı
+Herkes Tek. Yükseltmesi kolay.
+Daha Adil Dereceler. Daha Büyük Ödüller.
+Tarz Üretim
+Güçlendirmeyi Hisset
+İlk Animasyon Serisi
+Topluluktan Finallere
+Yeni Harita: Tanıdık olanlar için gel. Beklenmedik şeyler için kal.
+Senin yetenek dizilimin, senin kuralların! Yepyeni yetenek sistemi ve her karakter için yenilenen yeteneklerle oyun stilini güçlendir!
+[BİLİNMEYEN HEDEF TESPİT EDİLDİ]\n[TEHDİT SEVİYESİ: AŞIRI]\n[TAKVİYE ÇAĞRISI YAPILIYOR...]
+10. yıl dönümü finali, bir sonraki maceramızın sadece başlangıcı.
+Etkinlik henüz mevcut değil
+Ücretsiz EVO Bizon
+Yeni Derece Sistemi
+Birlikte Oluştur
+Evrimleşmiş Savaş
+GÜN DOĞUMU
+Pro'ya Giden Yol
+Takipte kal
+Şimdi Yayında!
+Tarz Üretim etkinliğinde oy kullanarak alınır (10. yıl dönümü üretici etkinliği)
+On Yıllık Eş-Üretici
+Evo Bizon Silahı 7. Seviyeye yükseltilerek elde edildi.
+Nihai Bizon
+Evo AK47 7. Seviyeye yükseltilerek elde edildi.
+Nihai AK47
+Evo Ağaçkakanı 7. Seviyeye yükseltilerek elde edildi.
+Nihai Ağaçkakan
+"Haklama Uzmanı" başarısının üçüncü aşamasına ulaşarak alınır
+Haklama Ası
+"BR Dehası" başarısının üçüncü aşamasına ulaşarak alınır
+BR Dehası
+"CS Dehası" başarısının üçüncü aşamasına ulaşarak alınır
+EÇ Dehası
+"Tam İsabet" başarısının üçüncü aşamasına ulaşarak alınır\n
+Kafadan Vuruş Ası
+Bu unvanı kazanmak için tüm 10. Yıl Dönümü başarımlarının kilidini aç.
+10 Numara
+Almak için bir ifadeyi hedef yuvaya sürükle
+Ön izleme yüklenemedi. Lütfen tekrar dene.
+1. Harita geri bildirimi özelliği eklendi. Oyuncular, harita detayları sayfasından ve maç sonrası sonuç ekranından geri bildirim gönderebilir. İçerik Üretici Merkezi'nde içerik üreticileri, geri bildirimleri haritaya göre görüntüleyebilir, sonuçları filtreleyebilir, geri bildirimler arasında sayfalar boyunca gezinebilir ve seçilen aralığı CSV olarak dışa aktarabilir. Böylece bildirilen sorunları ve iyileştirme önerilerini düzenlemek kolaylaşır.\n2. Pilot program kapsamında seçili içerik üreticileri artık harita başarımlarından yararlanabilir. Oyuncular tamamladıkları başarımları sonuç ekranında, harita detayları sayfasında ve Free Fire Başarımları sayfasında görüntüleyebilir. Ayrıca başarılarını sergilemek için tek tek başarımlarını veya genel tamamlanma ilerlemelerini paylaşabilir.\n3. Üretim Diyarı harita paylaşım bağlantıları iyileştirildi; böylece oyuncuların haritaları ve ilgili içerikleri paylaşması kolaylaştı.
+1. Üretim Diyarı'ndaki içerikler, Nero ve Morse'un yetenek kartları da dahil olmak üzere yeni yetenek kartlarıyla genişletildi. Atlar artık kendilerine karşılık gelen görünümleri gösterebiliyor ve araçlarda artık ayarlanabilir bekleme süreleri, etki süreleri, azami hızlar ve yavaşlama davranışlarıyla hız güçlendirmeleri bulunuyor.\n\nDaha fazla özellik geliştirme aşamasındadır. Takipte kalın!
+Platform
+Editör
+BP S49 Jeton Sandığı
+On Yıllık Zafer (Bizon) Jeton Sandığı
+BP S50 Jeton Sandığı
+BP S51 Jeton Sandığı
+Mavi Booyah Kutusu 1
+Mavi Booyah Kutusu 2
+Yeşil Booyah Kutusu 1
+Yeşil Booyah Kutusu 2
+Turuncu Booyah Kutusu 1
+Turuncu Booyah Kutusu 2
+Mor Booyah Kutusu 1
+Mor Booyah Kutusu 2
+Kırmızı Booyah Kutusu 1
+Kırmızı Booyah Kutusu 2
+Sarı Booyah Kutusu 1
+Sarı Booyah Kutusu 2
+Kutu 291
+Kutu 292
+Kutu 293
+Kutu 294
+Kutu 295
+Kutu 296
+Kutu 297
+Kutu 298
+Kutu 299
+Kutu 300
+Bir Şarj Bozan Lav Avizesi almak için aç
+Şarj Bozan Lav Avizesi Yağma Kutusu
+BR Seçim Kutusu 1
+BR Seçim Kutusu 2
+BR Seçim Kutusu 3
+BR Seçim Kutusu 4
+Oyuncular 3, 4, 5, 10, 100 veya 1000 On Yıllık Zafer -Bizon Evo jetonu alabilir
+Bayram Otomat Kutusu
+Bayram Seçim Kutusu
+Özel Sandık
+Özel Seçim Sandığı
+BR Olağanüstü Kutu 6
+BR Olağanüstü Kutu 7
+BR Olağanüstü Kutu 8
+FF Altın Para Kutusu
+Destansı Silah Görünümü Deneme Kutusu
+Nadir Silah Görünümü Deneme Kutusu
+Rastgele Mini Mücevher Kutusu 1
+Rastgele Mini Mücevher Kutusu 2
+Bir Yalıçapkını Çiçeğin Şarkısı almak için aç
+Yalıçapkını Çiçeğin Şarkısı Yağma Kutusu
+Şenlik Işıkları Sandığı
+Fener Işıltısı Seçim Kutusu
+Sevimli Kutu 1
+Sevimli Kutu 2
+Sevimli Kutu 3
+Büyülü Sandık
+BR Büyülü Kutu 6
+BR Büyülü Kutu 7
+BR Büyülü Kutu 8
+Büyülü Seçim Sandığı
+Malt Kutusu 1
+Malt Kutusu 2
+Bir PARAFAL Kızıl Vâris almak için aç
+PARAFAL Kızıl Vâris Yağma Kutusu
+BR Rastgele Kutusu 1
+BR Rastgele Kutusu 2
+BR Rastgele Kutusu 3
+BR Rastgele Kutusu 4
+Şenlik Neşesi Sandığı
+Şenlik Bereketi Seçim Kutusu
+Shopee Kutusu 1
+Shopee Kutusu 2
+Shopee Kutusu 3
+Shopee Kutusu 4
+Şafak Sandığı
+Donuk Sandık
+Yıldız Yağmuru Sandığı
+Yıldız Sandığı
+Yıldız Hidro
+Kedi gücü!
+Vahşi Doğan
+Frey
+Mavi Booyah Jetonu
+Booyah Yeşil Jetonu
+Turuncu Booyah Jetonu
+Mor Booyah Jetonu
+Kırmızı Booyah Jetonu
+Sarı Booyah Jetonu
+Şenlik Feneri Jetonu
+Yumruk Jetonu
+Fener Işıltısı Jetonu
+Kutlama Jetonu
+Efsanevi Jeton
+Sihirli Küp Özel Jetonu
+Malt Jetonu
+Pasaport Jetonu
+Neşeli Festival Jetonu
+Pulsa 2027 Jetonu
+Squid Game Jetonu
+Shopee Jetonu
+Şenlik Bereketi Jetonu
+Kutu Parçacığı Fişi
+Şenlik Feneri Fişi
+Çevirme Kutusu Fişi
+Çevirme Kulesi Fişi
+Fener Işıltısı Fişi
+Şanslı Fiş
+Neşeli Festival Fişi
+Tarz Üretim Jetonu
+Evrensel Çark Fişi
+Shopee Partner Kuponu
+Squid Game Fişi
+Şenlik Bereketi Fişi
+2026 Free Fire x Google Play
+2027 Free Fire x Shahid Afridi
+Sudoku, Çizim
+Deney Deneği
+Sayfalarında mühürlenmiş güçler bulunan mistik bir kitap.
+Şafak Öncesi
+Doğuştan kalp rahatsızlığı olan Frey, bir tedavi bulma umuduyla Kassie'nin deneylerine gönüllü oldu. İnanılmaz bir güç kazandı, ancak bu gücün etkisi onu bir an merhametli, bir diğer an acımasız hale getiriyor.
+Frey'in Gümüş Yürek kıyafeti
+Şafak Aegis Jetonu
+Şafak Başkaldırısı Jetonu
+On Yıllık Şan Jetonu
+Yıldız Kristali
+Mor Yıldız Kristali
+Mavi Yıldız Kristali
+Donuk Küp
+Altın Donuk Küp
+Menekşe Donuk Küp
+Kahramanım: [fs=22][b][FFBA00]{0}[/b][-][/fs]
+Ustam: [fs=22][b][FFBA00]{0}[/b][-][/fs]
+x{0}
+[S0]Kahraman x{0} [b][FFBA00]+1[/b][-]
+[S0]Usta x{0} [b][FFBA00]+1[/b][-]
+EÇ MVP İŞARETİ
+EÇ'de her turun MVP takım arkadaşı ve MVP rakibinin öne çıkan istatistiklerini göstermek için kuşan.
+2027 Dereceli Sezon Hedeflerinden alınır. EÇ'de her turun MVP takım arkadaşı ve MVP rakibinin öne çıkan istatistiklerini göstermek için kuşan.
+TUR
+MVP Bilgi Panosu
+Ekibi takip et!
+Maç limitine ulaşıldı
+Kişisel satın alma limitine ulaşıldı: {0}/{1}
+Özel etkinliklerin keyfini çıkar, fenerleri yak ve takım arkadaşlarını topla!
+Yıldız Yağmuru Festivali
+Yıldız Yağmuru Festivali için Kaynaklar
+Yıldız Işığı Toplanma Noktası beklemede
+Haritada Yıldız Işığı Toplanma noktaları Cephanelikler, Savunma Hava Destekleri ve Ultra Hava Destekleri yakınlarında belirir. Takım arkadaşlarını yanına çağır!
+Yıldız Işığı Toplanması
+Takımınızın toplanma yeteneği beklemede.
+Yıldız Işığı Toplanma Noktası kullanımda. Lütfen daha sonra tekrar dene.
+Haritada Gökyüzü Fenerlerini bul ve ekstra ödüller kazanmak için onları birlikte serbest bırak.
+Feneri serbest bırakmak için fırlat. Ganimet düşürür ve iyileştirme güçlendirmesi sağlar.
+Gökyüzü Fenerleri
+Buraya Gökyüzü Feneri yerleştiremezsin.
+Bermuda Saat Kulesi'nde yıldızlı gece kutlamasına katılın!
+Yıldızlı Gece Saat Kulesi
+Atış Rampaları her yerde! İstediğin yöne nişan al ve havada yönlendir.
+Yıldız Atış Rampaları
+Dev Siber Mantarlar haritayı kaplar, renkler ve efektler arasında döner!
+Yıldız Mantarları
+Yıldız Rayları harita belirir, üzerinden geçildiğinde atılma ve hız güçlendirmesi sağlar.
+Yıldız Rayları
+Atılma ve Hız Güçlendirmesi
+Mevcut konuma şifa bölgesi yerleştirmek için dokun. Bir takım arkadaşı seçip yanlarına fırlatmak için basılı tut, ya da nişan alıp belirlenen bir konuma fırlatmak için basılı tut.
+Kalp Atışı Aktarımı
+Şifa Bölgesini uzak bir konuma veya bir takım arkadaşının yanına fırlat
+Etrafı {0} dayanıklılığa sahip {1} m'lik dairesel bir bariyerle çevrili şifa bölgesini oluşturmak için dokun. Bariyer düşmanlar tarafından yok edilebilir ve bölgeyle birlikte ortadan kaybolur.
+Kalp Atışı Alanı
+Ek bir koruyucu bariyer oluşturur
+Dönüştüğünde, hareket hızı %[FFB300]{0}[-] artar ve zıplamanı sağlar.
+Kızıl Atlama
+Hareket hızını artırır ve dönüşmüşken zıplamanı sağlar
+Dönüşmüşken, düşmanlardan emilen her [FFB300]{0}s[-] CP için onlara [FFB300]1 ek[-] Kızıl İşaret bırakır. Dönüşüm sona erdikten sonra, işaretli düşmanlara yapılan saldırılar, işaretler aktif kaldığı sürece biriken başına [FFB300]{1}[-] ek HSR verir.
+Kızıl İşaret
+CP'si emilen düşmanları işaretler ve dönüşüm sona erdikten sonra onlara ek HSR verir
+Kaynak Dedektörü burada
+Bir Kaynak Dedektörü yerleştirdim
+Yalnızca bir eşya seç
+Yakındaki ganimeti ara ve al
+Seçildi
+Zaten başka bir oyuncu tarafından alındı.
+Kaynak Dedektörü
+Alınacak eşya kalmadı\n
+Yakınlarda ganimet yok
+Yakınlarda biri Kaynak Dedektörü kullanıyor.
+Vadi Yolu etkinleştiriliyor\n
+Vadi Yolu burada
+Bir Vadi Yolu yerleştirdim
+Ayrılalım!
+[FFB300]{0}m[-] büyüklüğünde, fırlatılanlardan gelen hasarı engelleyen bir bölge oluşturur. İçerideki takım arkadaşları her saniye [FFB300]{1}%[-] zırh dayanıklılığı yeniler ve düşman mermilerinden [FFB300]{2}%[-] daha az hasar alır. Etki bölge dışına çıkıldığında {3}s daha sürer.  her [FFB300]{5}s[-] kullanımda bekleme süresiyle, {4} yetenek kullanımı birikir. Birden fazla bölgenin etkileri birikmez.
+[FFB300]{0}m[-] büyüklüğünde, fırlatılanlardan gelen hasarı engelleyen bir bölge oluşturur ve [FFB300]{1}[-]s boyunca kendisine anında [FFB300]{2}[-] geçici kalkan puanı verir. Yetenek tekrar kullanıldığında geçici kalkan puanlarının süresi uzar. Bölgedeki takım arkadaşları her saniye %[FFB300]{3}[-] zırh dayanıklılığını yeniler. Geçici kalkan puanları [FFB300]{4}[-] değerinin altındaysa, toplamda en fazla [FFB300]{7}[-] puana ulaşana kadar her [FFB300]{5}s[-] [FFB300]{6}[-] geçici kalkan puanı daha yenilerler. Bölgenin dışına çıktıklarında geçici kalkan puanları artık yenilenmez ve [FFB300]{8}s[-] sonra kaybolur. En fazla {9} yetenek kullanımı depolar; her kullanımdan sonra [FFB300]{10}s[-] bekleme süresi vardır. Birden fazla bölgenin etkileri birikmez.
+Fırlatılabilirleri engelleyen bir alan oluşturur ve kendisine anında geçici SP kazandırır. Alan içindeyken, zırh dayanıklılığı yenilenir ve azaldığı takdirde geçici SP tazelenir. Yetenek kullanımları depolanabilir.
+Fırlatılabilirleri engelleyen ve içindeki takım arkadaşlarının savunmalarını geliştiren bir bölge oluşturur. Etkiler bölgeden ayrılınca bir müddet daha sürer. Yetenek kullanımı {0} kadar birik birikebilir.
+Bir düşman senin otomatından eşya satın aldı.
+Mini Otomat burada
+Bir Mini Otomat yerleştirdim.
+Herkes için bir Otomat yerleştir ve düşman satın alımlarından kâr elde et
+Mini Otomat
+{0} Otomatı
+Araçlarda yalnızca teçhizat eşyaları kullanılabilir\n
+Farklı derecelerde Kayan Yıldız Hava Destekleri çağırır
+Yıldız Hava Desteği Yardımı
+Farklı derecelerdeki hava desteklerini çağırmak için hava desteği yardımlarını al!
+Yıldız Hava Destekleri
+Uçak yeni bir rotayı daha yüksek bir hızda takip eder
+Yıldız Uçuşu
+Ek dirilme şansı kazan ve her dirilmeden sonra daha hızlı düş!
+Yıldız Diriltme
+Yıldız Diriltme
+Süperstar Diriltme
+Yıldız Hava Desteği Yardımı ile çağrılan rastgele dereceli bir hava desteği\n
+Yıldız Hava Desteği
+Geçici bir ışınlanma geçidi oluşturmak için, bir giriş ve ardından bir çıkış yerleştir.
+Vadi Yolu
+Bitiş İşareti Yerleştir
+İki işaret arasında geçici bir çift yönlü ışınlanma geçidi oluştur
+Başlangıç işareti yerleştirmek için kullan, ardından bitiş işaretini yerleştirmek için tekrar tıkla ve iki yönlü bir ışınlanma geçidi oluştur.
+Vadi Yolu
+Vadi Yolu
+Ekranınızda takım arkadaşlarınızın UID ve kullanıcı adlarını, ayrıca bazı arkadaşlarınızı gizler
+Takım Arkadaşı Bilgisini Gizle
+Gizlilik
+UID'yi, kullanıcı adını, oda ve takım kodlarını ekranınızda gizler
+Hesap Bilgisini Gizle
+Şu an istek gönderilemiyor
+Taciz Önleme
+Beyaz listede olmayan oyunculardan engellenen mesajlar, davetler veya istekler almayacaksın
+Özel Mesajları Engelle
+Takım Davetlerini Engelle
+Arkadaşlık İsteklerini Engelle
+Oda Davetlerini Engelle
+Yayın Ayarları
+Yayıncı Koruması
+Beyaz Liste
+Beyaz Listeye Ekle
+[ffba00]{0}[-] beyaz listenden kaldırılsın mı?
+Taciz Önleme, beyaz listedeki oyuncuları engellemez
+Beyaz Liste boş
+Oyuncu eklenemiyor. Beyaz Liste dolu.
+Beyaz Liste {0}/{1}
+Aramak için UID gir
+Oyuncu bulunamadı
+Oyuncu ara
+Şu anda oda oluşturulamıyor. Başka bir odaya katılmayı dene.
+İptal
+Onayla
+Nişangâh Rengi
+Düşmanlara Nişan Al
+İyileştirme Nişangâhı
+Normal Nişangâh
+Özel
+Kafadan Vuruş Hasarı
+Normal Hasar
+Hasar Sayıları
+Kalkan Hasarı
+Hasar Sayısı Stili
+İyileştirme Sayıları
+Hasar Yönü Göstergesi
+Hasar Göstergesi Rengi
+Döteranopi
+Kapalı
+Protanopi
+Tritanopi
+Renk Körlüğü Modu
+Tam Ekran Filtresi
+Kafa Atışı
+İyileştirme
+Normal
+Kalkan
+Varsayılan Stil
+Yeni Stil
+Ön İzleme
+Varsayılanları Geri Yükle
+Varsayılan
+Yeni
+Mod değiştirdikten sonra, EP-CP dönüşüm oranı [FFB300]{0} saniyeliğine ekstra [FFB300]%{1}[-] artar.
+Dönüşüm Ustası
+Mod değiştirdikten sonra kısa sürede EP dönüştürme oranını önemli ölçüde artırır.
+Mod değiştirmek, [FFB300]{0}m[-] içindeki takım arkadaşlarına ilgili modun güçlendiricisini [FFB300]{1}sn[-] boyunca verir. (Jiu-jitsu Modu'ndaki arkadaşların için EP dönüştürme bonusu artık geçerli olmayacak.)
+Birlik Ustası
+Mod değiştirmek, yakındaki takım arkadaşlarına moda özel bir EP iyileştirme veya dönüştürme güçlendiricisi sağlar
+İşaret düğmesini basılı tut, bir hedef seçmek için sürükle, ardından işaretlemek için bırak
+Yumruk Yaban Kedisi (Maske)
+Küllü Maske
+Yanan Sakal
+Yıldız Yağmuru Maskesi
+Yeni Çağ (Maske)
+Şafak Yok Edici (Maske)
+Yıldız Yağmuru Gecesi (Alt)
+Yeni Çağ (Alt)
+Şafak Yaratıcısı (Alt)
+Şafak Yok Edici (Alt)
+Küllü Atılgan (Maske)
+Şehir Drifti (Maske)
+Bahar Yaprakları (Maske)
+Yıldız Suyu Nova (Alt)
+Yumruk Fare (Alt)
+Küllü Atılgan (Alt)
+Renk Cümbüşü (Alt)
+Pofuduk Kartopu (Alt)
+Gölge Çakal (Alt)
+Haydut İnfazcı (Alt)
+Gece Yarısı Yıldız Yağmuru (Alt)
+Şehir Drifti (Alt)
+Ateşli Bağlılık (Alt)
+Bahar Yaprakları (Alt)
+Yıldız Suyu Nova (Başlık)
+Yumruk Fare (Başlık)
+Küllü Atılgan (Başlık)
+Renk Cümbüşü (Başlık)
+Pofuduk Kartopu (Başlık)
+Gölge Çakal (Başlık)
+Haydut İnfazcı (Başlık)
+Gece Yarısı Yıldız Yağmuru (Başlık)
+Şehir Drifti (Başlık)
+Ateşli Bağlılık (Başlık)
+Bahar Yaprakları (Başlık)
+Yumruk Fare (Yüz Boyası)
+Renk Cümbüşü (Yüz Boyası)
+Gölge Çakal (Yüz Boyası)
+Yıldız Suyu Nova (Ayakkabı)
+Yumruk Fare (Ayakkabı)
+Küllü Atılgan (Ayakkabı)
+Renk Cümbüşü (Ayakkabı)
+Pofuduk Kartopu (Ayakkabı)
+Gölge Çakal (Ayakkabı)
+Haydut İnfazcı (Ayakkabı)
+Gece Yarısı Yıldız Yağmuru (Ayakkabı)
+Şehir Drifti (Ayakkabı)
+Ateşli Bağlılık (Ayakkabı)
+Bahar Yaprakları (Ayakkabı)
+Yıldız Suyu Nova (Üst)
+Yumruk Fare (Üst)
+Küllü Atılgan (Üst)
+Renk Cümbüşü (Üst)
+Pofuduk Kartopu (Üst)
+Gölge Çakal (Üst)
+Haydut İnfazcı (Üst)
+Gece Yarısı Yıldız Yağmuru (Üst)
+Şehir Drifti (Üst)
+İpeksi Şıklık (Üst)
+Ateşli Bağlılık (Üst)
+Bahar Yaprakları (Üst)
+Yıldız Suyu Şapkası (Başlık)
+Yıldız Yağmuru Gecesi (Başlık)
+Yeni Çağ (Başlık)
+Şafak Yaratıcısı (Başlık)
+Şafak Yok Edici (Başlık)
+Kristal Bağlılığı (Başlık)
+Çakal Yüz Boyası
+Şafak Yaratıcısı (Yüz Boyası)
+Şafak Yok Edici (Yüz Boyası)
+Yıldız Suyu Virtüözü (Maske)
+Yumruk Kedi (Maske)
+Küllü Yıkıcı (Maske)
+Donuk Kartopu (Maske)
+Haydut Vekil (Maske)
+Bahar Çiçeği (Maske)
+Yıldız Suyu Virtüözü (Alt)
+Yumruk Kedi (Alt)
+Küllü Yıkıcı (Alt)
+Renk Patlaması (Alt)
+Donuk Kartopu (Alt)
+Kriket Pençesi (Alt)
+Altın Çakal (Alt)
+Haydut Vekil (Alt)
+Yıldız Yağmuru Yazgısı (Alt)
+Şehir Vektörü (Alt)
+Gümüş Yürek (Alt)
+Alevli Bağlılık (Alt)
+Bahar Çiçeği (Alt)
+Yıldız Suyu Virtüozü (Başlık)
+Küllü Yıkıcı (Başlık)
+Renk Patlaması (Başlık)
+Kriket Pençesi (Başlık)
+Altın Çakal (Başlık)
+Haydut Vekil (Başlık)
+Yıldız Yağmuru Yazgısı (Başlık)
+Şehir Vektörü (Başlık)
+Alevli Bağlılık (Başlık)
+Bahar Çiçeği (Başlık)
+Renk Patlaması (Yüz Boyası)
+Altın Çakal (Yüz Boyası)
+Yıldız Yağmuru Yazgısı (Yüz Boyası)
+Yıldız Suyu Virtüözü (Ayakkabı)
+Yumruk Kedi (Ayakkabı)
+Küllü Yıkıcı (Ayakkabı)
+Renk Patlaması (Ayakkabı)
+Donuk Kartopu (Ayakkabı)
+Kriket Pençesi (Ayakkabı)
+Altın Çakal (Ayakkabı)
+Haydut Vekil (Ayakkabı)
+Yıldız Yağmuru Yazgısı (Ayakkabı)
+Şehir Vektörü (Ayakkabı)
+Gümüş Yürek (Ayakkabı)
+Alevli Bağlılık (Ayakkabı)
+Bahar Çiçeği (Ayakkabı)
+Yıldız Suyu Virtüözü (Üst)
+Yumruk Kedi (Üst)
+Küllü Yıkıcı (Üst)
+Renk Patlaması (Üst)
+Donuk Kartopu (Üst)
+Kriket Pençesi (Üst)
+Altın Çakal (Üst)
+Haydut Vekil (Üst)
+Yıldız Yağmuru Yazgısı (Üst)
+Şehir Vektörü (Üst)
+Gümüş Yürek (Üst)
+Alevli Bağlılık (Üst)
+Bahar Çiçeği (Üst)
+Yıldız Yağmuru Festivali ses paketi
+Yeni Yıl 2027 ses paketi
+Kış Diyarı: Şafak Öncesi ses paketi
+Sevgililer Günü 2027 ses paketi
+Google Play Çanta Paketi
+Google Play Yağma Kutusu Paketi
+Google Play Muhafız Duvar Paketi
+Google Play Paraşüt Paketi
+Kış Diyarı Dekorasyonu Donmuş Paket
+Kış Diyarı Dekorasyonu Başlangıç Paketi
+Kış Diyarı Dekorasyonu Harikalar Diyarı Paketi
+Yıldız Yağmuru Festivali ses paketi
+Yeni Yıl 2027 ses paketi
+Kış Diyarı: Şafak Öncesi ses paketi
+Sevgililer Günü 2027 ses paketi
+Yıldızlar bizi yeniden buluşturdu.
+Yıldız mı sandınız? Yok ya, alt tarafı benim mermilerim.
+Bak, yıldız kayıyor!
+Bu gece bizim.
+Mutlu Yıllar!
+Yer yarılmak üzere, hemen kaçalım!
+Esen kalın!
+Yoldan çekilin!
+Rahatla, canikom. Bu iş bende.
+Hey, hey! Biz Buradayız!
+Kurtar beni, bebişim!
+Kaybolduk, kaybolduk.
+Yumruk Ayakkabıları
+Yıldız Yağmuru Gecesi (Ayakkabı)
+Yeni Çağ (Ayakkabı)
+Şafak Yaratıcısı (Ayakkabı)
+Şafak Yok Edici (Ayakkabı)
+Lala'nın Forması (Üst)
+Pırıltılı Kazak (Üst)
+Yıldız Yağmuru Gecesi (Üst)
+Yeni Çağ (Üst)
+Şafak Yaratıcısı (Üst)
+Şafak Yok Edici (Üst)
+Gökyüzüne doğrult
+Kartepe
+Meteor Yağmuru
+Gece Yıldızı
+Fotoğraf
+Cihaz performans sınırları sebebiyle, oyun içi kayıt geçici olarak kullanılamıyor. Lütfen cihazınızın ekran kaydedicisini kullanın.
+Son Maç
+Bu maç taşı bizi!
+Harikasın!
+Nasıl bu kadar iyi olabilirsin?
+Oyun {0}
+Aşama {0}
+Turnuvaya Geri Dönüş
+Zayıflatma Göstergeleri
+Düşman Zayıflatma İkonlarını gizle
+Görüş Alanındaki Düşmanların Zayıflatma İkonlarını Göster
+Gizliyken, her [FFB300]{0}s[-] bir tarama yaparak, [FFB300]{1}m[-] içindeki çömelmeyen veya düşmeyen düşmanların mevcut konumlarında tespit nabızları oluşturur (yalnızca kullanıcıya görünür).
+Yavaşladı
+İfşa olma riski
+Gizlilik Radarı
+Sonraki atış ekstra hasar verir ve düşmanları yavaşlatır
+Gizliyken, çömelmemiş veya düşmemiş düşmanların konumlarında tespit nabızları oluşturur
+Gizlilikten çıktıktan sonra, [FFB300]{0}s[-] içinde isabet eden bir sonraki atış {1} ekstra hasar verir ve hedefi [FFB300]{2}s[-] boyunca yavaşlatır.
+Gizlilik Vuruşu
+Gizlilikten çıktıktan kısa süre sonra isabet eden bir sonraki atış ekstra hasar verir.
+Anti-hilenin etkinleştirilip etkinleştirilmeyeceği.
+İşaretlendiğinde hile önleme özelliğini etkinleştir.
+Oyuncu Verisi Geçerlilik Kontrolü
+Hız takviyesi sırasında maksimum hız
+Hız güçlendirmesi süresi.
+Hız güçlendirmesi bekleme süresi
+Yavaşlama sırasındaki maksimum hız
+Yavaşlama süresi
+Araç Hız Güçlendirmesi
+Kış Diyarı: Şafak Öncesi etkinliklerine katıl ve tonlarca ödül kazan!
+Kış Diyarı: Şafak Öncesi
+Hediye Zarı
+Oynanış
+Günlük Görevler
+Günlük Giriş
+Kılıç Yağmuru
+Şafak Yalıçapkını
+Şafak Getiren
+The Big 10
+Yeti'nin Yıl Sonu Yolculuğu
+Ücretsiz Ödüller Seni Bekliyor
+Buraya inerek hemen 2-5 kare ilerle
+Buraya inerek 1-20 arasında sonuç veren Süper Zarlar at
+Buraya in ve sonucu 2-5 arasında rastgele bir çarpanla çarpılacak, ekstra bir zar hakkı kazan
+Buraya inerek rastgele 1-4 ardışık zar atışı tetikle
+1-3 tur boyunca Kuzey Işığını sürmek için buraya in
+Buraya inerek arkadaşlarına hediye etmek için Altın Zarları al.
+Yukarı Akım Sıçraması
+T_56_M_FFSTATUENAME
+Çarpan At
+Kombo At
+Kuzey Işığı Atılma
+Arkadaşlık İşareti
+Arkadaşlar
+Bir arkadaşa hediye göndermek için dokun
+Gönderildi
+Alındı
+Bir arkadaşın Altın Zarlar gönderdi! İniş yap ve bir kez ücretsiz otomatik zar atma hakkı kazan.
+Bir arkadaşına, panosuna yerleştirmesi için Altın Zarlar hediye et. Üzerine inildiğinde onlara ücretsiz bir zar atışı kazandırır.
+Hediye gönderildi
+Zar Hediye Et
+Battle Royale
+Battle Royale
+Kalenin önündeki Yeti kar heykelini ele geçir veya özel bir Kış Diyarı Cephaneliği açarak bölge çökmesini tetikle. Bir bölge tamamen çöktüğünde, artık girilemez.
+Yükselen bir hava akımına binerek havaya çık ve Karlı Baykuş ile süzül. Süzülürken havalı hareketler yap! Uçuş enerjin tükendiğinde otomatik olarak alçalmaya başlarsın. Yere dalarken bir etki efekti tetiklersin.
+Yeni etkinliğe özel silahları ve Muhafız Duvarı'ndan daha büyük ve sağlam, sınırlı süreli bir cihaz olan Donmuş Kale'yi dene!
+Yeni Donmuş Kale bölgesini keşfet. Bermuda'nın tamamı buz ve karla kaplı, tüm su yüzeyleri donmuş durumda.
+Bölge Çöküşü
+Karlı Baykuş Uçuşu
+Donmuş Cihazlar ve Silahlar
+Donmuş Kale
+Zemin çöküyor! Adımına dikkat et!
+Yükselen bir hava akımına gir ve Karlı Baykuş ile uçuşa geç!
+Yepyeni bir savaş deneyimi!
+Yeni bir savaş alanı bekliyor!
+Ekip Çarpışması
+Ekip Çarpışması
+Yükselen bir hava akımına binerek havaya çık ve Karlı Baykuş ile süzül. Süzülürken havalı hareketler yap! Uçuş enerjin tükendiğinde otomatik olarak alçalmaya başlarsın. Yere daldığında bir etki efekti tetiklersin.
+Etkinliğe özel silahlar, sınırlı süreyle EÇ Mağazası'nda
+Yeni Donmuş Kale bölgesi Bermuda'nın EÇ harita havuzuna giriyor
+Karlı Baykuş Uçuşu
+Donmuş Silahlar
+Donmuş Kale
+EÇ'de uçuşa geç!
+EÇ Mağazası'ndaki Donmuş Silahları dene!
+Yeni bir Kış Diyarı'na özel harita!
+Oynanış
+Eğitim
+Zarları at ve harekete geç!
+1. Günlük görevleri tamamlayarak jeton kazan. Onları zar atmak ve karlı tahtada ilerlemek için kullan.\n2. Her zar atışı, atılan sayı kadar tahtadaki taşı ilerletir ve indiği döşemenin etkisini tetikler.\n3. Yol boyunca ödülleri topla ve özel etkinlikleri tetikle.\n4. Bir ödül döşemesine inerek ödülünü al. Döşeme, tahta etrafındaki sonraki turlarda çökecek ve kaybolacak.\n5. Etkinlik döşemeleri ekstra hamleler, zar çarpanları, ardışık zar atışları veya ekstra turlar sağlayabilir.\n6. Bir arkadaş karesine inerek, bir arkadaşa hediye edilebilecek Altın Zarlar alın.\n7. Parça başlangıç noktasını her geçtiğinde, toplama 1 tur eklenir.\n8. Dönüm noktası ödüllerini almak ve nihayetinde Büyük Ödül'ün kilidini açmak için gerekli tur sayısını tamamla.
+Kural
+Turlar
++{0} tur, kazanılan [S0]+{1}
+Ücretsiz Ödüller!
+Kombo x2!
+Kombo x3!
+Kombo x4!
+Kombo x5!
++{0} Tur
+Kış Diyarı: Şafak Öncesi
+GİT
+x{0}
++{0}
+{0} Tur
+Kalan: {0}
+Tur {0}
+HERKES İÇERİ
+At
+Ücretsiz Atış
+{0}/{1}
+Yuvarlanıyor
+Bugün kalan jetonlar: [fs=24][FFEA77]{0}[-][/fs]
+Kalan jetonlar: {0}
+Al
+Alındı
+{0}g
+Girişleri biriktirerek aşağıdaki ödülleri kazan
+Giriş Günleri
+Büyük ödüller kazanmak için girişleri topla
+Günlük Giriş
+Giriş Ödülü
+Belirtilen ödülleri almak için {0} Turu tamamla
+Her {0} turda, belirtilenlerden rastgele ödüller kazanırsın
+Her {0} turda, belirtilen ödüllerden birini seç
+{0}'ın Karlı Tahtası
+Karlı harikalar diyarını keşfet ve sürprizleri toplamak için zarları at!
+Kış Diyarı: Şafak Öncesi
+Misafir hesaplar ücretsiz satın alma yapamaz. Devam etmek için lütfen hesabını bağla.
+Misafir hesaplar ücretsiz çevirmeleri kullanamaz. Devam etmek için lütfen hesabını bağla.
+Seviyeye Göre Ayrıcalıklar
+Temel Özellikler
+Nihai Özellikler
+Gelişmiş Özellikler
+Yükle
+Elmaslarla [S0] satın al
+{0} Gün
+Geliştirildi
+Ücretsiz Jeton
+Ücretsiz Al
+{0} alındı
+Alma Yöntemi
+Bu ayrıcalık önizlenemez. Evo Silahı sisteminde kullan.
+Maksimum seviyeye ulaşıldı
+Çok yakında
+Temel Görünüm
+Premium Görünüm
+Rafine Görünüm
+Nihai Görünüm
+Daha fazla ayrıcalık açmak için yükselt
+ÖNCE OLANLARI GÖSTER
+AYRICALIKLAR
+Çok Yakında
+Takipte kal
+Sv.{0}
+Maks.
+Şimdiki Seviye: {0}
+[S0] ile yükselt
+GEÇMİŞ
+En fazla {0} kayıt tutulur.
+PANO GEÇMİŞİ
+KİŞİSEL GEÇMİŞ
+KAZANAN!
+AYRIL
+TEKRAR ÇEVİR
+Daha iyi indirim almak için tekrar çevir!
+Çok sık işlem yapıldı. Lütfen daha sonra tekrar dene.
+Daha iyi bir indirim almak için tekrar çevir! Çıkmak istediğine emin misin?
+Tekrar Çevirme Hatırlatması
+[ffba00]{0}[-] arkadaşın bu eşyaya sahip
+[ffba00]{0}[-] sayıdan fazla arkadaşın bu eşyaya sahip
+[ffba00]{0}[-] arkadaşın istiyor
+[ffba00]{0}[-]sayıdan fazla arkadaş bunu istiyor
+Ödül alınamadı. Lütfen tekrar dene.
+Tamamlanma Sayısı: {0}
+10. Ücretsiz Evo Silahı
+10. Ücretsiz Evo Silahı
+Evo Silahı Jetonu
+Bizon - On Yıllık Zafer
+Bizon - On Yıllık Zafer (Sv.{0})
+Daha iyi özellikler ve haklama duyuruları için yükselt
+Yeni bir görünümü açmak için yükselt
+Daha iyi özellikler ve vuruş efektleri için yükselt
+Ateş etme ve haklama efektlerini açmak için yükselt
+Yeni bir görünüm, yeni özellik ve silah değiştirme animasyonu için yükselt
+Yeni bir görünüm, özel ifade ve unvan için yükselt
+Görevleri tamamlayarak [ffba00]{0}[-] [S0] kadar ücretsiz kazan.
+Ücretsiz Jetonlar
+Ücretsiz Bizon Evo Silahı görünümünü almak için görevleri tamamla, ardından yükseltme jetonları kazanmak için görevlerin kilidini aç
+Ücretsiz Evo Silahı Jetonu
+Biriken Görevler
+Daha Fazla Ayrıcalık Aç
+Bizon Evo Silahı'nı yükseltmek adına jetonları almak için görevleri tamamla
+Sv. 1 silah almak için [FFBA00]{0}-{1}[-] esnasında giriş yap
+Sv. 1 silah almak için etkinlik süresince giriş yap
+{0} - {1}
+Sahip Olunan: Sv. {0}
+Yıl Boyu Süren 10. Yıl Dönümü Kutlamaları Başlıyor!
+Ücretsiz Evo Silahı
+Tamamlandı
+Zaten alındı
+Ücretsiz Evo Silahı'nı şimdi yükselt [S0] {0}/{1}
+Ücretsiz Evo Silahı'nı yükselt [S0] {0}/{1}
+Görevlerden jeton kazanarak Bizon EVO silah görünümünü yükselt ve seviye avantajlarının kilidini aç. Kazanılabilecek jeton miktarının etkinlik genelinde bir sınırı vardır ancak günlük sınır yoktur.
+Son 10 maçın ortalama puanı
+S{0}: BR Normal
+Sezon Sertifikası
+{0} ardışık maç üzerinden en yüksek ortalama puan
+S{0}: EÇ Normal
+İkili
+Tekli
+Ekip
+Düşmana yapılan her vuruş, [FFB300]%{0}[-] Hasar Azaltma sağlar, en fazla [FFB300]{1}[-] kadar birikir. Tüm birikimler, savaşı terk ettikten [FFB300]{2}[-] saniye sonra sıfırlanır.
+Gümüş Asabiyet
+Düşmanlara isabet ettiğinde biriken Hasar Azaltma kazanır
+Birikim başına [FFB300]{0}[-] % HASAR azaltma alındı, toplamda [FFB300]{1}[-] birikime kadar.
 Kalan elmas miktarın üzerinden hesaplanan tutar.
 Ne kadar [57CAFD]az[-] elmasın varsa, [FFA83A]o kadar büyük indirimler kazanırsın.[-]
 Elmas Paketi Ücreti
@@ -73989,6 +76716,19 @@ Oldukça Aktif
 Onunla takım olmak ister misin?
 Yama Notları
 Sadece okunabilir içerik
+Tarz Üretim: Gönderiler Yakında Sona Eriyor
+Tarz Üretim: Gönderiler Yakında Sona Eriyor
+Tarz Üretim: Gönderiler Yakında Sona Eriyor
+Tarz Üretim: Gönderiler Açıldı
+Tarz Üretim: Oylama Yakında Sona Eriyor
+Tarz Üretim: Oylama Açıldı
+Tarz Üretim'de oy kullandığın için teşekkürler! Ödüllerini al!
+Tarz Üretim etkinliğinde oy kullandığın için teşekkürler! Küresel oylama dönüm noktası ödüllerini al!
+Tarz Üretim etkinliğine katıldığın için teşekkürler! Toplamadığın ödülleri sana gönderdik. Aşağıdan göz at!
+Tarz Üretim: Alınmamış Ödüller
+Tebrikler! Gönderin Tarz Üretim için kısa listeye seçildi. Ödüllerini al!
+Tarz Üretim etkinliğine katıldığın için teşekkürler! Ödüllerini al!
+Tarzını Yarat Ödülleri
 Çok fazla işlem yaptın. Lütfen {0}sn sonra tekrar dene.
 SONRAKİ
 Bitiş: {0}
@@ -77976,7 +80716,7 @@ Asfalt Leşi
 Araçlarla Haklama
 Taktikler
 Hayatta Kalma
-En İyi 10 Oranı
+En İyi 10% Oranı
 En İyi % 10
 En İyi {0} Oranı
 En İyi {0}
@@ -78301,177 +81041,6 @@ KASA
 YÜZ SEÇİMİ
 TEN RENGİ
 Oyuncu Destek
-Süper İfade Alındı
-Süper İfade için yeterli miktarda toplanmadı
-Ateş Parşömeni
-Toprak Parşömeni
-Su Parşömeni
-Salıncağı kullandıktan sonra hareket hızı artışı kazandı
-Çanta - Rüzgar Ninja Yıldızı
-Çanta - Tsunade'nin Pelerini
-Çanta - Gemi
-Çanta - Omnitrix
-Ben 10 Sancağı
-Alien X Gücü
-Hinata Avatarı
-Ateş Topu Avatarı
-Alien X Avatarı
-Yağma Kutusu - Kurbağa Cüzdan
-Pala - Elmas Kafa Satır
-MAG-7 - Ben 10
-NARUTO SHIPPUDEN iş birliği müziği
-Blue Bird
-NARUTO SHIPPUDEN iş birliği tema şarkısı
-Ana Tema
-Gök Tahtası - Hava Kaykayı
-Ateş Topu
-Ben 10 Görünüm Değiştirici
-Alien X
-Cip - Hurda RV
-Hinata Paketi
-Şanslı Kız Paketi
-Gwen Tennyson Paketi
-Ben Tennyson Paketi
-Gamabunta Çağırma Süper İfadesi'nin kilidini açtın, ancak görünüşe göre almayı unuttun. Merak etme, sana oyun içi posta yoluyla gönderdik. İyi eğlenceler!
-Süper İfade Ödülü
-İlk NARUTO SHIPPUDEN iş birliği büyük ses getirmişti! Şimdi ninjalar geri döndü!
-Tekrar Hoşgeldin, Ninja
-Sharingan'ı Ele Geçir: Dokuz Kuyruklu'yu kontrol ederek belirli bir alana saldırmasını sağla. Alanın içindeki düşmanlar sürekli hasar alır.
-Hinata'nın Cesareti
-2 ödülden 1’ini Büyük Ödülün olarak seç. Diğer ödül satın alınabilir olacak.
-Aşağıdaki kıyafeti büyük ödülün olarak almak istediğini onaylıyor musun?
-Onayla
-EÇ Mağazası'nda ilk turda tabancaların yerini ninja yıldızları alacak.
-Orijinal etkinlikte alındı
-Mini Pass
-Satın almak için dönüm noktası ödülünün kilidini aç
-Tebrikler! Bu Süper İfadeyi aldın!
-Ninja Geri Dönüyor
-NARUTO SHIPPUDEN Çıkartma Seçim Sandığı
-Sharingan: Kontrol
-Dokuz Kuyruklu Etkinliği
-Ninjutsu Eşyaları
-Ye
-Sharingan: Kontrol yakalandı
-Sharingan: Kontrol yakalanıyor
-İptal
-Onayla
-Bir alan seçmek için sürükle
-Bir patlama bölgesi seç
-Kullanınca haritayı aç ve Dokuz Kuyruklu'nun Kuyruklu Canavar Bombası'nı bırakacağı bölgeyi seç.
-Sharingan: Kontrol
-Bu alanı seçemezsin
-Sharingan: Kontrol alındı
-Atlamak için herhangi bir yere dokun
-Sharingan: Kontrol belirdi
-Dokuz Kuyrukl'nun saldırısını kontrol et
-Ninjutsu, ninja araçları ve Dokuz Kuyruklu'nun patlamasını yöneten Sharingan: Kontrol belirecek
-Dokuz Kuyruklu Etkinliği
-Ninja Akademisi
-8 Trigram Dönüşünü kullanır
-8 Trigram Dönüşünü kullanıyor
-8 Trigram Dönüşü tarafından geri savruldu
-8 Trigram Dönüşü Geri Savurması
-Düşman geri savruldu
-İleri atılır ve fiziksel hasarı engelleyen ve düşmanları geri savuran bir çakra kalkanı oluşturur
-8 Trigram Dönüşü
-Kendini korumak ve düşmanları geri savurmak için ileri atılır ve bir çakra kalkanı oluşturur
-Gizli Yaprak Köyü
-Dokuz Kuyruklu uçağa saldıracak!
-Vurulmuş Uçak
-Dokuz Kuyruklu’nun Vuruşu etrafa enkaz saçtı.
-Dokuz Kuyruklu'nun Vuruşu
-Dokuz Kuyruklu cephanelikleri havaya uçurdu!
-Patlamış Cephanelikler
-Hasar verildi
-Tehlike Bölgesi
-Kuyruklu Canavar Bombası düşüyor
-Evlere girip siper al!
-Dokuz Kuyruklu bu alana saldırıyor!
-Ichiraku Ramen Dükkanı
-Takviye alındı
-Sallan
-Salıncak
-Gölge Klon Tekniği
-Rasengan Şarjı
-Yumruk Tokuşturma!
-NARUTO SHIPPUDEN Çerçevesi
-Naruto Çıkartması
-Sakura Çıkartması
-Kakashi Çıkartması
-Sasuke Çıkartması
-Jiraiya Çıkartması
-Rock Lee Çıkartması
-Hinata Çıkartması
-Orochimaru Çıkartması
-Deidara Çıkartması
-Minato Çıkartması
-Itachi Çıkartması
-Tsunade Çıkartması
-2026 Free Fire x NARUTO SHIPPUDEN
-2026 Free Fire x Ben 10
-Hinata
-Ben Tennyson
-Şanslı Kız
-Gwen Tennyson
-BEN 10
-Gri Madde Maskesi
-Vilgax Maskesi
-Ben 10 Fişi
-Kakashi'nin ANBU Maskesi
-Hinata Başlık
-Şanslı Kız Maskesi
-Hinata Alt
-Şanslı Kız Alt
-Gwen Tennyson Alt
-Gaara'nın Dövmesi
-Hinata Ayakkabı
-Şanslı Kız Ayakkabı
-Gwen Tennyson Ayakkabı
-Hinata Üst
-Şanslı Kız Üst
-Gwen Tennyson Üst
-Ben Tennyson Alt
-Ben Tennyson Ayakkabı
-Ben Tennyson Üst
-Naruto Ses Paketi
-Sasuke Ses Paketi
-Sakura Ses Paketi
-Kakashi Ses Paketi
-Jiraiya Ses Paketi
-Hinata Ses Paketi
-Naruto Ses Paketi
-Sasuke Ses Paketi
-Sakura Ses Paketi
-Kakashi Ses Paketi
-Jiraiya Ses Paketi
-Hinata Ses Paketi
-Daha arkadaşını bile kurtaramıyorsan nasıl Hokage olacaksın?
-Sonumuz birlikte olacak, Sasuke.
-Hayalim Hokage olmak!
-Çünkü biz arkadaşız!
-Rasengan!
-Gölge Klonu Tekniği!
-Kaybettim.
-Kaybeden ninja.
-Yıldırımla birlikte kaybol!
-Amaterasu!
-Hahahahaha!
-Ha!
-Sanırım sonunda o ikisine yetiştim!
-Bu sefer hepiniz beni arkamdan izleyeceksiniz!
-Selam! Günaydın millet! Bugün hayat yolunda biraz kayboldum...
-Arkadaşlarına değer vermeyenler çöpten farksızdır!
-Arkadaşlarımı kimseye yedirmem!
-Geri dönemeyeceğime bahse gir.
-Asla pes etmeyeceğim! Vermem gereken asıl karar bu!
-Kuyudaki kurbağa engin denizde hayatta kalamaz.
-Çünkü... Naruto’dan gerçekten çok hoşlanıyorum!
-Burada kendi isteğimle duruyorum.
-Sözümden asla dönmem... bu benim ninja yolum!
-Ben 10 Jetonu
-Gizli Yaprak Jetonu
-Gizli Yaprak Özel Jetonu
 Canavar Türü
 VFX Türü
 Saldırı Hedefi
@@ -80846,7 +83415,7 @@ Düşüş Durduğunda
 Ateş Et
 Sabit Güncelleme
 Futbolla Çarpıştı
-Arkadaşlık Durumu Güncelleme 
+Arkadaşlık Durumu Güncelleme
 Oyun Bitiş
 Oyun Duraklat
 Oyun Devam Et
@@ -81969,7 +84538,7 @@ Oyuncu
 Portal
 Duruş
 Konum
-Önceki Duruş 
+Önceki Duruş
 Küfür Filtreleyici
 Takip Hedefi
 Quaternion'ı Eksen Açısına Dönüştür
@@ -83341,7 +85910,7 @@ Sohbet kanalı varlığı, kanalda oyuncu olmadığında boş
 Oyuncunun davranışsal durumunu ayarlama
 hedef oyuncu
 Oyuncu Davranış Türleri
-Etkin: HUD düğmesi mevcut, normalde kullanılabilir\n Devre dışı: HUD düğmesi devre dışı, davranışsal duruma aktif veya pasif olarak erişemiyor\n Maskeli: HUD düğmesi gizli, davranışsal duruma aktif olarak erişemiyor, ancak davranışsal duruma pasif olarak 
+Etkin: HUD düğmesi mevcut, normalde kullanılabilir\n Devre dışı: HUD düğmesi devre dışı, davranışsal duruma aktif veya pasif olarak erişemiyor\n Maskeli: HUD düğmesi gizli, davranışsal duruma aktif olarak erişemiyor, ancak davranışsal duruma pasif olarak
 Oyuncu belirli bir sahnede bir nesneye dönüşür
 hedef oyuncu
 nesnesine dönüştürülecek
@@ -84100,7 +86669,7 @@ Kullanıcı arayüzünün ait olduğu oyuncu varlığı, sadece o oyuncu tarafı
 Özel UI Dizini
 Özel oyun kullanıcı arayüzünü kaldırma
 Kaldırılacak özel kullanıcı arayüzü varlıkları
-Özel bir kullanıcı arayüzünden kullanıcı arayüzü denetimleri alma
+Özel UI'dan UI aracı al. Kullanılamadığı takdirde; Özel UI Aracını Al'ı yerine kullan.
 Kullanıcı arayüzünün ait olduğu oyuncu varlığı
 Özel UI varlıkları
 Benzersiz Dizini Kontrol Et
@@ -84901,7 +87470,7 @@ Aynı ana düğümün altındaki tüm alt düğümlerin sırası
 Ana ID
 BenzersizKimlik
 Öncelik
-Gerçek Konum
+Gerçek Konum. Taraf kısıtlaması: Okuma ve yazma yalnızca istemci tarafında geçerlidir; sunucu tarafında okuma her zaman sabit varsayılan değeri döndürür ve yazma etkisizdir.
 Genişlik
 Z ekseni dönüş açısı
 Prefab'daki kontrolün dahili kimliği
@@ -85533,9 +88102,9 @@ Katı bir cismin açısal hızı
 Doğrusal hızın doğal zayıflama katsayısı. Katsayı ne kadar büyükse, hareket hızı o kadar hızlı azalır.
 Açısal hızın doğal zayıflama katsayısı. Katsayı ne kadar büyükse, hareket hızı o kadar hızlı azalır.
 Katı gövdeye uygulanan kısıtlamalar RigidbodyConstrainType koleksiyonudur
-2017-10-10 13:38:10 
-13:45 
-10/10/2017 1:45 PM 
+2017-10-10 13:38:10
+13:45
+10/10/2017 1:45 PM
 10/10/2017
 Arka Plan
 Metin
@@ -85792,7 +88361,7 @@ Yetenek 9
 Yetenek 10
 Kaynak ID
 Dönme
-Oluşturulan Varlık
+Oluşturulan Varlık. Taraf kısıtlaması: Bu değer yalnızca istemci tarafındaki oluşturma sürecinde üretilir; geçerli değer yalnızca istemcide okunabilir, sunucuda ise değer boştur veya varsayılan değerdir.
 Kendini Patlatma
 Yüksek Hızlı Saldırı
 Şok Dalgası
@@ -85984,7 +88553,7 @@ KAFA
 Gövde
 Uzuv
 Ölçek
-Hesap ID
+Hesap ID. Taraf kısıtlaması: Bu özelliğin ayarlanması yalnızca UI sunucu tarafından oluşturulmuşsa ve veri depolama modülü etkinse geçerli olur.
 Oyuncu Profil Bilgileri
 Stil
 Sıralamayı Göster
@@ -87096,7 +89665,7 @@ Tür Listesi
 Tür veya Tür Listesi
 Bileşen, tüm varlık bileşenlerinin veya belirli bileşen sınıflarının temel sınıfıdır
 Çarpışma Kutusu Bileşeni
-Duygu
+İfadeler kullanımdan kaldırıldı. Lütfen bunun yerine ifade kimliklerini kullanın.
 Özel efekt varlığı, görüntülenen özel bir efekti (silinebilir, geri dönüştürülebilir ve yeniden kullanılabilir) temsil eder
 Seviye Nesne Listesi
 Görünürlüğün ayarlanıp ayarlanamayacağını belirtir
@@ -87461,53 +90030,53 @@ Cüzdan
 Pozisyon, döndürme ve ölçekleme, ebeveyn-çocuk yapısını destekler
 Mevcut tüm türleri listeleyin
 Futbol Topu
- Kızgın 
+Kızgın
 Hadi bakalım
- Oryantal dans 
- Boks 
- Ateşli dans 
- Podyum yürüyüşü 
- Tezahürat 
- Aşağı tırmanma 
- Kendini beğenmiş kafa dönüşü 
- İleri emekleme 
- Çömelerek ölme 
- Çömelerek bekleme 
- Çömelerek geri koşma 
- Çömelerek yürüme 
- Çömelerek koşma 
- Dans etme 
- Dalış taklası 
- Sağa kaçınma 
- Tehditten kaçınma 
+Oryantal dans
+Boks
+Ateşli dans
+Podyum yürüyüşü
+Tezahürat
+Aşağı tırmanma
+Kendini beğenmiş kafa dönüşü
+İleri emekleme
+Çömelerek ölme
+Çömelerek bekleme
+Çömelerek geri koşma
+Çömelerek yürüme
+Çömelerek koşma
+Dans etme
+Dalış taklası
+Sağa kaçınma
+Tehditten kaçınma
 Yağmalama
- Breakdans 
- Yardım etme 
- Hip hop dansı 
- House dansı 
- Caz dansı 
- Yavaş koşu 
- Dışarı tekmeleme 
- Yere serilme 
- Uzanma 
- Bacak süpürme 
- Zıplama 
- Sağa dön 
- Etrafa bakma 
- Hafifçe vurma 
- İleri işaret etme 
+Breakdans
+Yardım etme
+Hip hop dansı
+House dansı
+Caz dansı
+Yavaş koşu
+Dışarı tekmeleme
+Yere serilme
+Uzanma
+Bacak süpürme
+Zıplama
+Sağa dön
+Etrafa bakma
+Hafifçe vurma
+İleri işaret etme
 Dilek Dile
- Oyun kurucu pası 
- Yüze yumruk 
- İç çekme 
- Samba dansı 
- Korkmuş 
- Parçalama 
- Yana kayma 
- Kabadayı yürüyüşü 
+Oyun kurucu pası
+Yüze yumruk
+İç çekme
+Samba dansı
+Korkmuş
+Parçalama
+Yana kayma
+Kabadayı yürüyüşü
 Booyah!
- Geriye yürümeyi durdur 
- Dalga hip hop dansı 
- El sallama 
- Ağırlık aktarımı 
- Ateşli dans 
+Geriye yürümeyi durdur
+Dalga hip hop dansı
+El sallama
+Ağırlık aktarımı
+Ateşli dans
