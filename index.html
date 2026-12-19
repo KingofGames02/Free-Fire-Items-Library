@@ -880,9 +880,9 @@
   </div>
 
   <script>
-    const APP_VERSION = "1.0.1";
+    const APP_VERSION = "1.0.0";
     const imgBase = "";
-    const ENABLE_ADVANCE_SERVER = true;
+    const ENABLE_ADVANCE_SERVER = false;
 
     const urlParamsObj = new URLSearchParams(window.location.search);
     const isAdminMode = urlParamsObj.has('admin') || urlParamsObj.get('admin') === 'true';
@@ -918,7 +918,7 @@
       'ms': { name: 'Malay', file: 'loc_ms.txt', fontNorm: 'GFF-Latin-CdMedium', fontBold: 'GFF-Latin-Bold' },
       'tr': { name: 'Turkish', file: 'loc_tr.txt', fontNorm: 'GFF-Latin-CdMedium' },
       'ru': { name: 'Russian', file: 'loc_ru.txt', fontNorm: 'GFF-Latin-CdMedium' },
-      'zh-tw': { name: 'Traditional Chinese', file: 'loc_zh-tw.txt', fontNorm: 'FONT_FF_CN_T' },
+      'zh-tw': { name: 'Traditional Chinese', file: 'loc_zh_tw.txt', fontNorm: 'FONT_FF_CN_T' },
       'hi': { name: 'Hindi', file: 'loc_hi.txt', fontNorm: 'FONT_NOTOSANS', fontBold: 'FONT_NOTOSANS_BOLD', margin: 2 },
       'bn': { name: 'Bengali', file: 'loc_bn.txt', fontNorm: 'FONT_HINDSILIGURI', margin: 4 },
       'en-in': { name: 'English (IN)', file: 'loc_en-in.txt', fontNorm: 'GFF-Latin-CdMedium' }
