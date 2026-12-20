@@ -273529,7 +273529,7 @@
     {
         "Id": 710055052,
         "Type": "COLLECTION",
-        "CollectionType": "NONE",
+        "CollectionType": "BUNDLE_PRIZE",
         "Name": "T_55_HX_BUNDLE_F_NB1RE_CT_WHITE_N",
         "Desc": "T_40_CJ_BUNDLE_UNIVERSAL",
         "Icon": "Icon_bundle_NB1RE_SYS_55",
@@ -274178,7 +274178,7 @@
     {
         "Id": 710056047,
         "Type": "COLLECTION",
-        "CollectionType": "NONE",
+        "CollectionType": "BUNDLE_PRIZE",
         "Name": "T_56_HX_BUNDLE_F_NB2RE_CT_PAPER_N",
         "Desc": "T_40_CJ_BUNDLE_UNIVERSAL",
         "Icon": "UI_2NBSYS_bundleprize",
@@ -450820,7 +450820,7 @@
     {
         "Id": 931055001,
         "Type": "COLLECTION",
-        "CollectionType": "NONE",
+        "CollectionType": "MVP_INFO_BOARD",
         "Name": "T_55_Y_INFOBOARD_DEFAULT_N",
         "Desc": "T_56_Y_INFOBOARD_DEFAULT_D",
         "Icon": "Icon_InfoBoard_Default",
@@ -450832,7 +450832,7 @@
     {
         "Id": 931055002,
         "Type": "COLLECTION",
-        "CollectionType": "NONE",
+        "CollectionType": "MVP_INFO_BOARD",
         "Name": "T_55_Y_INFOBOARD_RANK2027_N",
         "Desc": "T_56_Y_INFOBOARD_RANK2027_D",
         "Icon": "Icon_InfoBoard_Rank2027",
@@ -450844,7 +450844,7 @@
     {
         "Id": 931056001,
         "Type": "COLLECTION",
-        "CollectionType": "NONE",
+        "CollectionType": "ACTION_RESCUE",
         "Name": "T_56_H_ACTION_RESCUE_DEFAULT_N",
         "Desc": "T_56_H_ACTION_RESCUE_DEFAULT_D",
         "Icon": "Icon_Action_Rescue_default",
@@ -450856,7 +450856,7 @@
     {
         "Id": 931056002,
         "Type": "COLLECTION",
-        "CollectionType": "NONE",
+        "CollectionType": "ACTION_RESCUE",
         "Name": "T_56_H_ACTION_RESCUE_SILVERBLADE_N",
         "Desc": "T_56_H_ACTION_RESCUE_SILVERBLADE_D",
         "Icon": "Icon_Action_Cure_Rescue_Silverblade",
@@ -450868,7 +450868,7 @@
     {
         "Id": 932055000,
         "Type": "COLLECTION",
-        "CollectionType": "NONE",
+        "CollectionType": "MVP_HEAD_SIGN",
         "Name": "T_55_Y_HEADSIGN_N",
         "Desc": "T_55_Y_HEADSIGN_D",
         "Icon": "Icon_HeadSign_default",
@@ -450880,7 +450880,7 @@
     {
         "Id": 932055001,
         "Type": "COLLECTION",
-        "CollectionType": "NONE",
+        "CollectionType": "MVP_HEAD_SIGN",
         "Name": "T_55_Y_HEADSIGN_RANK2027_N",
         "Desc": "T_55_Y_HEADSIGN_D",
         "Icon": "Icon_HeadSign_Rank2027",
@@ -456776,7 +456776,7 @@
     },
     {
         "Id": 1600000001,
-        "Type": "TYPE_16",
+        "Type": "RELATIONSHIP_PROPS",
         "CollectionType": "NONE",
         "Name": "T_26_AG_SPECIALFRIEND_ITEM_1",
         "Desc": "T_26_AG_SPECIALFRIEND_ITEM_1_DESC",
@@ -456789,7 +456789,7 @@
     {
         "Id": 1803400001,
         "Type": "HYPERBOOK",
-        "CollectionType": "NONE",
+        "CollectionType": "HYPERBOOK",
         "Name": "T_34_QX_RAMPAGE4B_MINIGAME_FREEBOOK",
         "Desc": "T_34_QX_RAMPAGE4B_FREEBOOK_DESC",
         "Icon": "Icon_HyperBook_Free",
@@ -456802,7 +456802,7 @@
     {
         "Id": 1803400002,
         "Type": "HYPERBOOK",
-        "CollectionType": "NONE",
+        "CollectionType": "HYPERBOOK",
         "Name": "T_34_XY_S_HYPER_BOOK_N",
         "Desc": "T_34_XY_S_HYPER_BOOK_D",
         "Icon": "Icon_HyperBook_Rampage",
@@ -456815,7 +456815,7 @@
     {
         "Id": 1803400003,
         "Type": "HYPERBOOK",
-        "CollectionType": "NONE",
+        "CollectionType": "HYPERBOOK",
         "Name": "T_37_FH_S_HYPER_BOOK_FFWS2022_N",
         "Desc": "T_37_FH_S_HYPER_BOOK_FFWS2022_D",
         "Icon": "Icon_HyperBook_FFWS2022",
@@ -456828,7 +456828,7 @@
     {
         "Id": 1803400004,
         "Type": "HYPERBOOK",
-        "CollectionType": "NONE",
+        "CollectionType": "HYPERBOOK",
         "Name": "T_39_FH_FIREDRAGON_BOOK_N",
         "Desc": "T_39_FH_FIREDRAGON_BOOK_D",
         "Icon": "Icon_HyperBook_Firedragon",
@@ -456841,7 +456841,7 @@
     {
         "Id": 1803400005,
         "Type": "HYPERBOOK",
-        "CollectionType": "NONE",
+        "CollectionType": "HYPERBOOK",
         "Name": "T_39_FH_RAMADAN_BOOK_N",
         "Desc": "T_39_FH_RAMADAN_BOOK_D",
         "Icon": "Icon_HyperBook_Growth",
@@ -456854,7 +456854,7 @@
     {
         "Id": 1803400006,
         "Type": "HYPERBOOK",
-        "CollectionType": "NONE",
+        "CollectionType": "HYPERBOOK",
         "Name": "T_41_JC_INKPAINTING_BOOK_N",
         "Desc": "T_41_JC_INKPAINTING_BOOK_D",
         "Icon": "Icon_HyperBook_Inkpainting",
@@ -456867,7 +456867,7 @@
     {
         "Id": 1803400007,
         "Type": "HYPERBOOK",
-        "CollectionType": "NONE",
+        "CollectionType": "HYPERBOOK",
         "Name": "T_42_YJC_THEBOY_BOOK_N",
         "Desc": "T_42_YJC_THEBOY_BOOK_D",
         "Icon": "Icon_HyperBook_Theboy",
@@ -456880,7 +456880,7 @@
     {
         "Id": 1803400008,
         "Type": "HYPERBOOK",
-        "CollectionType": "NONE",
+        "CollectionType": "HYPERBOOK",
         "Name": "T_44_YJC_PERSONA_BOOK_N",
         "Desc": "T_44_YJC_PERSONA_BOOK_D",
         "Icon": "Icon_HyperBook_Persona",
@@ -456893,7 +456893,7 @@
     {
         "Id": 1803400009,
         "Type": "HYPERBOOK",
-        "CollectionType": "NONE",
+        "CollectionType": "HYPERBOOK",
         "Name": "T_48_YJC_CITYHERO_BOOK_N",
         "Desc": "T_48_YJC_CITYHERO_BOOK_D",
         "Icon": "Icon_HyperBook_Cityhero",
@@ -456906,7 +456906,7 @@
     {
         "Id": 1803400010,
         "Type": "HYPERBOOK",
-        "CollectionType": "NONE",
+        "CollectionType": "HYPERBOOK",
         "Name": "T_53_SH_ECLIPSE_BOOK_N",
         "Desc": "T_53_SH_ECLIPSE_BOOK_D",
         "Icon": "Icon_HyperBook_Eclipse",
@@ -456919,7 +456919,7 @@
     {
         "Id": 1803400011,
         "Type": "HYPERBOOK",
-        "CollectionType": "NONE",
+        "CollectionType": "HYPERBOOK",
         "Name": "T_56_XO_SILVERBLADE_BOOK_N",
         "Desc": "T_56_XO_SILVERBLADE_BOOK_D",
         "Icon": "Icon_HyperBook_Silverblade",
