@@ -274240,6 +274240,19 @@
         "Tag": "OB56"
     },
     {
+        "Id": 710056052,
+        "Type": "BUNDLE",
+        "CollectionType": "NONE",
+        "Name": "T_56_YU_QCBN_Lion26_01",
+        "Desc": "T_56_YU_QCBD_Lion26_01",
+        "Icon": "FF_UI_Voiceitem_Lion26",
+        "Rare": "Purple",
+        "IsUnique": false,
+        "IconInAB": "CDN",
+        "Category": "Voice Packs",
+        "Tag": "OB56"
+    },
+    {
         "Id": 710099999,
         "Type": "BUNDLE",
         "CollectionType": "NONE",
@@ -329723,6 +329736,18 @@
         "Tag": ""
     },
     {
+        "Id": 820007001,
+        "Type": "DEBRIS",
+        "CollectionType": "NONE",
+        "Name": "T_50_TSY_DOUBLEPOINTCARD_BR_N",
+        "Desc": "T_50_TSY_DOUBLEPOINTCARD_BR_D",
+        "Icon": "UI_DoublePoints_Card02_BR",
+        "Rare": "Purple",
+        "IsUnique": false,
+        "IconInAB": "CDN",
+        "Tag": ""
+    },
+    {
         "Id": 820007046,
         "Type": "DEBRIS",
         "CollectionType": "NONE",
@@ -332193,6 +332218,18 @@
     },
     {
         "Id": 840007000,
+        "Type": "DEBRIS",
+        "CollectionType": "NONE",
+        "Name": "T_50_TSY_DOUBLEPOINTCARD_CS_N",
+        "Desc": "T_50_TSY_DOUBLEPOINTCARD_CS_D",
+        "Icon": "UI_DoublePoints_Card02_CS",
+        "Rare": "Purple",
+        "IsUnique": false,
+        "IconInAB": "CDN",
+        "Tag": ""
+    },
+    {
+        "Id": 840007001,
         "Type": "DEBRIS",
         "CollectionType": "NONE",
         "Name": "T_50_TSY_DOUBLEPOINTCARD_CS_N",
@@ -446510,6 +446547,58 @@
         "Name": "T_56_YU_QCITEM_US_Valentine27_4",
         "Desc": "T_56_YU_QCBD_US_Valentine27_01",
         "Icon": "FF_UI_Voiceitem_Valentine27",
+        "Rare": "Purple",
+        "IsUnique": true,
+        "IconInAB": "CDN",
+        "Category": "Voice Packs",
+        "Tag": "OB56"
+    },
+    {
+        "Id": 921056037,
+        "Type": "COLLECTION",
+        "CollectionType": "QUICK_CHAT",
+        "Name": "T_56_YU_QCITEM_Lion26_1",
+        "Desc": "T_56_YU_QCBD_Lion26_01",
+        "Icon": "FF_UI_Voiceitem_Lion26",
+        "Rare": "Purple",
+        "IsUnique": true,
+        "IconInAB": "CDN",
+        "Category": "Voice Packs",
+        "Tag": "OB56"
+    },
+    {
+        "Id": 921056038,
+        "Type": "COLLECTION",
+        "CollectionType": "QUICK_CHAT",
+        "Name": "T_56_YU_QCITEM_Lion26_2",
+        "Desc": "T_56_YU_QCBD_Lion26_01",
+        "Icon": "FF_UI_Voiceitem_Lion26",
+        "Rare": "Purple",
+        "IsUnique": true,
+        "IconInAB": "CDN",
+        "Category": "Voice Packs",
+        "Tag": "OB56"
+    },
+    {
+        "Id": 921056039,
+        "Type": "COLLECTION",
+        "CollectionType": "QUICK_CHAT",
+        "Name": "T_56_YU_QCITEM_Lion26_3",
+        "Desc": "T_56_YU_QCBD_Lion26_01",
+        "Icon": "FF_UI_Voiceitem_Lion26",
+        "Rare": "Purple",
+        "IsUnique": true,
+        "IconInAB": "CDN",
+        "Category": "Voice Packs",
+        "Tag": "OB56"
+    },
+    {
+        "Id": 921056040,
+        "Type": "COLLECTION",
+        "CollectionType": "QUICK_CHAT",
+        "Name": "T_56_YU_QCITEM_Lion26_4",
+        "Desc": "T_56_YU_QCBD_Lion26_01",
+        "Icon": "FF_UI_Voiceitem_Lion26",
         "Rare": "Purple",
         "IsUnique": true,
         "IconInAB": "CDN",
